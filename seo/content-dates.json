@@ -28,12 +28,16 @@
     "lastmod": "2026-11-24"
   },
   "conseils/index.html": {
-    "sha256": "569caf29769b6ef51b5dbe5c7afc5269f1f5b85aabf413fdf47885fb5f7b3803",
-    "lastmod": "2026-11-24"
+    "sha256": "370a3869a4d97f00c14fed080a846a0db7d505eba774f63927ee22598c05756b",
+    "lastmod": "2026-12-01"
   },
   "conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
     "sha256": "39a08af63cc726e10068df47ed26694c49cc6ffdb648ef09444d6549aa5157c2",
     "lastmod": "2026-10-29"
+  },
+  "conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
+    "sha256": "fd3d1a981ce3dc9368a735e5eee6722db03c18342935d5d7e6545942c441eac0",
+    "lastmod": "2026-12-01"
   },
   "conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
     "sha256": "f4c0dacc46ed430c97a2167228536a8cfffe8814de38c64f7c44b918e0e2824f",
@@ -64,12 +68,16 @@
     "lastmod": "2026-11-24"
   },
   "de/conseils/index.html": {
-    "sha256": "0afc73ea6d41a5f3cb792aa097cc642813c8ca4d3fda05895e84d990826910e1",
-    "lastmod": "2026-11-24"
+    "sha256": "cb454e88f27ed9456018e293eaec4f3bd8bfe6a2800368abf443e3faffb4113d",
+    "lastmod": "2026-12-01"
   },
   "de/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
     "sha256": "f9ece6b279d80df9b178c1e8bd562641adb87061c74c47c5f031c1eec4879846",
     "lastmod": "2026-10-29"
+  },
+  "de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
+    "sha256": "c9b0561a5fc5172ec13414032d3b9cd409caa30ad7102808ecc582eb60605540",
+    "lastmod": "2026-12-01"
   },
   "de/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
     "sha256": "c8f320d10cf1bddccfe22e97aa6c52e0e3fec015d823fee548195bea4f32fce0",
@@ -104,12 +112,16 @@
     "lastmod": "2026-11-24"
   },
   "en/conseils/index.html": {
-    "sha256": "b5d5b34bb49cb00292fd39239d7396df50b39700e33814f1454e8390cde61231",
-    "lastmod": "2026-11-24"
+    "sha256": "a6532cbbba6fcb2c9dbfc5ce0e411f0392241defec8e5dd0cc6ede486fc53971",
+    "lastmod": "2026-12-01"
   },
   "en/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
     "sha256": "160683b80baacdd465a1051eb2fee7af1e8446479ba4976550f98d829c128382",
     "lastmod": "2026-10-29"
+  },
+  "en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
+    "sha256": "437d8f3946cc559d4b390e6332f61d24babe24f509e2e0ac2fd8eb3ee0e88b17",
+    "lastmod": "2026-12-01"
   },
   "en/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
     "sha256": "dc47104647e411d0581c30356d71627d11da2fa1e083344f5f45bc478401e444",
@@ -148,12 +160,16 @@
     "lastmod": "2026-11-24"
   },
   "es/conseils/index.html": {
-    "sha256": "1a3d0f6505755022192ffd50386351a103eaaff81a1db0ad613798e47cacc82f",
-    "lastmod": "2026-11-24"
+    "sha256": "39d1e46b527e5f78331b6e99687eb7e4ac32f547f6ce81410151e5e140f4b1b1",
+    "lastmod": "2026-12-01"
   },
   "es/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
     "sha256": "4e247933c4a8afa33fb4612cf50c2c0666bed9be63e678f7080d34645d279b74",
     "lastmod": "2026-10-29"
+  },
+  "es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
+    "sha256": "6a1c24535bc015c069f0af678553b0cd5561fd38e1cb51c7b9c35f2b0a54846d",
+    "lastmod": "2026-12-01"
   },
   "es/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
     "sha256": "1a9e6057e989fa874b7f902c75ba08c4be07b3d6c241974aace3cca6edd59ebd",
@@ -192,12 +208,16 @@
     "lastmod": "2026-11-24"
   },
   "it/conseils/index.html": {
-    "sha256": "9587350781e824be53883b36e7d488332f5959bd839d4e3e3074cff61445e805",
-    "lastmod": "2026-11-24"
+    "sha256": "602602dd231feeffe033c6acdf884a29f38f72c23963fdf9d95a067573878dd6",
+    "lastmod": "2026-12-01"
   },
   "it/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
     "sha256": "8cb04ca30337d1fbfa08102316432855a49821fc45e87cb15c153060ae2bdfe0",
     "lastmod": "2026-10-29"
+  },
+  "it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
+    "sha256": "da78a3495c88725ebe9d242142530e02cdd70c65cdfce9d76da70cfdc0dff1ca",
+    "lastmod": "2026-12-01"
   },
   "it/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
     "sha256": "a1cdd340da0dddebfaf56256c379fb370bb7e7ce90c24c7038716f11c84c3ad2",
@@ -240,12 +260,16 @@
     "lastmod": "2026-11-24"
   },
   "pt/conseils/index.html": {
-    "sha256": "a76c4c1b29b2fe7a15b06b1f7d2f004c163bcec964df48da470baae8bb1d7c56",
-    "lastmod": "2026-11-24"
+    "sha256": "5208e3f4dd99e4ae0e383e758eb4d1c609a00414c2f40badba354808a73ffe27",
+    "lastmod": "2026-12-01"
   },
   "pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
     "sha256": "2b0bf0b337aea3b271edd535386cc99309863af314bb34fcf70f8ce69d1cd790",
     "lastmod": "2026-10-29"
+  },
+  "pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
+    "sha256": "cb85cc93b3762aad650e5bfae8a7e99797daf7ca1c928c40877d432250a93f71",
+    "lastmod": "2026-12-01"
   },
   "pt/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
     "sha256": "a920b217ebeb372c58454034fd9a0aa6006dd1edbf124d8cca698fbae675a041",

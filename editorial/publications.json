@@ -294,6 +294,48 @@
         ],
         "limitations": "Conseils organisationnels, aucune promesse de revenus, aucun classement de recherche ni affirmation juridique."
       }
+    },
+    {
+      "isoWeek": "2026-W49",
+      "date": "2026-12-01",
+      "slot": "TU",
+      "slug": "preparer-premier-rendez-vous-vendeur-conseiller-immobilier",
+      "audience": "personnes en reconversion et conseillers débutants préparant leur premier rendez-vous vendeur",
+      "title": "Comment préparer son premier rendez-vous vendeur quand on débute dans l’immobilier ?",
+      "languages": [
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "de",
+        "en"
+      ],
+      "paths": [
+        "/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
+        "/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
+        "/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
+        "/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
+        "/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
+        "/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"
+      ],
+      "research": {
+        "checked": "2026-12-01",
+        "signals": [
+          {
+            "url": "https://www.join-iad.fr/formation/",
+            "note": "Questions publiques sur la formation et la pratique accompagnée."
+          },
+          {
+            "url": "https://www.join-iad.fr/metier-conseiller-immobilier-iad/",
+            "note": "Missions et questions métier; angle pratique de préparation d’un rendez-vous."
+          }
+        ],
+        "officialReferences": [
+          "https://www.join-iad.fr/formation/",
+          "https://www.join-iad.fr/metier-conseiller-immobilier-iad/"
+        ],
+        "limitations": "Aucun volume de recherche établi; données GSC faibles, aucune requête visible. Sources réseau France; aucun régime juridique national extrapolé."
+      }
     }
   ]
 }
