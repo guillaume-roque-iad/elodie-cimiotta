@@ -336,6 +336,39 @@
         ],
         "limitations": "Aucun volume de recherche établi; données GSC faibles, aucune requête visible. Sources réseau France; aucun régime juridique national extrapolé."
       }
+    },
+    {
+      "isoWeek": "2026-W50",
+      "date": "2026-12-09",
+      "scheduledDate": "2026-12-08",
+      "slot": "TU",
+      "slug": "organiser-suivi-premiers-contacts-immobiliers",
+      "audience": "nouveaux conseillers",
+      "title": "Comment organiser le suivi de ses premiers contacts immobiliers ?",
+      "languages": [
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "de",
+        "en"
+      ],
+      "paths": [
+        "/conseils/organiser-suivi-premiers-contacts-immobiliers/",
+        "/es/conseils/organiser-suivi-premiers-contacts-immobiliers/",
+        "/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/",
+        "/it/conseils/organiser-suivi-premiers-contacts-immobiliers/",
+        "/de/conseils/organiser-suivi-premiers-contacts-immobiliers/",
+        "/en/conseils/organiser-suivi-premiers-contacts-immobiliers/"
+      ],
+      "research": {
+        "checked": "2026-12-09",
+        "officialReferences": [
+          "https://www.cnil.fr/fr/la-prospection-commerciale-par-courrier-electronique-sms-mms-et-automate-dappel",
+          "https://www.cnil.fr/fr/prospection-commerciale-par-telephone-hors-automate-dappel-quelles-sont-les-regles"
+        ],
+        "limitations": "Reprise du sujet et du plan du 8 décembre ; texte exact du brouillon non récupéré. Références françaises uniquement ; pas de volume de recherche mesuré."
+      }
     }
   ]
 }
