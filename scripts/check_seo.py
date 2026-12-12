@@ -24,6 +24,11 @@ def protected_markup(document,xpath):
   if xpath=='//form' and args.allow_agenda_options:
    for option in node.xpath('.//select[@name="presentation"]//option[@data-poa-option]'):
     option.getparent().remove(option)
+   for group in node.xpath('.//select[@name="presentation"]//optgroup[@data-meeting-format and not(option)]'):
+    group.getparent().remove(group)
+   for link in node.xpath('.//a[contains(@href,"/mentions-legales") or contains(@href,"/aviso-legal") or contains(@href,"/legal-notice") or contains(@href,"/note-legali") or contains(@href,"/rechtliche-hinweise")]'):
+    href=urlsplit(link.get('href'))
+    link.set('href','/legal-notice'+('#'+href.fragment if href.fragment else ''))
   for element in node.iter():
    if element.text is not None and not element.text.strip():element.text=None
    if element.tail is not None and not element.tail.strip():element.tail=None
@@ -42,12 +47,12 @@ for p in sorted(ROOT.rglob('*.html')):
   for n in obj.get('@graph',[obj]):
    if '@type' not in n:errors.append(rel+': missing @type')
    if n.get('@type')=='Article':
-    for k in ['headline','datePublished','dateModified','inLanguage','author','publisher','mainEntityOfPage']:
+    for k in ['headline','datePublished','dateModified','inLanguage','author','image','publisher','mainEntityOfPage']:
      if not n.get(k):errors.append(rel+': Article '+k)
    if n.get('@type')=='FAQPage':
-    visible=[' '.join(x.text_content().split()) for x in s.xpath('//section[@id="comprendre-simulateur"]//details')]
+    visible=' '.join(s.xpath('//main')[0].text_content().split())
     for q in n['mainEntity']:
-     if not any(q['name'] in x and q['acceptedAnswer']['text'] in x for x in visible):errors.append('FAQ differs from HTML')
+     if not all(' '.join(t.split()) in visible for t in (q['name'],q['acceptedAnswer']['text'])):errors.append(rel+': FAQ differs from HTML')
  for tag,attr in [('a','href'),('iframe','src'),('script','src'),('link','href'),('img','src')]:
   for n in s.xpath('//'+tag+'[@'+attr+']'):
    v=n.get(attr);u=urlsplit(v)

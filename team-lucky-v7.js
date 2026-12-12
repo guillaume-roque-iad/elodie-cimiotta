@@ -46,14 +46,6 @@
     document.querySelectorAll('[data-poa-start]').forEach(function(card) {
       var start = Date.parse(card.dataset.poaStart);
       if (!Number.isFinite(start) || start <= now) {
-        var archive = card.closest('section')?.querySelector('[data-presentation-archive] ul');
-        var date = card.dataset.poaStart.slice(0, 10);
-        if (archive && !archive.querySelector('[data-presentation-date="' + date + '"]')) {
-          var item = document.createElement('li');
-          item.dataset.presentationDate = date;
-          item.textContent = (card.querySelector('time') || card.querySelector('h3')).textContent.trim();
-          archive.append(item);
-        }
         card.remove();
       } else {
         count++;

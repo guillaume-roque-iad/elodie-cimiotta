@@ -79,7 +79,7 @@ class PresentationTests(unittest.TestCase):
         at = self.render("ca", boundary)
         self.assertNotIn("narbonne-2027-01-12", {identifier for _, identifier, _, _ in options(at)})
         self.assertNotIn("narbonne-2027-01-12", {identifier for _, identifier, _ in cards(at)})
-        self.assertIn('data-presentation-date="2027-01-12"', at)
+        self.assertNotIn('2027-01-12', at)
         events = {event["id"]: event for event in self.source["events"]}
         self.assertTrue(event_start(events["narbonne-2027-01-12"], self.timezone).isoformat().endswith("+01:00"))
         self.assertTrue(event_start(events["narbonne-2027-04-20"], self.timezone).isoformat().endswith("+02:00"))
@@ -92,7 +92,7 @@ class PresentationTests(unittest.TestCase):
             self.assertEqual(options(page), [])
             self.assertRegex(page, r'<p data-agenda-empty>')
             self.assertIn('<select id="presentation"', page)
-            self.assertIn('data-presentation-date="2027-06-29"', page)
+            self.assertNotIn('2027-06-29', page)
 
     def test_reproducible_generation_preserves_head_and_other_form_fields(self):
         for lang in LANGUAGES:

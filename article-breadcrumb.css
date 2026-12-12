@@ -1,0 +1,27 @@
+.article-breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem .55rem;
+  padding: 0;
+  margin: 0 0 1.25rem;
+  list-style: none;
+}
+
+.article-breadcrumb ol li {
+  margin: 0;
+  font-size: .875rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.article-breadcrumb li + li::before {
+  content: "/";
+  margin-inline-end: .55rem;
+  color: #536578;
+}
+
+.article-breadcrumb a {
+  color: #006390;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}

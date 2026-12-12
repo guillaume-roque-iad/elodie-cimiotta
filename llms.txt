@@ -10,7 +10,7 @@ Team Lucky est un site indépendant d’équipe, non officiel iad France et iad 
 - Son organisation compte 15 conseillers actifs.
 - Elle dispose d’une expérience professionnelle en France et en Espagne.
 - Les pages d’accueil sont disponibles en français, espagnol, catalan, portugais, italien, allemand et anglais. Cette disponibilité linguistique ne constitue pas une implantation dans chacun de ces pays.
-- Les conseils sont disponibles en français, espagnol, portugais, italien, allemand et anglais. La page catalane renvoie explicitement aux articles en français.
+- Les conseils et les informations légales sont disponibles dans les sept langues du site.
 - Le simulateur et la préparation du projet sont disponibles en français ; le simulateur concerne les conditions iad France.
 - L’activité présentée est indépendante et les revenus sont variables. Aucun revenu ni délai de réussite n’est garanti.
 
@@ -24,11 +24,21 @@ Team Lucky est un site indépendant d’équipe, non officiel iad France et iad 
 - [Deutsch](https://team-lucky.com/de/)
 - [English](https://team-lucky.com/en/)
 - [Conseils](https://team-lucky.com/conseils/)
+- [Consejos](https://team-lucky.com/es/consejos/)
+- [Consells](https://team-lucky.com/ca/consells/)
+- [Conselhos](https://team-lucky.com/pt/conselhos/)
+- [Consigli](https://team-lucky.com/it/consigli/)
+- [Ratgeber](https://team-lucky.com/de/ratgeber/)
+- [Guides](https://team-lucky.com/en/guides/)
 - [Simulateur iad France](https://team-lucky.com/simulateur)
 - [Préparer mon projet](https://team-lucky.com/preparer-mon-projet)
 - [Mentions légales](https://team-lucky.com/mentions-legales)
 - [Aviso legal](https://team-lucky.com/es/aviso-legal)
 - [Avís legal](https://team-lucky.com/ca/avis-legal)
+- [Informações legais](https://team-lucky.com/pt/aviso-legal)
+- [Note legali](https://team-lucky.com/it/note-legali)
+- [Rechtliche Hinweise](https://team-lucky.com/de/rechtliche-hinweise)
+- [Legal notice](https://team-lucky.com/en/legal-notice)
 
 ## Contact
 
@@ -43,49 +53,55 @@ Team Lucky est un site indépendant d’équipe, non officiel iad France et iad 
 
 ## Articles — 2026-11-08
 - [Comment parler de votre nouvelle activité immobilière à votre entourage sans insister ?](https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/)
-- [¿Cómo presentar tu nueva actividad inmobiliaria a tus conocidos sin insistir?](https://team-lucky.com/es/conseils/presenter-activite-immobiliere-entourage-sans-insister/)
-- [How can you tell people about your new property activity without being pushy?](https://team-lucky.com/en/conseils/presenter-activite-immobiliere-entourage-sans-insister/)
-- [Come parlare della tua nuova attività immobiliare ai conoscenti senza insistere?](https://team-lucky.com/it/conseils/presenter-activite-immobiliere-entourage-sans-insister/)
-- [Wie stellen Sie Ihre neue Immobilientätigkeit im Bekanntenkreis ohne Druck vor?](https://team-lucky.com/de/conseils/presenter-activite-immobiliere-entourage-sans-insister/)
-- [Como apresentar a sua nova atividade imobiliária aos conhecidos sem insistir?](https://team-lucky.com/pt/conseils/presenter-activite-immobiliere-entourage-sans-insister/)
+- [Com explicar als coneguts que has començat a treballar en immobiliària?](https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/)
+- [¿Cómo presentar tu nueva actividad inmobiliaria a tus conocidos sin insistir?](https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/)
+- [How can you tell people about your new property activity without being pushy?](https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/)
+- [Come parlare della tua nuova attività immobiliare ai conoscenti senza insistere?](https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/)
+- [Wie stellen Sie Ihre neue Immobilientätigkeit im Bekanntenkreis ohne Druck vor?](https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/)
+- [Como apresentar a sua nova atividade imobiliária aos conhecidos sem insistir?](https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/)
 
 ## Article — 2026-11-10 (2026-W46)
 - [Quelles compétences apprendre en priorité quand on débute comme conseiller immobilier indépendant ?](https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/)
-- [¿Qué competencias conviene aprender primero al empezar como asesor inmobiliario independiente?](https://team-lucky.com/es/conseils/competences-prioritaires-debutant-immobilier/)
-- [Que competências deve aprender primeiro ao iniciar uma atividade imobiliária independente?](https://team-lucky.com/pt/conseils/competences-prioritaires-debutant-immobilier/)
-- [Quali competenze imparare per prime quando si inizia come consulente immobiliare indipendente?](https://team-lucky.com/it/conseils/competences-prioritaires-debutant-immobilier/)
-- [Welche Fähigkeiten sollten angehende selbstständige Immobilienberater zuerst lernen?](https://team-lucky.com/de/conseils/competences-prioritaires-debutant-immobilier/)
-- [Which skills should you learn first as a new independent property adviser?](https://team-lucky.com/en/conseils/competences-prioritaires-debutant-immobilier/)
+- [Quines competències convé aprendre primer com a assessor immobiliari?](https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/)
+- [¿Qué competencias conviene aprender primero al empezar como asesor inmobiliario independiente?](https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/)
+- [Que competências deve aprender primeiro ao iniciar uma atividade imobiliária independente?](https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/)
+- [Quali competenze imparare per prime quando si inizia come consulente immobiliare indipendente?](https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/)
+- [Welche Fähigkeiten sollten angehende selbstständige Immobilienberater zuerst lernen?](https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/)
+- [Which skills should you learn first as a new independent property adviser?](https://team-lucky.com/en/guides/new-property-consultants-essential-skills/)
 
 ## Article — 2026-11-17 (2026-W47)
 - [Comment reconnaître un accompagnement utile quand on débute dans l’immobilier indépendant ?](https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/)
-- [¿Cómo reconocer un acompañamiento útil al empezar en el sector inmobiliario?](https://team-lucky.com/es/conseils/accompagnement-utile-debuter-immobilier/)
-- [Como reconhecer um acompanhamento útil ao iniciar uma atividade imobiliária?](https://team-lucky.com/pt/conseils/accompagnement-utile-debuter-immobilier/)
-- [Come riconoscere un affiancamento utile quando si inizia nell’immobiliare?](https://team-lucky.com/it/conseils/accompagnement-utile-debuter-immobilier/)
-- [Woran erkennt man hilfreiche Begleitung beim Einstieg in die Immobilienberatung?](https://team-lucky.com/de/conseils/accompagnement-utile-debuter-immobilier/)
-- [How can new independent property advisers recognise useful mentoring?](https://team-lucky.com/en/conseils/accompagnement-utile-debuter-immobilier/)
+- [Com saber si un acompanyament et serà útil quan comences en el sector immobiliari?](https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/)
+- [¿Cómo reconocer un acompañamiento útil al empezar en el sector inmobiliario?](https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/)
+- [Como reconhecer um acompanhamento útil ao iniciar uma atividade imobiliária?](https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/)
+- [Come riconoscere un affiancamento utile quando si inizia nell’immobiliare?](https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/)
+- [Woran erkennt man hilfreiche Begleitung beim Einstieg in die Immobilienberatung?](https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/)
+- [How can new independent property advisers recognise useful mentoring?](https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/)
 
 ## Article — 2026-11-24 (2026-W48)
 - [Comment développer une équipe immobilière sans délaisser ses propres clients ?](https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/)
-- [¿Cómo desarrollar un equipo inmobiliario sin descuidar a tus propios clientes?](https://team-lucky.com/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/)
-- [Como desenvolver uma equipa imobiliária sem descurar os seus próprios clientes?](https://team-lucky.com/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/)
-- [Come sviluppare un team immobiliare senza trascurare i propri clienti?](https://team-lucky.com/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/)
-- [Wie baut man ein Immobilienteam auf, ohne die eigenen Kunden zu vernachlässigen?](https://team-lucky.com/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/)
-- [How can you develop a property team without neglecting your own clients?](https://team-lucky.com/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/)
+- [Com pots fer créixer un equip immobiliari i continuar atenent els clients?](https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/)
+- [¿Cómo desarrollar un equipo inmobiliario sin descuidar a tus propios clientes?](https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/)
+- [Como desenvolver uma equipa imobiliária sem descurar os seus próprios clientes?](https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/)
+- [Come sviluppare un team immobiliare senza trascurare i propri clienti?](https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/)
+- [Wie baut man ein Immobilienteam auf, ohne die eigenen Kunden zu vernachlässigen?](https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/)
+- [How can you develop a property team without neglecting your own clients?](https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/)
 
 ## Article — 2026-12-01 (2026-W49)
 - [Comment préparer son premier rendez-vous vendeur quand on débute dans l’immobilier ?](https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/)
-- [¿Cómo preparar tu primera cita con un vendedor si estás empezando en el sector inmobiliario?](https://team-lucky.com/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/)
-- [Como preparar a primeira reunião com um vendedor quando se começa no imobiliário?](https://team-lucky.com/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/)
-- [Come preparare il primo appuntamento con un venditore quando si inizia nell’immobiliare?](https://team-lucky.com/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/)
-- [Wie bereitet man als Einsteiger den ersten Termin mit einem Immobilienverkäufer vor?](https://team-lucky.com/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/)
-- [How can a new property adviser prepare for their first seller appointment?](https://team-lucky.com/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/)
+- [Com preparar la primera reunió amb un propietari venedor?](https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/)
+- [¿Cómo preparar tu primera cita con un vendedor si estás empezando en el sector inmobiliario?](https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/)
+- [Como preparar a primeira reunião com um vendedor quando se começa no imobiliário?](https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/)
+- [Come preparare il primo appuntamento con un venditore quando si inizia nell’immobiliare?](https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/)
+- [Wie bereitet man als Einsteiger den ersten Termin mit einem Immobilienverkäufer vor?](https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/)
+- [How can a new property adviser prepare for their first seller appointment?](https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/)
 
 ## Conseils — 9 décembre 2026
 
 - [Comment organiser le suivi de ses premiers contacts immobiliers ?](https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/)
-- [¿Cómo organizar el seguimiento de tus primeros contactos inmobiliarios?](https://team-lucky.com/es/conseils/organiser-suivi-premiers-contacts-immobiliers/)
-- [Como organizar o acompanhamento dos primeiros contactos imobiliários?](https://team-lucky.com/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/)
-- [Come organizzare il seguito dei primi contatti immobiliari?](https://team-lucky.com/it/conseils/organiser-suivi-premiers-contacts-immobiliers/)
-- [Wie organisiert man die Betreuung der ersten Immobilienkontakte?](https://team-lucky.com/de/conseils/organiser-suivi-premiers-contacts-immobiliers/)
-- [How can you organise follow-up with your first property contacts?](https://team-lucky.com/en/conseils/organiser-suivi-premiers-contacts-immobiliers/)
+- [Com organitzar el seguiment dels primers contactes immobiliaris?](https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/)
+- [¿Cómo organizar el seguimiento de tus primeros contactos inmobiliarios?](https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/)
+- [Como organizar o acompanhamento dos primeiros contactos imobiliários?](https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/)
+- [Come organizzare il seguito dei primi contatti immobiliari?](https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/)
+- [Wie organisiert man die Betreuung der ersten Immobilienkontakte?](https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/)
+- [How can you organise follow-up with your first property contacts?](https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/)

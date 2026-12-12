@@ -1,779 +1,1103 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://team-lucky.com/ca/avis-legal</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/rechtliche-hinweise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/new-property-consultants-essential-skills/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/moving-into-property-without-sales-experience/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/cambiare-rete-immobiliare-cosa-valutare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/changing-property-networks-what-to-check/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-come-consulente-immobiliare-part-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/nebenberuflich-als-immobilienberater-starten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-as-a-part-time-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/your-first-30-days-as-a-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/ca/consells/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/" />
   </url>
   <url>
     <loc>https://team-lucky.com/ca/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/cambiare-rete-immobiliare-cosa-valutare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/changing-property-networks-what-to-check/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/new-property-consultants-essential-skills/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-come-consulente-immobiliare-part-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/nebenberuflich-als-immobilienberater-starten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-as-a-part-time-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/your-first-30-days-as-a-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
   </url>
   <url>
     <loc>https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/accompagnement-utile-debuter-immobilier/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/changer-reseau-immobilier-criteres-verifier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/competences-prioritaires-debutant-immobilier/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/demarrer-conseiller-immobilier-temps-partiel/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/organiser-30-premiers-jours-conseiller-immobilier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/organiser-suivi-premiers-contacts-immobiliers/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-  </url>
-  <url>
-    <loc>https://team-lucky.com/de/conseils/reconversion-immobilier-sans-experience-commerciale/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/moving-into-property-without-sales-experience/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
   </url>
   <url>
     <loc>https://team-lucky.com/de/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/accompagnement-utile-debuter-immobilier/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
+    <loc>https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/changer-reseau-immobilier-criteres-verifier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
+    <loc>https://team-lucky.com/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/your-first-30-days-as-a-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/competences-prioritaires-debutant-immobilier/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
+    <loc>https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/demarrer-conseiller-immobilier-temps-partiel/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
+    <loc>https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
+    <loc>https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/"/>
+    <loc>https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/organiser-30-premiers-jours-conseiller-immobilier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
+    <loc>https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/new-property-consultants-essential-skills/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/organiser-suivi-premiers-contacts-immobiliers/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
+    <loc>https://team-lucky.com/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/cambiare-rete-immobiliare-cosa-valutare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/changing-property-networks-what-to-check/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
+    <loc>https://team-lucky.com/de/ratgeber/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/en/conseils/reconversion-immobilier-sans-experience-commerciale/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
+    <loc>https://team-lucky.com/de/ratgeber/nebenberuflich-als-immobilienberater-starten/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-come-consulente-immobiliare-part-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/nebenberuflich-als-immobilienberater-starten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-as-a-part-time-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/moving-into-property-without-sales-experience/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/de/rechtliche-hinweise</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/rechtliche-hinweise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/changing-property-networks-what-to-check/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/cambiare-rete-immobiliare-cosa-valutare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/changing-property-networks-what-to-check/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/moving-into-property-without-sales-experience/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/moving-into-property-without-sales-experience/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/new-property-consultants-essential-skills/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/new-property-consultants-essential-skills/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/starting-as-a-part-time-property-consultant/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-come-consulente-immobiliare-part-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/nebenberuflich-als-immobilienberater-starten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-as-a-part-time-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/guides/your-first-30-days-as-a-property-consultant/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/your-first-30-days-as-a-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
   </url>
   <url>
     <loc>https://team-lucky.com/en/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/en/legal-notice</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/rechtliche-hinweise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales" />
   </url>
   <url>
     <loc>https://team-lucky.com/es/aviso-legal</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/rechtliche-hinweise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/accompagnement-utile-debuter-immobilier/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
+    <loc>https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/new-property-consultants-essential-skills/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/changer-reseau-immobilier-criteres-verifier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
+    <loc>https://team-lucky.com/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/cambiare-rete-immobiliare-cosa-valutare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/changing-property-networks-what-to-check/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/competences-prioritaires-debutant-immobilier/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
+    <loc>https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/demarrer-conseiller-immobilier-temps-partiel/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
+    <loc>https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
+    <loc>https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/"/>
+    <loc>https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/organiser-30-premiers-jours-conseiller-immobilier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
+    <loc>https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-come-consulente-immobiliare-part-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/nebenberuflich-als-immobilienberater-starten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-as-a-part-time-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/organiser-suivi-premiers-contacts-immobiliers/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
+    <loc>https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
+    <loc>https://team-lucky.com/es/consejos/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/es/conseils/reconversion-immobilier-sans-experience-commerciale/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
+    <loc>https://team-lucky.com/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/moving-into-property-without-sales-experience/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/your-first-30-days-as-a-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
   </url>
   <url>
     <loc>https://team-lucky.com/es/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/" />
   </url>
   <url>
     <loc>https://team-lucky.com/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/accompagnement-utile-debuter-immobilier/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
+    <loc>https://team-lucky.com/it/consigli/cambiare-rete-immobiliare-cosa-valutare/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/cambiare-rete-immobiliare-cosa-valutare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/changing-property-networks-what-to-check/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/changer-reseau-immobilier-criteres-verifier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
+    <loc>https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/competences-prioritaires-debutant-immobilier/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
+    <loc>https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/demarrer-conseiller-immobilier-temps-partiel/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
+    <loc>https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
+    <loc>https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/new-property-consultants-essential-skills/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/"/>
+    <loc>https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/organiser-30-premiers-jours-conseiller-immobilier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
+    <loc>https://team-lucky.com/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/your-first-30-days-as-a-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/organiser-suivi-premiers-contacts-immobiliers/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
+    <loc>https://team-lucky.com/it/consigli/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
+    <loc>https://team-lucky.com/it/consigli/iniziare-come-consulente-immobiliare-part-time/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-come-consulente-immobiliare-part-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/nebenberuflich-als-immobilienberater-starten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-as-a-part-time-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/it/conseils/reconversion-immobilier-sans-experience-commerciale/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
+    <loc>https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/moving-into-property-without-sales-experience/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
   </url>
   <url>
     <loc>https://team-lucky.com/it/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/it/note-legali</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/rechtliche-hinweise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales" />
   </url>
   <url>
     <loc>https://team-lucky.com/mentions-legales</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/rechtliche-hinweise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales" />
   </url>
   <url>
     <loc>https://team-lucky.com/preparer-mon-projet</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/accompagnement-utile-debuter-immobilier/</loc>
-    <lastmod>2026-11-17</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/accompagnement-utile-debuter-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/"/>
+    <loc>https://team-lucky.com/pt/aviso-legal</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/mentions-legales" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/avis-legal" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/aviso-legal" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/note-legali" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/rechtliche-hinweise" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/legal-notice" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/mentions-legales" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/changer-reseau-immobilier-criteres-verifier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/changer-reseau-immobilier-criteres-verifier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/"/>
+    <loc>https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-come-consulente-immobiliare-part-time/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/nebenberuflich-als-immobilienberater-starten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-as-a-part-time-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/competences-prioritaires-debutant-immobilier/</loc>
-    <lastmod>2026-11-10</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/competences-prioritaires-debutant-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/"/>
+    <loc>https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-seguire-i-primi-contatti-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-follow-up-with-your-first-property-contacts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/demarrer-conseiller-immobilier-temps-partiel/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/demarrer-conseiller-immobilier-temps-partiel/"/>
+    <loc>https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/starting-in-property-how-to-choose-the-right-support/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/accompagnement-utile-debuter-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/</loc>
-    <lastmod>2026-11-24</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"/>
+    <loc>https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-tell-friends-you-work-in-property/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/presenter-activite-immobiliere-entourage-sans-insister/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/"/>
+    <loc>https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/how-to-prepare-for-your-first-property-seller-meeting/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/"/>
+    <loc>https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/assessor-immobiliari-novell-competencies-clau/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/new-property-consultants-essential-skills/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/competences-prioritaires-debutant-immobilier/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/</loc>
-    <lastmod>2026-12-09</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/"/>
+    <loc>https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/growing-a-property-team-while-looking-after-clients/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/</loc>
-    <lastmod>2026-12-01</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"/>
+    <loc>https://team-lucky.com/pt/conselhos/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/" />
   </url>
   <url>
-    <loc>https://team-lucky.com/pt/conseils/reconversion-immobilier-sans-experience-commerciale/</loc>
-    <lastmod>2026-10-29</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/"/>
+    <loc>https://team-lucky.com/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/cambiare-rete-immobiliare-cosa-valutare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/changing-property-networks-what-to-check/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/changer-reseau-immobilier-criteres-verifier/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/moving-into-property-without-sales-experience/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/reconversion-immobilier-sans-experience-commerciale/" />
+  </url>
+  <url>
+    <loc>https://team-lucky.com/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/guides/your-first-30-days-as-a-property-consultant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/conseils/organiser-30-premiers-jours-conseiller-immobilier/" />
   </url>
   <url>
     <loc>https://team-lucky.com/pt/</loc>
-    <lastmod>2026-10-30</lastmod>
-    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/"/>
-    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/"/>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://team-lucky.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://team-lucky.com/es/" />
+    <xhtml:link rel="alternate" hreflang="ca" href="https://team-lucky.com/ca/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://team-lucky.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://team-lucky.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://team-lucky.com/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://team-lucky.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://team-lucky.com/" />
   </url>
   <url>
     <loc>https://team-lucky.com/simulateur</loc>
-    <lastmod>2026-10-30</lastmod>
+    <lastmod>2026-12-12</lastmod>
   </url>
 </urlset>

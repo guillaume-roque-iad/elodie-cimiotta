@@ -9,6 +9,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -16,11 +17,12 @@
       ],
       "paths": [
         "/conseils/reconversion-immobilier-sans-experience-commerciale/",
-        "/es/conseils/reconversion-immobilier-sans-experience-commerciale/",
-        "/pt/conseils/reconversion-immobilier-sans-experience-commerciale/",
-        "/it/conseils/reconversion-immobilier-sans-experience-commerciale/",
-        "/de/conseils/reconversion-immobilier-sans-experience-commerciale/",
-        "/en/conseils/reconversion-immobilier-sans-experience-commerciale/"
+        "/es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/",
+        "/ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/",
+        "/pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/",
+        "/it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/",
+        "/de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/",
+        "/en/guides/moving-into-property-without-sales-experience/"
       ],
       "research": {
         "checked": "2026-09-15",
@@ -50,6 +52,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -57,11 +60,12 @@
       ],
       "paths": [
         "/conseils/organiser-30-premiers-jours-conseiller-immobilier/",
-        "/es/conseils/organiser-30-premiers-jours-conseiller-immobilier/",
-        "/pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/",
-        "/it/conseils/organiser-30-premiers-jours-conseiller-immobilier/",
-        "/de/conseils/organiser-30-premiers-jours-conseiller-immobilier/",
-        "/en/conseils/organiser-30-premiers-jours-conseiller-immobilier/"
+        "/es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/",
+        "/ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/",
+        "/pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/",
+        "/it/consigli/i-primi-30-giorni-da-consulente-immobiliare/",
+        "/de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/",
+        "/en/guides/your-first-30-days-as-a-property-consultant/"
       ],
       "research": {
         "checked": "2026-09-22",
@@ -95,6 +99,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -102,11 +107,12 @@
       ],
       "paths": [
         "/conseils/changer-reseau-immobilier-criteres-verifier/",
-        "/es/conseils/changer-reseau-immobilier-criteres-verifier/",
-        "/pt/conseils/changer-reseau-immobilier-criteres-verifier/",
-        "/it/conseils/changer-reseau-immobilier-criteres-verifier/",
-        "/de/conseils/changer-reseau-immobilier-criteres-verifier/",
-        "/en/conseils/changer-reseau-immobilier-criteres-verifier/"
+        "/es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/",
+        "/ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/",
+        "/pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/",
+        "/it/consigli/cambiare-rete-immobiliare-cosa-valutare/",
+        "/de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/",
+        "/en/guides/changing-property-networks-what-to-check/"
       ],
       "research": {
         "checked": "2026-09-29",
@@ -143,6 +149,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -150,11 +157,12 @@
       ],
       "paths": [
         "/conseils/demarrer-conseiller-immobilier-temps-partiel/",
-        "/es/conseils/demarrer-conseiller-immobilier-temps-partiel/",
-        "/pt/conseils/demarrer-conseiller-immobilier-temps-partiel/",
-        "/it/conseils/demarrer-conseiller-immobilier-temps-partiel/",
-        "/de/conseils/demarrer-conseiller-immobilier-temps-partiel/",
-        "/en/conseils/demarrer-conseiller-immobilier-temps-partiel/"
+        "/es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/",
+        "/ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/",
+        "/pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/",
+        "/it/consigli/iniziare-come-consulente-immobiliare-part-time/",
+        "/de/ratgeber/nebenberuflich-als-immobilienberater-starten/",
+        "/en/guides/starting-as-a-part-time-property-consultant/"
       ],
       "research": {
         "checked": "2026-10-06",
@@ -189,6 +197,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -196,11 +205,12 @@
       ],
       "paths": [
         "/conseils/competences-prioritaires-debutant-immobilier/",
-        "/es/conseils/competences-prioritaires-debutant-immobilier/",
-        "/pt/conseils/competences-prioritaires-debutant-immobilier/",
-        "/it/conseils/competences-prioritaires-debutant-immobilier/",
-        "/de/conseils/competences-prioritaires-debutant-immobilier/",
-        "/en/conseils/competences-prioritaires-debutant-immobilier/"
+        "/es/consejos/asesor-inmobiliario-principiante-habilidades-clave/",
+        "/ca/consells/assessor-immobiliari-novell-competencies-clau/",
+        "/pt/conselhos/consultor-imobiliario-principiante-competencias-chave/",
+        "/it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/",
+        "/de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/",
+        "/en/guides/new-property-consultants-essential-skills/"
       ],
       "research": {
         "checked": "2026-11-10",
@@ -222,6 +232,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -229,11 +240,12 @@
       ],
       "paths": [
         "/conseils/accompagnement-utile-debuter-immobilier/",
-        "/es/conseils/accompagnement-utile-debuter-immobilier/",
-        "/pt/conseils/accompagnement-utile-debuter-immobilier/",
-        "/it/conseils/accompagnement-utile-debuter-immobilier/",
-        "/de/conseils/accompagnement-utile-debuter-immobilier/",
-        "/en/conseils/accompagnement-utile-debuter-immobilier/"
+        "/es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/",
+        "/ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/",
+        "/pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/",
+        "/it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/",
+        "/de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/",
+        "/en/guides/starting-in-property-how-to-choose-the-right-support/"
       ],
       "research": {
         "checked": "2026-11-17",
@@ -264,6 +276,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -271,11 +284,12 @@
       ],
       "paths": [
         "/conseils/developper-equipe-immobiliere-sans-delaisser-clients/",
-        "/es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/",
-        "/pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/",
-        "/it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/",
-        "/de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/",
-        "/en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/"
+        "/es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/",
+        "/ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/",
+        "/pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/",
+        "/it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/",
+        "/de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/",
+        "/en/guides/growing-a-property-team-while-looking-after-clients/"
       ],
       "research": {
         "checked": "2026-11-24",
@@ -305,6 +319,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -312,11 +327,12 @@
       ],
       "paths": [
         "/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
-        "/es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
-        "/pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
-        "/it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
-        "/de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/",
-        "/en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/"
+        "/es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/",
+        "/ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/",
+        "/pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/",
+        "/it/consigli/come-preparare-il-primo-incontro-con-un-venditore/",
+        "/de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/",
+        "/en/guides/how-to-prepare-for-your-first-property-seller-meeting/"
       ],
       "research": {
         "checked": "2026-12-01",
@@ -348,6 +364,7 @@
       "languages": [
         "fr",
         "es",
+        "ca",
         "pt",
         "it",
         "de",
@@ -355,11 +372,12 @@
       ],
       "paths": [
         "/conseils/organiser-suivi-premiers-contacts-immobiliers/",
-        "/es/conseils/organiser-suivi-premiers-contacts-immobiliers/",
-        "/pt/conseils/organiser-suivi-premiers-contacts-immobiliers/",
-        "/it/conseils/organiser-suivi-premiers-contacts-immobiliers/",
-        "/de/conseils/organiser-suivi-premiers-contacts-immobiliers/",
-        "/en/conseils/organiser-suivi-premiers-contacts-immobiliers/"
+        "/es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/",
+        "/ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/",
+        "/pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/",
+        "/it/consigli/come-seguire-i-primi-contatti-immobiliari/",
+        "/de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/",
+        "/en/guides/how-to-follow-up-with-your-first-property-contacts/"
       ],
       "research": {
         "checked": "2026-12-09",

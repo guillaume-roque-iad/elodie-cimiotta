@@ -22,3 +22,19 @@
 
 /montserrat-title-v12.woff2
   Cache-Control: public, max-age=86400
+
+# Editorial HTML only. Keep the form, simulator and rolling agenda outside this policy.
+/conseils/*
+  Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60
+/es/consejos/*
+  Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60
+/ca/consells/*
+  Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60
+/pt/conselhos/*
+  Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60
+/it/consigli/*
+  Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60
+/de/ratgeber/*
+  Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60
+/en/guides/*
+  Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60

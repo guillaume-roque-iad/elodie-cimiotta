@@ -31,9 +31,16 @@ class Metadata(HTMLParser):
     def __init__(self):
         super().__init__()
         self.canonical, self.alternates, self.robots = [], [], []
+        self.social, self.title, self.in_title = {}, '', False
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == 'title':
+            self.in_title = True
+        if tag == 'meta':
+            field = a.get('property') or a.get('name') or ''
+            if field.startswith(('og:', 'twitter:')):
+                self.social.setdefault(field, []).append(a.get('content') or '')
         if tag == 'meta' and (a.get('name') or '').lower() in ('robots', 'googlebot', 'bingbot'):
             self.robots.append(a.get('content') or '')
         if tag == 'link':
@@ -42,6 +49,15 @@ class Metadata(HTMLParser):
                 self.canonical.append(a.get('href') or '')
             if 'alternate' in rel and 'hreflang' in a:
                 self.alternates.append((a.get('hreflang') or '', a.get('href') or ''))
+
+
+    def handle_endtag(self, tag):
+        if tag == 'title':
+            self.in_title = False
+
+    def handle_data(self, data):
+        if self.in_title:
+            self.title += data
 
 
 def fetch(url):
@@ -71,9 +87,9 @@ def check(url, kind, canonical=None, alternates=()):
     except (RuntimeError, ValueError) as error:
         return url, [f'NETWORK_ERROR: {error}']
     errors = []
-    if kind == 'www':
+    if kind == 'redirect':
         locations = headers.get('location', [])
-        if code not in (301, 308) or len(locations) != 1 or urljoin(url, locations[0]) != canonical:
+        if code != 301 or len(locations) != 1 or urljoin(url, locations[0]) != canonical:
             errors.append(f'expected one permanent redirect to {canonical}; HTTP {code}, Location {locations}')
         return url, errors
     expected_status = 404 if kind == 'missing' else 200
@@ -90,6 +106,16 @@ def check(url, kind, canonical=None, alternates=()):
         if kind == 'tool' and not meta_noindex:
             errors.append('embedded simulator lost its HTML noindex')
         if kind == 'page':
+            if not 0 < len(metadata.title.strip()) <= 60:
+                errors.append(f'title outside 1–60 characters ({len(metadata.title.strip())})')
+            for key in ('og:title', 'og:description', 'og:image', 'og:url', 'og:type', 'og:locale', 'og:site_name', 'twitter:card'):
+                values = metadata.social.get(key, [])
+                if len(values) != 1 or not values[0]:
+                    errors.append(f'invalid {key}: {values}')
+            if metadata.social.get('og:url') != [canonical]:
+                errors.append('og:url differs from the canonical')
+            if metadata.social.get('twitter:card') != ['summary_large_image']:
+                errors.append('expected summary_large_image')
             if header_noindex or meta_noindex:
                 errors.append('sitemap page excluded by X-Robots-Tag or meta robots/googlebot/bingbot')
             if metadata.canonical != [canonical]:
@@ -133,8 +159,14 @@ def main():
     tasks.extend((base + path, 'technical') for path in TECHNICAL)
     tasks += [(base + '/simulateur-outil', 'tool'), (base + '/__seo-check-' + uuid.uuid4().hex, 'missing')]
     if args.check_www:
-        tasks.extend((scheme + '://www.team-lucky.com' + path, 'www', BASE + path)
-                     for scheme in ('http', 'https') for path in ('/', '/es/'))
+        tasks.extend((scheme + '://www.team-lucky.com' + path, 'redirect', BASE + path)
+                     for scheme in ('http', 'https') for path in ('/', '/es/?seo_test=1'))
+    redirects = Path(__file__).resolve().parents[1] / '_redirects'
+    for line in redirects.read_text().splitlines():
+        if line.strip() and not line.startswith('#'):
+            old, target, _ = line.split()
+            tasks.append((base + old, 'redirect', base + target))
+    tasks += [(base + path, 'asset') for path in ('/favicon.ico', '/apple-touch-icon.png', '/team-lucky-partage-1200x630.jpg')]
     failed = 0
     with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         for url, errors in pool.map(lambda task: check(*task), tasks):

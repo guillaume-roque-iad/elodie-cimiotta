@@ -1,314 +1,374 @@
 {
   "ca/avis-legal.html": {
-    "sha256": "7068af3e026ad89f3bebaffa8ca299f58d8ecef96d38844d1bc34ba70859068f",
-    "lastmod": "2026-10-30"
+    "sha256": "560c47b6535a52d0857d01cb5f2605da8a7fc8bb06526c52a4ed2323d22ff889",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/assessor-immobiliari-novell-competencies-clau/index.html": {
+    "sha256": "abf6a65c632dfca9b7dcebbff978136bb450f0797f52e9782d50d98f82967a5c",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/canviar-al-sector-immobiliari-sense-experiencia-comercial/index.html": {
+    "sha256": "c5047754a5aae85987b1021ff29b117f197d43b13099cfed4cc910838e92207f",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/canviar-de-xarxa-immobiliaria-que-cal-comprovar/index.html": {
+    "sha256": "e25353c0e208fb9de77b09f38f76630431f02f591420d32dc128e4f9cefc99c4",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/com-explicar-als-coneguts-la-teva-activitat-immobiliaria/index.html": {
+    "sha256": "ef6bef341d1eaa3ba9867f447511b552fa5e810e50a293a1c9285dda6e23ac3a",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/com-fer-el-seguiment-dels-primers-contactes-immobiliaris/index.html": {
+    "sha256": "75582533baa3f65891b5ca1b4e397c8696552f093ae0413e68d9af31fd906a4d",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/com-preparar-la-primera-reunio-amb-un-venedor/index.html": {
+    "sha256": "d51c9ad77afbfc39713bb6fbf2769b7872da13953bfb62b6a57a1b0bc8ae5401",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/comencar-com-a-assessor-immobiliari-a-temps-parcial/index.html": {
+    "sha256": "80a1300c22b90a48945f2474fc728806c740d9f7b29213b6308234a6fd05b1a9",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/comencar-en-immobiliaria-amb-un-bon-acompanyament/index.html": {
+    "sha256": "9d7595d809c4d85a2f9c6aabd87a3cac63ba8e0e7919a40bcefc82150e53d68b",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/els-primers-30-dies-com-a-assessor-immobiliari/index.html": {
+    "sha256": "21bc3ec5869ad4b4180f2cf251fd03849460ed19ac71ee1d0b5fea0a7740b2f4",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/fer-creixer-un-equip-immobiliari-sense-descuidar-els-clients/index.html": {
+    "sha256": "3907668622adbb7780a95bc5b64ac808521758519b7d8d03082e32c3e2d5f4f4",
+    "lastmod": "2026-12-12"
+  },
+  "ca/consells/index.html": {
+    "sha256": "11145907e9dbbce7aa31133e54c9a1c8a3fee2e18ddc35fabdde9c77e095c666",
+    "lastmod": "2026-12-12"
   },
   "ca/index.html": {
-    "sha256": "99173359ede0f7a48aeb04cd4d54d4389336914eac8561b79338e7a7ba76cef0",
-    "lastmod": "2026-10-30"
+    "sha256": "c40a3c3eac6eba5d92e40ab28e22be29a1ecc41b3422b0984f7be8ec80a6dc48",
+    "lastmod": "2026-12-12"
   },
   "conseils/accompagnement-utile-debuter-immobilier/index.html": {
-    "sha256": "fd1b301471e3dfa4b6aac2d01bb7a632351c8fd190c58feb24c83f626d2056db",
-    "lastmod": "2026-11-17"
+    "sha256": "bffb277b99914c819a41ee0e7b773586bddf56dc553b73bedd3827ee53376c84",
+    "lastmod": "2026-12-12"
   },
   "conseils/changer-reseau-immobilier-criteres-verifier/index.html": {
-    "sha256": "664e8b56d5fdfe5769f3f43f790dbaf92e064bb34c3752b73af0b21370088e2a",
-    "lastmod": "2026-10-29"
+    "sha256": "b3a5ae9f118654e2eb0e134cc43dd4c86891bc54023f92a281cea4932a6e44ff",
+    "lastmod": "2026-12-12"
   },
   "conseils/competences-prioritaires-debutant-immobilier/index.html": {
-    "sha256": "e852d97d99856e09d82ad2790e45a55dd4c9c419f2b9aa65eb8dc19fe948b894",
-    "lastmod": "2026-11-10"
+    "sha256": "7d5abe4e452b7c8a7cb17cb0191bb8ab1e8bea81e6ccbf1236a4b741c3e58856",
+    "lastmod": "2026-12-12"
   },
   "conseils/demarrer-conseiller-immobilier-temps-partiel/index.html": {
-    "sha256": "33a4ed73b57ceb90b67cfb8deaf3850446421c523b25a4475c5a685b0df36181",
-    "lastmod": "2026-10-29"
+    "sha256": "1e99f1aeaac28a299cce8d98427250f5ea117f92b3884e1464dd56935ac456ef",
+    "lastmod": "2026-12-12"
   },
   "conseils/developper-equipe-immobiliere-sans-delaisser-clients/index.html": {
-    "sha256": "551d3a8671552555d42ab6ae64cf25462db5b48c09d8a68a0dc8f7c203e0e178",
-    "lastmod": "2026-11-24"
+    "sha256": "2150669a68342e4282be4ec56b9aed9cabfb350dadcbbe98f4131a83e5609d9f",
+    "lastmod": "2026-12-12"
   },
   "conseils/index.html": {
-    "sha256": "d8d5b27a42d72df296f5969bbc974b39461896a4b77342966face7c768e369d2",
-    "lastmod": "2026-12-09"
+    "sha256": "4023955c7de032b4db3e0e77fad3335e4e0f19caecbe72e4cd195d73e1d952f7",
+    "lastmod": "2026-12-12"
   },
   "conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
-    "sha256": "39a08af63cc726e10068df47ed26694c49cc6ffdb648ef09444d6549aa5157c2",
-    "lastmod": "2026-10-29"
+    "sha256": "355a0b095493da7b8bf9bb1faa1e18d69f9fbff5bf467d4ef540f3076ac7e7bd",
+    "lastmod": "2026-12-12"
   },
   "conseils/organiser-suivi-premiers-contacts-immobiliers/index.html": {
-    "sha256": "f987b657fce2651234dad9dff76d580976c88887c0dd61d457b38857dd6860f0",
-    "lastmod": "2026-12-09"
+    "sha256": "e4d00192c760af225660557ad17c4c04f124ae4befa69f5461de46488344097e",
+    "lastmod": "2026-12-12"
   },
   "conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
-    "sha256": "fd3d1a981ce3dc9368a735e5eee6722db03c18342935d5d7e6545942c441eac0",
-    "lastmod": "2026-12-01"
+    "sha256": "6799c4e83ed78623f183996900f34e4d0737664f39748b5a8680db85470e7164",
+    "lastmod": "2026-12-12"
   },
   "conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
-    "sha256": "f4c0dacc46ed430c97a2167228536a8cfffe8814de38c64f7c44b918e0e2824f",
-    "lastmod": "2026-11-08"
+    "sha256": "6b868c3d892e246e79b87dd682c3178ec07ad905316a8ea257d49c5199736610",
+    "lastmod": "2026-12-12"
   },
   "conseils/reconversion-immobilier-sans-experience-commerciale/index.html": {
-    "sha256": "7b6fdc8f13fc2165fb4db7a64a645f23d90df6f74f6c0c1dbd6985fa3ddc6d52",
-    "lastmod": "2026-10-29"
-  },
-  "de/conseils/accompagnement-utile-debuter-immobilier/index.html": {
-    "sha256": "eb9ea0ceca6dcf222a130f61c90e9b197451dbbf915a5b69ba766c4b160edbda",
-    "lastmod": "2026-11-17"
-  },
-  "de/conseils/changer-reseau-immobilier-criteres-verifier/index.html": {
-    "sha256": "24363506a5a039ebc8ced34010860ce35f7e55e6ff706bc1e6f878ace1e1aef7",
-    "lastmod": "2026-10-29"
-  },
-  "de/conseils/competences-prioritaires-debutant-immobilier/index.html": {
-    "sha256": "34a621df6980a583720bce1558df3c03e8f21a15f31da015c04a16202cd9357d",
-    "lastmod": "2026-11-10"
-  },
-  "de/conseils/demarrer-conseiller-immobilier-temps-partiel/index.html": {
-    "sha256": "f822fe1f5f6e8136d8888ac4fbe35bbc758e180e10f2fa2c6248a20e1e9dc41f",
-    "lastmod": "2026-10-29"
-  },
-  "de/conseils/developper-equipe-immobiliere-sans-delaisser-clients/index.html": {
-    "sha256": "3f429bdfe3e00889e6723bbd51986a065a4c2f11927a02b28f239463db021501",
-    "lastmod": "2026-11-24"
-  },
-  "de/conseils/index.html": {
-    "sha256": "bcbbd54d403554a80441ed0f3ff1ce652486b21d01f537ffaa74e2a4b72ebcb6",
-    "lastmod": "2026-12-09"
-  },
-  "de/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
-    "sha256": "f9ece6b279d80df9b178c1e8bd562641adb87061c74c47c5f031c1eec4879846",
-    "lastmod": "2026-10-29"
-  },
-  "de/conseils/organiser-suivi-premiers-contacts-immobiliers/index.html": {
-    "sha256": "ed919b3c80dff4dd9f2b6e22c3e44e7e4c830eaa9bd90d9a1f39ef163b1b132c",
-    "lastmod": "2026-12-09"
-  },
-  "de/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
-    "sha256": "c9b0561a5fc5172ec13414032d3b9cd409caa30ad7102808ecc582eb60605540",
-    "lastmod": "2026-12-01"
-  },
-  "de/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
-    "sha256": "c8f320d10cf1bddccfe22e97aa6c52e0e3fec015d823fee548195bea4f32fce0",
-    "lastmod": "2026-11-08"
-  },
-  "de/conseils/reconversion-immobilier-sans-experience-commerciale/index.html": {
-    "sha256": "f2262f0d07f84a10c992f8b8b3353174f68d55f133e70e8fe78076b325ce919b",
-    "lastmod": "2026-10-29"
+    "sha256": "eb1e13e7c574de49d7710bfcb1f7aa7cb66c1791e4c6b95073541a768f2fc163",
+    "lastmod": "2026-12-12"
   },
   "de/index.html": {
-    "sha256": "45b4d9237d52c25c4431f8d92b13fb9ef524ffefcc784bebbdda95babcb155be",
-    "lastmod": "2026-10-30"
+    "sha256": "e2e3caf5dbf565fc4738c65c45d399e7e769b5a1a9ae86bcf1dd0e62d9d93ae3",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/accompagnement-utile-debuter-immobilier/index.html": {
-    "sha256": "5208fa0644b79321a5c47acb1aadd92035b9672b5018a532ab8501516070b8a9",
-    "lastmod": "2026-11-17"
+  "de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/index.html": {
+    "sha256": "ff11235cbe32ddd5af4270eaec822426838636487fe23363c91b710f931612cf",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/changer-reseau-immobilier-criteres-verifier/index.html": {
-    "sha256": "fd6885110ba9679cbb3fca1c2bd4c69239167232c28c6ab72b3cc9ec34fa0e45",
-    "lastmod": "2026-10-29"
+  "de/ratgeber/die-ersten-30-tage-als-immobilienberater-planen/index.html": {
+    "sha256": "9ff93b8c98ecc428e0f332cd784d64ece992729f447b5baf43f40dabfacd24bb",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/competences-prioritaires-debutant-immobilier/index.html": {
-    "sha256": "8547db73aeac0801071db0d175550a2128e9952086479ea4ad25091dd4f5bb4f",
-    "lastmod": "2026-11-10"
+  "de/ratgeber/ein-immobilienteam-aufbauen-und-kunden-weiter-betreuen/index.html": {
+    "sha256": "60aafb336234314a56cfac821a52a323774b83ddb32ed8f940029ef192d00e83",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/demarrer-conseiller-immobilier-temps-partiel/index.html": {
-    "sha256": "6f6f818e13cbb57e823fcd4042beed285a51264189225d650d9687ec68c2f0a2",
-    "lastmod": "2026-10-29"
+  "de/ratgeber/erste-immobilienkontakte-systematisch-nachfassen/index.html": {
+    "sha256": "f7a521eee9392604b4bb51d879e561b82f9876d1f9a6af0a37fcaca108cf4b15",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/developper-equipe-immobiliere-sans-delaisser-clients/index.html": {
-    "sha256": "caee432f20f0801e3d4131e83d20f9e836e0b8c7e4ab63156f9e5e74d9f0fb1e",
-    "lastmod": "2026-11-24"
+  "de/ratgeber/gut-begleitet-ins-immobiliengeschaft-einsteigen/index.html": {
+    "sha256": "2a2895b6e8a44e59046454f5be07dd2866033072d7020c56dc6b3db34a9f47cd",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/index.html": {
-    "sha256": "44ed17b4abc213dbcfdb6f42f74a260b8b52221378f3d59e30463451a2e35aef",
-    "lastmod": "2026-12-09"
+  "de/ratgeber/im-bekanntenkreis-uber-den-immobilienberuf-sprechen/index.html": {
+    "sha256": "64b52a2401de9a2facecffbbad9d4765d9914f54e6649f7b75ec12e3d12963a4",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
-    "sha256": "160683b80baacdd465a1051eb2fee7af1e8446479ba4976550f98d829c128382",
-    "lastmod": "2026-10-29"
+  "de/ratgeber/immobilienberater-werden-diese-fahigkeiten-zahlen/index.html": {
+    "sha256": "314a520c0b8d189f1647005f8606593b61ae8307fe817ab5b6c4a3bb0e55c19a",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/organiser-suivi-premiers-contacts-immobiliers/index.html": {
-    "sha256": "c76a611644d275e45cb835d8aa01ea886cb44dfd3b1aa4894c3bd9df0a3622d1",
-    "lastmod": "2026-12-09"
+  "de/ratgeber/immobiliennetzwerk-wechseln-was-sollten-sie-prufen/index.html": {
+    "sha256": "2e7f9a93d51fd04990edbe34bd5f8ee3f0a3506e8bf78b7e5c42948302506892",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
-    "sha256": "437d8f3946cc559d4b390e6332f61d24babe24f509e2e0ac2fd8eb3ee0e88b17",
-    "lastmod": "2026-12-01"
+  "de/ratgeber/index.html": {
+    "sha256": "1d756ffdd1e77323d2bad6c4ada843a26cba30e8685ed37abf62888f741ed522",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
-    "sha256": "dc47104647e411d0581c30356d71627d11da2fa1e083344f5f45bc478401e444",
-    "lastmod": "2026-11-08"
+  "de/ratgeber/nebenberuflich-als-immobilienberater-starten/index.html": {
+    "sha256": "1b722725be2201a5bb53fbf40a7c55ee3e674baa805fb2398de6c4a5778f680b",
+    "lastmod": "2026-12-12"
   },
-  "en/conseils/reconversion-immobilier-sans-experience-commerciale/index.html": {
-    "sha256": "e988bd58301e243152e05b81ae6c84fd0f0d5f8ea1c8a04cbceac0e0de74359f",
-    "lastmod": "2026-10-29"
+  "de/ratgeber/quereinstieg-in-die-immobilienbranche-ohne-vertriebspraxis/index.html": {
+    "sha256": "5ca3d6e538bc3e94daa0e452d30d5e3f3d1a1ed5831e4321eae258e8af7fa7e8",
+    "lastmod": "2026-12-12"
+  },
+  "de/rechtliche-hinweise.html": {
+    "sha256": "be6ce8dd9aa6e6bfbb192befce3ff40555e2222958f27f11bb285df7659e598f",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/changing-property-networks-what-to-check/index.html": {
+    "sha256": "0dc00371a6b8b1f4a0a45b8873685c5ee3dd15d16c2ed94c014b0554a8bb1a6e",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/growing-a-property-team-while-looking-after-clients/index.html": {
+    "sha256": "67ecc5d5c66e4700262063158330211daaf61e52b15f3999752ebba6fed56c25",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/how-to-follow-up-with-your-first-property-contacts/index.html": {
+    "sha256": "d8b6a5792d49ccfbecc462718bd920744142c81471b71bbe5008ed45e6405b6c",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/how-to-prepare-for-your-first-property-seller-meeting/index.html": {
+    "sha256": "fdb90dc710b12f678b84c63d427e3d90324edebc5de793e015fe8a00a5ad3d14",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/how-to-tell-friends-you-work-in-property/index.html": {
+    "sha256": "f4485a1afaf42030d120a844adc2c76a941eb7a2ed296b3b8092cc00c761758c",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/index.html": {
+    "sha256": "99c5352ae2a7633680562b503b97b074777b558f81a17f66ac6db3fe2a28966b",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/moving-into-property-without-sales-experience/index.html": {
+    "sha256": "c12a78eb3e44031fe6d408ec3ca153d982f667de659da1ee0a028a9830abd6eb",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/new-property-consultants-essential-skills/index.html": {
+    "sha256": "5a8e4dc2e5d7285a6a99f7c5ad7d59023ad35be2bba1df8c4d1914f51085c355",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/starting-as-a-part-time-property-consultant/index.html": {
+    "sha256": "7d4ee8a5303848b66a553aac2358c39e164798149915ce6d6a389a9538dcea78",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/starting-in-property-how-to-choose-the-right-support/index.html": {
+    "sha256": "4c91097961364fcd8a150972f9b82be07a30b3fed13a9d05229921fe16dd9c6d",
+    "lastmod": "2026-12-12"
+  },
+  "en/guides/your-first-30-days-as-a-property-consultant/index.html": {
+    "sha256": "0d590ef341e5a7e75b2d4712278283c988efecdd0f6614257135900363a4454c",
+    "lastmod": "2026-12-12"
   },
   "en/index.html": {
-    "sha256": "43a166a051ac2dd6c12518f8c466f7937804f8404aa1e842aa3e49c8bb0c2d89",
-    "lastmod": "2026-10-30"
+    "sha256": "8d20eeb89d1cd79b2e1e895ec919f79424afb4061c44f14724a24c7c08065204",
+    "lastmod": "2026-12-12"
+  },
+  "en/legal-notice.html": {
+    "sha256": "1be6e3c89ab84b9e86693385f5754cc584f23c3a5d719b7bab4ee5779189432f",
+    "lastmod": "2026-12-12"
   },
   "es/aviso-legal.html": {
-    "sha256": "41951af2c9b0e263ea0229b36a3735d9ebb20af5087a7e38463bf96141f21e3c",
-    "lastmod": "2026-10-30"
+    "sha256": "47527afb057359403cb2104b3f6c5c078036036222c4bf7c9ad3cfa3448319b1",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/accompagnement-utile-debuter-immobilier/index.html": {
-    "sha256": "187599aeae426b96b928acff340502fc118e16800c3dfa652733410968b4ab43",
-    "lastmod": "2026-11-17"
+  "es/consejos/asesor-inmobiliario-principiante-habilidades-clave/index.html": {
+    "sha256": "5e71b2fccc574c6dfb01382b188f3f69730763f767792f4966b273ff5cdc8154",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/changer-reseau-immobilier-criteres-verifier/index.html": {
-    "sha256": "a5969c79b2b0b8123ca3d9a95a73f5a32c9ed17fa4b083a78e479e79c6179e56",
-    "lastmod": "2026-10-29"
+  "es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/index.html": {
+    "sha256": "38314ba58348b11427c6ff5f3f1485e923cf6f69bc7d5cdb573570578f5453f0",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/competences-prioritaires-debutant-immobilier/index.html": {
-    "sha256": "4d81891581031d7d8845b750b5e681b0dc1a821cd5ebabb87f5c5ee3ed019fc3",
-    "lastmod": "2026-11-10"
+  "es/consejos/como-contar-a-tus-conocidos-que-trabajas-en-inmobiliaria/index.html": {
+    "sha256": "5612a76205723db773a3edeb5305129162fb67c5f9dbdaaae75860d28d984b5c",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/demarrer-conseiller-immobilier-temps-partiel/index.html": {
-    "sha256": "9decb32a255d3dce56f6be1ca47f49f1de13496a1ea89de6728f9b29890ca9ea",
-    "lastmod": "2026-10-29"
+  "es/consejos/como-dar-seguimiento-a-tus-primeros-contactos-inmobiliarios/index.html": {
+    "sha256": "a182091cf8e195339fb57a725eff88925a3863321d7021e9eedcf0c2f21e3fa3",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/developper-equipe-immobiliere-sans-delaisser-clients/index.html": {
-    "sha256": "7200074f62b90fce35b358c9a4a6d75095e36aed9a4ab526ca762cb67487e14f",
-    "lastmod": "2026-11-24"
+  "es/consejos/como-preparar-tu-primera-cita-con-un-vendedor/index.html": {
+    "sha256": "0714403343d23133a993d4a4386e76e91e45221104babf134d48e28f762df41b",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/index.html": {
-    "sha256": "7321984d2d98cbe3b6fcc5e93b5ac71b8c4e6c06cd12590e39caedd053a611ea",
-    "lastmod": "2026-12-09"
+  "es/consejos/crear-un-equipo-inmobiliario-sin-descuidar-a-tus-clientes/index.html": {
+    "sha256": "10c18a9a4531da775ebe4c388ac302e1b26715160d71b8ab78107e22f78237ac",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
-    "sha256": "4e247933c4a8afa33fb4612cf50c2c0666bed9be63e678f7080d34645d279b74",
-    "lastmod": "2026-10-29"
+  "es/consejos/empezar-como-asesor-inmobiliario-a-tiempo-parcial/index.html": {
+    "sha256": "c1a2f2bc6e584cb9e0686950a875acf39301e5b24e690a3e7bf80afe4e79a09e",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/organiser-suivi-premiers-contacts-immobiliers/index.html": {
-    "sha256": "33115ba0004a2fc891c3a3adcc538fd0b8e55a00b1ce89bc31e4fdfc5aeea3bd",
-    "lastmod": "2026-12-09"
+  "es/consejos/empezar-en-inmobiliaria-con-el-apoyo-adecuado/index.html": {
+    "sha256": "74a857be401d6821dea635c7073ead6f8c84ced6e024fb48319f52d3279fa76d",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
-    "sha256": "6a1c24535bc015c069f0af678553b0cd5561fd38e1cb51c7b9c35f2b0a54846d",
-    "lastmod": "2026-12-01"
+  "es/consejos/index.html": {
+    "sha256": "1c755d9bb3b472b6046f02f7b2857b14db991b91f2bed1d9c34c31ed01ce3df0",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
-    "sha256": "1a9e6057e989fa874b7f902c75ba08c4be07b3d6c241974aace3cca6edd59ebd",
-    "lastmod": "2026-11-08"
+  "es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/index.html": {
+    "sha256": "45b90e567333de0a3d7ad746256dd2a2ed1ef3a0c2386befd79c0a00d935345d",
+    "lastmod": "2026-12-12"
   },
-  "es/conseils/reconversion-immobilier-sans-experience-commerciale/index.html": {
-    "sha256": "feaedc0828704497cec1dbeb95d02a1dacced2198f52dbf78a69fba89e25804b",
-    "lastmod": "2026-10-29"
+  "es/consejos/tus-primeros-30-dias-como-asesor-inmobiliario/index.html": {
+    "sha256": "0ace868ddc7465465e59b7fdcfdb85cf5627b012cdef7e07718044c3c8e2617a",
+    "lastmod": "2026-12-12"
   },
   "es/index.html": {
-    "sha256": "9be9eb0b9126435442647d0d85c200194f547d2fe7935a8ba8b7c58e110faa65",
-    "lastmod": "2026-10-30"
+    "sha256": "206f77425749f54a6859756b8974b64fbffe3e9179596b8f76e3b380fdc66437",
+    "lastmod": "2026-12-12"
   },
   "index.html": {
-    "sha256": "cd54800344a5ca3ed7cd16c60fd2f8decab8480ec305b3be393fed6ee43e4640",
-    "lastmod": "2026-10-30"
+    "sha256": "72c6982a7f7459592e8e5f88afa15296a7fb6fcca0a7e452a1222afea65e4e31",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/accompagnement-utile-debuter-immobilier/index.html": {
-    "sha256": "ab442c68b6b1cb54242d7fb91a479b6ec500e80525e9f700447fd26eb50ca1b1",
-    "lastmod": "2026-11-17"
+  "it/consigli/cambiare-rete-immobiliare-cosa-valutare/index.html": {
+    "sha256": "f8e1c9bf7ca881d964ee469c6a640a25b22762ef2d6ffeeedefd24a4befce008",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/changer-reseau-immobilier-criteres-verifier/index.html": {
-    "sha256": "d1b2b1961c49499cc27a3476dc017a2788d6c06f023fabec26e8250bf9e96f3e",
-    "lastmod": "2026-10-29"
+  "it/consigli/come-parlare-ai-conoscenti-del-tuo-lavoro-immobiliare/index.html": {
+    "sha256": "4e3493d4bb9e3843b151d98d776ee2c2733e57cc33dcd8e881153079d02f6a64",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/competences-prioritaires-debutant-immobilier/index.html": {
-    "sha256": "83fa7d42bf33431521a7ce63b9b73ac6270ca76c627b443494c86bba366ecb69",
-    "lastmod": "2026-11-10"
+  "it/consigli/come-preparare-il-primo-incontro-con-un-venditore/index.html": {
+    "sha256": "4bfcf51d4278300c86137e19277dd446505b84dce494290adc72a388aef0960b",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/demarrer-conseiller-immobilier-temps-partiel/index.html": {
-    "sha256": "b5c6da7e4174b4b5aad0a04b5046de10d80d47591e1e21bec6a70e6e61cbc4d4",
-    "lastmod": "2026-10-29"
+  "it/consigli/come-seguire-i-primi-contatti-immobiliari/index.html": {
+    "sha256": "378caf0e43ef871bb1d4f60fc5ac02f7863cf91c64cb22d16e628094876aa6c0",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/developper-equipe-immobiliere-sans-delaisser-clients/index.html": {
-    "sha256": "749818bf5af75ce5c1359a4916b59879713c0a4e776dc8151b648e93bbb87a08",
-    "lastmod": "2026-11-24"
+  "it/consigli/consulente-immobiliare-alle-prime-armi-competenze-chiave/index.html": {
+    "sha256": "a124c48fa0c65b107f8f4a1fa4176d62455bba187e07b931753354d73b4ae221",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/index.html": {
-    "sha256": "9abec51ac40dbd78b2762ada63f841b526717d05344b48ef9992a406f58be5ef",
-    "lastmod": "2026-12-09"
+  "it/consigli/far-crescere-un-team-immobiliare-senza-trascurare-i-clienti/index.html": {
+    "sha256": "72ab2cb6ebf0378b350511fa0d04974c4f615ba555a23679aaff64879a16c39d",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
-    "sha256": "8cb04ca30337d1fbfa08102316432855a49821fc45e87cb15c153060ae2bdfe0",
-    "lastmod": "2026-10-29"
+  "it/consigli/i-primi-30-giorni-da-consulente-immobiliare/index.html": {
+    "sha256": "4f124a9a81cb2274e163d975654990f027709be88c751f918acf22ca3c6ef0b6",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/organiser-suivi-premiers-contacts-immobiliers/index.html": {
-    "sha256": "9f364b738b0c2b21bf953c11220d9325ce0bf4ddd19b59f611dd73db69e7bb40",
-    "lastmod": "2026-12-09"
+  "it/consigli/index.html": {
+    "sha256": "f4c5063c7bd2ab477a93ac671f8a35a90a526a0f7224b218c5696c7e15f7120c",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
-    "sha256": "da78a3495c88725ebe9d242142530e02cdd70c65cdfce9d76da70cfdc0dff1ca",
-    "lastmod": "2026-12-01"
+  "it/consigli/iniziare-come-consulente-immobiliare-part-time/index.html": {
+    "sha256": "bd4cb3fe380187439cb34c70cc719bb4e4885efe3f08131fc99702b27525d511",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
-    "sha256": "a1cdd340da0dddebfaf56256c379fb370bb7e7ce90c24c7038716f11c84c3ad2",
-    "lastmod": "2026-11-08"
+  "it/consigli/iniziare-nellimmobiliare-con-il-giusto-affiancamento/index.html": {
+    "sha256": "d217bdebfe562b84da05aad368b426007f5b39a5b6375976619c0b2bdba9cb4d",
+    "lastmod": "2026-12-12"
   },
-  "it/conseils/reconversion-immobilier-sans-experience-commerciale/index.html": {
-    "sha256": "30a879ffe0611485a12cf0365bf5bbdf66ca42be1cfca5213d0b24e5adf3f71e",
-    "lastmod": "2026-10-29"
+  "it/consigli/passare-allimmobiliare-senza-esperienza-commerciale/index.html": {
+    "sha256": "ffd4d2314f25c7aae8d12e6c4e10bfe3cb6a96684e297e0a06d69b74132e48d9",
+    "lastmod": "2026-12-12"
   },
   "it/index.html": {
-    "sha256": "332bdb29ebfd7ad2a8dd917ea452104b60a58c06480420c303e8bafe87960604",
-    "lastmod": "2026-10-30"
+    "sha256": "a53d3685f120e53113c28f03c4fe1f16e4322bfaa302e5aee16116cad988314e",
+    "lastmod": "2026-12-12"
+  },
+  "it/note-legali.html": {
+    "sha256": "15c0bc9443a13df76b563a528ce7bbfb4f94fa5a72d0fe70b96fe4c601ae361c",
+    "lastmod": "2026-12-12"
   },
   "mentions-legales.html": {
-    "sha256": "600d378f785f2cc468d036df2ca37cb1f4bd8c05327a6564b7dfaf9d47b873ba",
-    "lastmod": "2026-10-30"
+    "sha256": "1f291c903fadb959f6b3a6a29eaf153544f50de73c4791ccb500e72b701dad4c",
+    "lastmod": "2026-12-12"
   },
   "preparer-mon-projet.html": {
-    "sha256": "f5ae0382f098f3d1e40d923e684a963180c4e6c1bf9912bea0b6221ebdb57cbb",
-    "lastmod": "2026-10-30"
+    "sha256": "fea65d4587f2c1c51b9028d56e331982a0aed57a533dfec2fc4acb9865f697e1",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/accompagnement-utile-debuter-immobilier/index.html": {
-    "sha256": "0c620f4ecb715d088cd1a1b9b08a1090bdddf5215764c9242813ad9d2aa3985e",
-    "lastmod": "2026-11-17"
+  "pt/aviso-legal.html": {
+    "sha256": "916745d3bf61ad107d5c3efbd8584cec4fcdc8dbe884e2437a28c2d94d288d4e",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/changer-reseau-immobilier-criteres-verifier/index.html": {
-    "sha256": "f096b7af848bb51082979d7060f1dad6f797b00e68082a25789be21f5a18ad28",
-    "lastmod": "2026-10-29"
+  "pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/index.html": {
+    "sha256": "cffde7380592ac07695c4c6e7dd6e613bbea8c3aeb49747a7942244e6e908e32",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/competences-prioritaires-debutant-immobilier/index.html": {
-    "sha256": "86cd411333301fb77b67a77789066fa2ef20518354c1769acf86783de94cff7d",
-    "lastmod": "2026-11-10"
+  "pt/conselhos/como-acompanhar-os-primeiros-contactos-imobiliarios/index.html": {
+    "sha256": "65222ebca50c1ba06d103a0120633f057765e2a59da789db1aa100106ac4d57c",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/demarrer-conseiller-immobilier-temps-partiel/index.html": {
-    "sha256": "0cece8f0ab5ee241fbe65d6b7e5ac5ad57a30feacaed2cbaa79b7c25098b578c",
-    "lastmod": "2026-10-29"
+  "pt/conselhos/como-comecar-no-imobiliario-com-o-apoio-certo/index.html": {
+    "sha256": "32d3e28826431cceb50294be673fa4cf62eebfd5109b5edf84513652f467aea7",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/developper-equipe-immobiliere-sans-delaisser-clients/index.html": {
-    "sha256": "8cce98a0e8c2463a25788ea9df8f7b83c1529a48779387378334537577d98f1e",
-    "lastmod": "2026-11-24"
+  "pt/conselhos/como-contar-aos-conhecidos-que-trabalhas-no-imobiliario/index.html": {
+    "sha256": "a649bd6353c61f4f073a9e3441c108b9e83181659915219b6dcf47e09b2bef42",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/index.html": {
-    "sha256": "6352b26860af6315034be1e89635bd3a5fc892a67f5dafcd32aafeb48ff70557",
-    "lastmod": "2026-12-09"
+  "pt/conselhos/como-preparar-a-primeira-reuniao-com-um-vendedor/index.html": {
+    "sha256": "47ada90e5f0d10751ebe25cba650e50de0dce58aa94cf6aae9b6830d4ec99ff5",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
-    "sha256": "2b0bf0b337aea3b271edd535386cc99309863af314bb34fcf70f8ce69d1cd790",
-    "lastmod": "2026-10-29"
+  "pt/conselhos/consultor-imobiliario-principiante-competencias-chave/index.html": {
+    "sha256": "99f74b0cfae3aa3cb2a38893014787f6e89d01ae476fbda0546e762b0dd4f8f2",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/organiser-suivi-premiers-contacts-immobiliers/index.html": {
-    "sha256": "58e763c5f8ee3364f2f21d941b79b9df4fd6649ed0f82de1cda873c027eb6783",
-    "lastmod": "2026-12-09"
+  "pt/conselhos/criar-uma-equipa-imobiliaria-sem-descurar-os-clientes/index.html": {
+    "sha256": "4b59028b79538c242de5cd82341ed7663280028b738775c3a6d386b8ed11c583",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/index.html": {
-    "sha256": "cb85cc93b3762aad650e5bfae8a7e99797daf7ca1c928c40877d432250a93f71",
-    "lastmod": "2026-12-01"
+  "pt/conselhos/index.html": {
+    "sha256": "2869dd759a8a63c54c215749304b32c2bf34bc83d7606ee517153d789235146c",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/presenter-activite-immobiliere-entourage-sans-insister/index.html": {
-    "sha256": "a920b217ebeb372c58454034fd9a0aa6006dd1edbf124d8cca698fbae675a041",
-    "lastmod": "2026-11-08"
+  "pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/index.html": {
+    "sha256": "56ff5dca1eeaa1c90c3da532dbe1bb60822976b719aa9f7c7bad17775189b485",
+    "lastmod": "2026-12-12"
   },
-  "pt/conseils/reconversion-immobilier-sans-experience-commerciale/index.html": {
-    "sha256": "1e5704bed79e86469c408245c6e594945a487791ca4126cf9f299cfc383db1df",
-    "lastmod": "2026-10-29"
+  "pt/conselhos/mudar-para-o-imobiliario-sem-experiencia-comercial/index.html": {
+    "sha256": "c6d84fc7303dd2d802a66cb4aa11e8a14250653d65747e898c6e81a44593b911",
+    "lastmod": "2026-12-12"
+  },
+  "pt/conselhos/os-primeiros-30-dias-como-consultor-imobiliario/index.html": {
+    "sha256": "8b50d0970e02d8a7cb137ebc5498ebdd4f04821515c7c4c5da1d4c937759ffe8",
+    "lastmod": "2026-12-12"
   },
   "pt/index.html": {
-    "sha256": "7109c9b0b093f41208085601ce8eca09f7a353b00d5b8df61e164aa705fb42f9",
-    "lastmod": "2026-10-30"
+    "sha256": "140a58d191711c84f733c76116a7342f2850ececa1cd9788410118adb5681e2b",
+    "lastmod": "2026-12-12"
   },
   "simulateur.html": {
-    "sha256": "59fc82ffa7c7051d610e33c2fae539b3fed9c42a36863a2afa2b8b60f658f972",
-    "lastmod": "2026-10-30"
+    "sha256": "d9b3d62f9d1c6ce3247a4ac8add7ac212d39f259cd6499dc12d89475ea83d28d",
+    "lastmod": "2026-12-12"
   }
 }

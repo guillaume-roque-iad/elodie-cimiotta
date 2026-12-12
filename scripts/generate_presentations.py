@@ -131,7 +131,7 @@ def replace_exactly_one(pattern, replacement, text, name):
 def render_page(original, lang, source, timezone, as_of):
     visible = sorted((event for event in source["events"] if lang in event["languages"]), key=lambda event: event_start(event, timezone))
     upcoming = [event for event in visible if event_start(event, timezone) > as_of]
-    archived = sorted(set(source["archivedDates"]) | {event["date"] for event in visible if event_start(event, timezone) <= as_of})
+    archived = sorted(set(source["archivedDates"]))
 
     def agenda(match):
         section = match.group(0)
