@@ -219,6 +219,22 @@ export default {
     if (url.pathname === '/api/contact') {
       return handleContact(request, env, ctx);
     }
-    return env.ASSETS.fetch(request);
+    const response = await env.ASSETS.fetch(request);
+    if (
+      (response.ok || response.status === 304) &&
+      (request.method === 'GET' || request.method === 'HEAD') &&
+      url.pathname.startsWith('/assets/') &&
+      /\.(?:css|js)$/.test(url.pathname) &&
+      url.searchParams.get('v')
+    ) {
+      const headers = new Headers(response.headers);
+      headers.set('Cache-Control', 'public, max-age=31536000, immutable');
+      return new Response(response.body, {
+        status: response.status,
+        statusText: response.statusText,
+        headers
+      });
+    }
+    return response;
   }
 };
