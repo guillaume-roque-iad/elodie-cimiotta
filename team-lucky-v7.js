@@ -63,7 +63,13 @@
       if (!group.children.length) group.remove();
     });
     var empty = document.querySelector('[data-agenda-empty]');
-    if (empty) empty.hidden = count > 0;
+    if (empty) {
+      empty.hidden = true;
+      empty.closest('.lucky-agenda').hidden = count === 0;
+      document.querySelectorAll('a[href="#presentations"]').forEach(function(link) {
+        link.hidden = count === 0;
+      });
+    }
     return expiredSelection;
   }
   refreshDates();
@@ -176,3 +182,25 @@
 
 // Reprise temporaire des coordonnées dans le même onglet, sans inscription automatique.
 (()=>{try{const key='lucky-simulation-contact',raw=sessionStorage.getItem(key);if(!raw)return;const data=JSON.parse(raw);sessionStorage.removeItem(key);if(Date.now()-data.at>30*60*1000)return;const form=document.querySelector('[data-contact-form]');if(!form)return;['name','email','phone','city'].forEach(name=>{const field=form.elements.namedItem(name);if(field&&!field.value)field.value=data[name]||'';});}catch{}})();
+
+// The simulator shortcut should never cover the opening buttons or the contact form.
+(() => {
+  const button = document.querySelector('.mobile-simulator-cta');
+  const hero = document.querySelector('.hero');
+  if (!button || !hero) return;
+  const contact = document.querySelector('.contact-section');
+  function updateShortcut() {
+    button.hidden = hero.getBoundingClientRect().bottom > 0 ||
+      (contact && contact.getBoundingClientRect().top < window.innerHeight);
+  }
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver(updateShortcut);
+    observer.observe(hero);
+    if (contact) observer.observe(contact);
+  } else {
+    addEventListener('scroll', updateShortcut, {passive: true});
+  }
+  addEventListener('resize', updateShortcut, {passive: true});
+  addEventListener('pageshow', updateShortcut);
+  updateShortcut();
+})();

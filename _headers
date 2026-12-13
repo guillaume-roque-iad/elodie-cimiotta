@@ -1,5 +1,5 @@
 https://team-lucky.com/*
-  Strict-Transport-Security: max-age=15552000
+  Strict-Transport-Security: max-age=31536000
 
 /team-lucky-home-v1.css
   Cache-Control: public, max-age=31536000, immutable
@@ -50,3 +50,17 @@ https://team-lucky.com/*
   Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60
 /en/guides/*
   Cloudflare-CDN-Cache-Control: public, max-age=300, stale-while-revalidate=60
+
+
+# Pages Functions set these same headers for the seven dynamic home pages.
+/*
+  Content-Security-Policy: frame-ancestors 'self'; base-uri 'self'; object-src 'none'
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Referrer-Policy: strict-origin-when-cross-origin
+  X-Content-Type-Options: nosniff
+
+/static/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/media/*
+  Cache-Control: public, max-age=31536000, immutable

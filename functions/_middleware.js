@@ -18,7 +18,10 @@ export function filterAgenda(html, now) {
       (option, start) => isUpcoming(start) ? option : '')
     .replace(/<optgroup\b[^>]*\bdata-meeting-format="[^"]*"[^>]*>\s*<\/optgroup>/g, '')
     .replace(/<p data-agenda-empty(?: hidden)?>/,
-      upcoming ? '<p data-agenda-empty hidden>' : '<p data-agenda-empty>');
+      '<p data-agenda-empty hidden>')
+    .replace(/<section\b[^>]*\bid="presentations"[^>]*>/,
+      tag => upcoming ? tag : tag.replace('<section ', '<section hidden '))
+    .replace(/<a href="#presentations"/g, upcoming ? '$&' : '<a hidden href="#presentations"');
 }
 
 export async function onRequest({ request, next }) {
@@ -39,10 +42,21 @@ export async function onRequest({ request, next }) {
     headers.delete(header);
   }
   if (new URL(request.url).hostname === 'team-lucky.com') {
-    headers.set('Strict-Transport-Security', 'max-age=15552000');
+    headers.set('Strict-Transport-Security', 'max-age=31536000');
   }
-  headers.set('Cache-Control', 'no-store');
-  headers.set('Cloudflare-CDN-Cache-Control', 'no-store');
-  const body = request.method === 'HEAD' ? null : filterAgenda(await response.text(), Date.now());
+  headers.set('Content-Security-Policy', "frame-ancestors 'self'; base-uri 'self'; object-src 'none'");
+  headers.set('Permissions-Policy', 'camera=(), microphone=(), geolocation=()');
+  headers.set('Referrer-Policy', 'strict-origin-when-cross-origin');
+  headers.set('X-Content-Type-Options', 'nosniff');
+  const now = Date.now();
+  const body = request.method === 'HEAD' ? null : filterAgenda(await response.text(), now);
+  // Never keep a registration open past the next session. HEAD and query
+  // responses revalidate immediately. The browser always revalidates HTML.
+  let ttl = body && !new URL(request.url).search ? 300 : 0;
+  for (const [, start] of (body || '').matchAll(/data-poa-start="([^"]+)"/g)) {
+    ttl = Math.min(ttl, Math.max(0, Math.floor((Date.parse(start) - now) / 1000)));
+  }
+  headers.set('Cache-Control', 'public, max-age=0, must-revalidate, s-maxage=' + ttl);
+  headers.set('Cloudflare-CDN-Cache-Control', 'public, max-age=' + ttl + ', must-revalidate');
   return new Response(body, { status: response.status, headers });
 }

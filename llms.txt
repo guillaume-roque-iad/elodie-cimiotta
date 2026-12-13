@@ -7,8 +7,8 @@ Team Lucky est un site indépendant d’équipe, non officiel iad France et iad 
 ## Informations principales
 
 - Élodie Cimiotta est conseillère et manager iad depuis 2018.
-- Son organisation compte 15 conseillers actifs.
-- Elle dispose d’une expérience professionnelle en France et en Espagne.
+- Son [profil immobilier](https://elodie-cimiotta-iad.com/) indique 15 conseillers actifs le 13 décembre 2026.
+- Team Lucky est l’équipe de conseillers immobiliers indépendants iad animée par Élodie Cimiotta. Membre d’iad España, elle accompagne les futurs conseillers en France et en Espagne. Pour les transactions, Élodie accompagne les acheteurs en France et les acheteurs et vendeurs sur la Costa Brava. En France, Guillaume Roque, conseiller iad France, prend en charge les estimations et les mandats de vente.
 - Les pages d’accueil sont disponibles en français, espagnol, catalan, portugais, italien, allemand et anglais. Cette disponibilité linguistique ne constitue pas une implantation dans chacun de ces pays.
 - Les conseils et les informations légales sont disponibles dans les sept langues du site.
 - Le simulateur et la préparation du projet sont disponibles en français ; le simulateur concerne les conditions iad France.
@@ -65,3 +65,28 @@ Team Lucky est un site indépendant d’équipe, non officiel iad France et iad 
 - [Comment développer une équipe immobilière sans délaisser ses propres clients ?](https://team-lucky.com/conseils/developper-equipe-immobiliere-sans-delaisser-clients/)
 - [Comment préparer son premier rendez-vous vendeur quand on débute dans l’immobilier ?](https://team-lucky.com/conseils/preparer-premier-rendez-vous-vendeur-conseiller-immobilier/)
 - [Comment organiser le suivi de ses premiers contacts immobiliers ?](https://team-lucky.com/conseils/organiser-suivi-premiers-contacts-immobiliers/)
+
+- [Élodie Cimiotta, fiche officielle iad España à Roses](https://www.iadespana.es/fr/conseiller-immobilier/elodie.cimiotta)
+
+## Guides par pays et par langue
+
+- [Rémunération iad France, commissions et frais](https://team-lucky.com/conseils/remuneration-conseiller-iad/)
+- [Devenir conseiller immobilier en Espagne avec iad](https://team-lucky.com/conseils/devenir-conseiller-immobilier-espagne/)
+- [Cómo ser asesor inmobiliario iad en España o Francia](https://team-lucky.com/es/consejos/empezar-como-asesor-inmobiliario-iad/)
+- [Comisiones y gastos de un asesor de iad France](https://team-lucky.com/es/consejos/comisiones-asesor-iad-francia/)
+- [Trabajar como asesor inmobiliario autónomo en España](https://team-lucky.com/es/consejos/trabajar-asesor-inmobiliario-espana/)
+- [Com ser assessor immobiliari d’iad a Espanya o França](https://team-lucky.com/ca/consells/comencar-com-a-assessor-immobiliari-iad/)
+- [Comissions i despeses d’un assessor d’iad France](https://team-lucky.com/ca/consells/comissions-assessor-iad-franca/)
+- [Treballar com a assessor immobiliari autònom a Espanya](https://team-lucky.com/ca/consells/treballar-assessor-immobiliari-espanya/)
+- [Come diventare consulente iad in Francia o in Spagna](https://team-lucky.com/it/consigli/diventare-consulente-immobiliare-iad/)
+- [Provvigioni e spese di un consulente iad France](https://team-lucky.com/it/consigli/provvigioni-costi-iad-francia/)
+- [Lavorare in proprio come consulente immobiliare in Spagna](https://team-lucky.com/it/consigli/lavorare-consulente-immobiliare-spagna/)
+- [Como ser consultor imobiliário iad em França ou Espanha](https://team-lucky.com/pt/conselhos/comecar-como-consultor-imobiliario-iad/)
+- [Comissões e despesas de um consultor da iad France](https://team-lucky.com/pt/conselhos/comissoes-custos-iad-franca/)
+- [Trabalhar como consultor imobiliário em Espanha](https://team-lucky.com/pt/conselhos/trabalhar-consultor-imobiliario-espanha/)
+- [Immobilienberater bei iad in Frankreich oder Spanien](https://team-lucky.com/de/ratgeber/immobilienberater-bei-iad-werden/)
+- [Provision und laufende Kosten bei iad France](https://team-lucky.com/de/ratgeber/provision-kosten-iad-frankreich/)
+- [Selbstständig als Immobilienberater in Spanien](https://team-lucky.com/de/ratgeber/immobilienberater-in-spanien/)
+- [How to become an iad property adviser in France or Spain](https://team-lucky.com/en/guides/become-an-iad-property-adviser/)
+- [iad France commission, fees and running costs](https://team-lucky.com/en/guides/iad-france-commission-and-costs/)
+- [Working as a self-employed property adviser in Spain](https://team-lucky.com/en/guides/working-as-a-property-adviser-in-spain/)
