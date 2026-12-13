@@ -201,8 +201,8 @@ body .role-note{display:flex;align-items:flex-start;justify-content:center;flex-
 .role-note summary{padding:0 6px;min-height:44px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem}
 .role-note summary a,.role-note summary .role-more,.ec-phone a,.ec-actions a,.ec-related a,.ec-article-action a,.guide-contact a,.ec-legal a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-weight:600;line-height:1.35}
 .role-note summary .role-more{margin:0;text-decoration:none}
-.role-note summary .role-more:after{content:" +";padding-left:4px}
-.role-note details[open] .role-more:after{content:" −"}
+.role-note summary .role-more:after{content:"+";display:inline-flex;align-items:center;justify-content:center;transform:none;width:1em;height:1em;font-size:1.125rem;border:0;margin:0 0 0 .15rem;vertical-align:baseline}
+.role-note details[open] .role-more:after{content:"−";transform:none}
 .role-note details[open]{max-width:min(100%,720px)}
 .ec-phone,.ec-actions,.ec-related{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;align-items:center;justify-content:center}
 .ec-phone a{gap:6px;color:#07374e;text-decoration:none}
@@ -268,6 +268,30 @@ body .role-note{display:flex;align-items:flex-start;justify-content:center;flex-
  .navbar .nb-brand .nb-logo.iad-real-estate{width:40px}
  .navbar .nb-personal-logo{width:42px}
  .navbar{padding-inline:4px;gap:3px}
- .role-note summary .role-more{font-size:0}.role-note summary .role-more:after{font-size:1.125rem}
+ .role-note summary .role-more{font-size:0;min-width:28px}.role-note summary .role-more:after{font-size:1.125rem;margin:0}
 }
 @media(max-width:330px){.navbar .nb-personal-logo{display:none}.navbar{flex-wrap:wrap;min-height:68px;height:auto}}
+
+/* Keep the phone numbers, referral and form controls readable on narrow screens. */
+@media(max-width:480px){
+ .navbar .menu-toggle{font-size:.875rem}
+ .ec-phone a{min-width:0;flex:1}
+ .role-note details{width:100%}
+ .role-note summary{line-height:1.35}
+ .role-note .role-more{min-width:28px}
+ .home-intro.hero .hero-tag{font-size:.875rem}
+ .article-hero .ec-actions{gap:.5rem 1rem}
+ .article-body .ec-budget{padding:16px}
+ .ec-actions a,.ec-article-action a,.guide-contact a{overflow-wrap:anywhere;max-width:100%}
+ .ec-criteria legend{line-height:1.4;max-width:100%;font-size:1rem}
+ .ec-criteria{padding:16px}
+ .metric strong{font-size:clamp(1.35rem,6.6vw,2rem)}
+}
+@media(min-width:641px) and (max-width:1100px){
+ .home-intro.hero .hero-action{padding:12px 14px;gap:8px}
+ .hero-action-copy{overflow-wrap:anywhere}
+}
+@media(max-width:355px){
+ .role-note summary a{font-size:.875rem}
+ .navbar .nb-personal-logo{display:none}
+}

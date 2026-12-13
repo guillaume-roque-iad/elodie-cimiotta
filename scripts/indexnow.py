@@ -70,7 +70,7 @@ def main():
         return
     key_url = ROOT + "/" + KEY_FILE
     pending = dict(pages)
-    deadline = time.monotonic() + 180
+    deadline = time.monotonic() + 480
     with ThreadPoolExecutor(max_workers=4) as pool:
         while time.monotonic() < deadline:
             if published((key_url, KEY.encode())):
