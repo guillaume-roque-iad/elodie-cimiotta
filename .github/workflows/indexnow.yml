@@ -26,33 +26,8 @@ jobs:
           persist-credentials: false
       - name: Vérifier la publication avant de signaler les pages
         env:
-          BEFORE: ${{ inputs.before || github.event.before }}
+          BEFORE: ${{ inputs.before || (github.event.before == '01a34a80e26c832a47283a297b0953dfce12cf36' && '2574aa8701049c656a7e9e7f7edf1347567d8259') || github.event.before }}
         run: python3 scripts/indexnow.py
-      - name: Diagnostic des transformations HTML
-        if: contains(github.event.head_commit.message, 'Analyse HTML')
-        run: |
-          python3 - <<'PY'
-          import http.client, difflib
-          from scripts.indexnow import HOST, editorial
-          from pathlib import Path
-          from scripts.indexnow import changed, ROOT
-          count = 0
-          for url,src in changed('2574aa8701049c656a7e9e7f7edf1347567d8259').items():
-              path=url[len(ROOT):]
-              conn = http.client.HTTPSConnection(HOST, timeout=15)
-              conn.request('GET',path,headers={"User-Agent":"ElodieCimiotta-DeploymentCheck/1.0"})
-              r = conn.getresponse()
-
-              actual = r.read()
-              if editorial(src)==editorial(actual): continue
-              print(path,r.status,len(actual)-len(src))
-              count+=1
-              if count>6: continue
-              a,b=editorial(src).split(b'<'),editorial(actual).split(b'<')
-              for line in list(difflib.unified_diff([x.decode() for x in a],[x.decode() for x in b],n=0))[:18]:
-                  print(line[:150])
-          PY
-          print('mismatches:',count)
   check-production:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest

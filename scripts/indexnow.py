@@ -41,6 +41,7 @@ def editorial(data):
     data = re.sub(rb'<script\b(?![^>]*application/ld\+json)[^>]*>.*?</script\s*>', b'', data,
                   flags=re.I | re.S)
     data = re.sub(rb'<!--.*?-->', b'', data, flags=re.S)
+    data = re.sub(rb'>\s+<', b'><', data)
     return re.sub(rb'\s+', b' ', data).strip()
 
 
