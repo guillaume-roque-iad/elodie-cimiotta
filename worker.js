@@ -218,7 +218,7 @@ async function handleContact(request, env, ctx) {
   return jsonResponse({ success: true }, 200);
 }
 
-const DIRECTORY_ROUTES = new Set(['/es', '/ca', '/conseils', '/es/consejos', '/ca/consells']);
+const DIRECTORY_ROUTES = new Set(['/es', '/ca', '/en', '/en/guides', '/conseils', '/es/consejos', '/ca/consells']);
 
 export default {
   async fetch(request, env, ctx) {

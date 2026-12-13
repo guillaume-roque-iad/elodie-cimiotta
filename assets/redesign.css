@@ -295,3 +295,24 @@ body .role-note{display:flex;align-items:flex-start;justify-content:center;flex-
  .role-note summary a{font-size:.875rem}
  .navbar .nb-personal-logo{display:none}
 }
+
+/* Four-language navigation and the original iad home pictogram. */
+body .role-note summary .ec-iad-mark{display:inline-block;width:30px;height:30px;flex-shrink:0;vertical-align:middle;object-fit:contain}
+html[lang=en] .article-body h2,html[lang=en] .article-hero h1{overflow-wrap:anywhere;text-wrap:balance}
+html[lang=en] .article-body .ec-references a{overflow-wrap:anywhere}
+html[lang=en] .article-body .ec-references li{margin-bottom:6px}
+html[lang=en] .article-body .ec-references{font-size:1rem}
+html[lang=en] .article-hero .lead{max-width:740px}
+html[lang=en] .article-body .local-view img{height:auto}
+@media(min-width:1321px) and (max-width:1460px){.navbar{padding-inline:16px;gap:12px}.navbar .nav-links{gap:10px}.navbar .nb-name{display:none}.navbar .nb-sep{display:none}}
+@media(max-width:480px){.navbar{padding-inline:5px;gap:4px}.navbar .menu-toggle{padding-inline:6px}.navbar .nb-brand{gap:3px}.navbar .nb-brand .nb-logo.iad-real-estate{width:44px}.navbar .nb-personal-logo{width:46px}.navbar .language-switcher{flex-shrink:0}body .role-note summary .ec-iad-mark{width:24px;height:24px}}
+@media(max-width:365px){.navbar .nb-personal-logo{display:none}.navbar .nb-brand .nb-logo.iad-real-estate{width:40px}}
+@media(max-width:319px){.navbar{flex-wrap:wrap;height:auto}}
+
+@media(max-width:440px){
+ body .role-note summary .ec-iad-mark{display:none}
+ body .role-note summary .role-more{font-size:0;min-width:24px}
+ body .role-note summary .role-more:after{font-size:1.125rem;margin:0}
+}
+html[lang=en] .ec-references a{font-size:1rem}
+html[lang=en] .article-body .guide-contact{margin-block:2rem}
