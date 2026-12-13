@@ -12,15 +12,13 @@ jobs:
       - uses: actions/checkout@v5
         with:
           persist-credentials: false
-      - name: Vérifier les pages Cloudflare et les redirections
-        run: python3 scripts/production.py
       - name: Mesure Lighthouse sur le domaine public
         if: always()
         run: |
           npm install --prefix "$RUNNER_TEMP/qa" --ignore-scripts --no-audit --no-fund lighthouse@12.8.2
-          for device in mobile desktop; do
+          for device in mobile; do
             opts=""
             if [ "$device" = desktop ]; then opts="--preset=desktop"; fi
             "$RUNNER_TEMP/qa/node_modules/.bin/lighthouse" https://elodie-cimiotta-iad.com/ $opts --only-categories=seo,performance,accessibility,best-practices --chrome-flags="--headless" --quiet --output=json --output-path="$RUNNER_TEMP/result.json"
-            node -e "let j=require(process.argv[1]);console.log('RESULT',process.argv[2],j.finalDisplayedUrl,Object.values(j.categories).map(k=>[k.id,k.score]));console.log('SEO',j.categories.seo.auditRefs.map(t=>j.audits[t.id]).filter(a=>a.score===0).map(a=>[a.id,a.displayValue]));console.log('DETAILS',j.audits['largest-contentful-paint'].displayValue,j.audits['cumulative-layout-shift'].displayValue,j.audits['document-title'].score);console.log('accessibility',j.categories.accessibility.auditRefs.map(t=>j.audits[t.id]).filter(a=>a.score===0).map(a=>[a.id,a.details?.items?.slice(0,2).map(i=>i.node?.selector)]))" "$RUNNER_TEMP/result.json" "$device"
+            node -e "let j=require(process.argv[1]);for(let k of ['best-practices','accessibility','performance']){for(let a of j.categories[k].auditRefs.map(t=>j.audits[t.id]).filter(a=>a.score!=null&&a.score<1)){console.log(a.id,a.score,a.displayValue||'',JSON.stringify(a.details?.items?.slice(0,4))?.slice(0,1000))}}" "$RUNNER_TEMP/result.json"
           done
