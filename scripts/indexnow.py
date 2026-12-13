@@ -36,6 +36,14 @@ def changed(before):
     return targets
 
 
+def editorial(data):
+    # Ignore injected scripts, retaining structured data, titles, canonical and body content.
+    data = re.sub(rb'<script\b(?![^>]*application/ld\+json)[^>]*>.*?</script\s*>', b'', data,
+                  flags=re.I | re.S)
+    data = re.sub(rb'<!--.*?-->', b'', data, flags=re.S)
+    return re.sub(rb'\s+', b' ', data).strip()
+
+
 def published(item):
     url, expected = item
     conn = http.client.HTTPSConnection(HOST, timeout=15)
@@ -43,13 +51,10 @@ def published(item):
         conn.request("GET", urlsplit(url).path, headers={"User-Agent": "ElodieCimiotta-DeploymentCheck/1.0"})
         res = conn.getresponse()
         data = res.read().strip()
-        if res.status == 200 and data == expected.strip():
+        if res.status == 200 and (data == expected.strip() or (url != ROOT + "/" + KEY_FILE and editorial(data) == editorial(expected))):
             return True
         if res.status == 403:
             raise RuntimeError("Publication check forbidden: " + url)
-        print(url, res.status, "length", len(data), "expected", len(expected.strip()), flush=True)
-        if res.status == 200 and len(data) != len(expected.strip()):
-            print("Response transformed or stale:", url, flush=True)
         return False
     except (OSError, http.client.HTTPException):
         return False
@@ -64,7 +69,7 @@ def main():
         return
     key_url = ROOT + "/" + KEY_FILE
     pending = dict(pages)
-    deadline = time.monotonic() + 600
+    deadline = time.monotonic() + 180
     with ThreadPoolExecutor(max_workers=4) as pool:
         while time.monotonic() < deadline:
             if published((key_url, KEY.encode())):
@@ -74,7 +79,7 @@ def main():
                 if not pending:
                     break
             print("Waiting for deployment:", len(pending), flush=True)
-            time.sleep(15)
+            time.sleep(30)
     if pending:
         raise RuntimeError("Deployment unconfirmed: " + ", ".join(sorted(pending)))
     body = json.dumps(dict(host=HOST, key=KEY, keyLocation=key_url, urlList=sorted(pages)))

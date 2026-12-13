@@ -20,13 +20,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
         with:
           fetch-depth: 0
           persist-credentials: false
       - name: Vérifier la publication avant de signaler les pages
         env:
-          BEFORE: ${{ inputs.before || (github.event.before == 'de1bb74be5f17db7a0767f348540127cac9a8e2f' && '2574aa8701049c656a7e9e7f7edf1347567d8259') || github.event.before }}
+          BEFORE: ${{ inputs.before || (github.event.before == 'f469e76de90455ce583a6f3e19fc556573ce8f66' && '2574aa8701049c656a7e9e7f7edf1347567d8259') || github.event.before }}
         run: python3 scripts/indexnow.py
   check-production:
     if: github.event_name == 'push'
