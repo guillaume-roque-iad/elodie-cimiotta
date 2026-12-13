@@ -192,6 +192,22 @@
   function initSecureForm(cfg) {
     var f = document.getElementById(cfg.formId);
     if (!f) return;
+    var info = f.querySelector('#seller-info');
+    var country = f.elements.pays;
+    var project = f.elements.projet;
+    if (info && country && project) {
+      function updateOrientation() {
+        var sale = project.value === 'Vendre mon bien' || project.value === 'Estimer mon bien';
+        var other = country.querySelector('[value="Autre"]');
+        if (sale && country.value === 'Autre') country.value = '';
+        other.hidden = other.disabled = sale;
+        country.required = sale;
+        info.hidden = !(sale && country.value === 'France');
+      }
+      f.addEventListener('change', updateOrientation);
+      window.addEventListener('pageshow', updateOrientation);
+      updateOrientation();
+    }
     var renderedAt = Date.now();
     var btn = f.querySelector('.fsub');
     var originalLabel = btn ? btn.textContent : '';
@@ -239,13 +255,18 @@
         rendered_at: renderedAt
       };
 
+      var failure = info && !info.hidden ? {
+        fr: 'Envoi impossible. Contactez Guillaume Roque au +33 6 62 10 83 96.',
+        es: 'No se ha podido enviar. Llame a Guillaume Roque al +33 6 62 10 83 96.',
+        ca: 'No s’ha pogut enviar. Truqui a Guillaume Roque al +33 6 62 10 83 96.'
+      }[document.documentElement.lang] : null;
       fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(payload)
       }).then(function (res) {
         return res.json().catch(function () { return {}; }).then(function (data) {
-          return { ok: res.ok, data: data };
+          return { ok: res.ok, status: res.status, data: data };
         });
       }).then(function (r) {
         submitting = false;
@@ -259,12 +280,12 @@
           // Le bouton est toujours réactivé et une nouvelle tentative reste possible,
           // y compris après un rejet antispam silencieux (jamais révélé à l'utilisateur).
           if (btn) { btn.textContent = originalLabel; btn.disabled = false; }
-          showFormError(errBox, resolveErrorMessage(r.data));
+          showFormError(errBox, (r.status === 502 && failure) || resolveErrorMessage(r.data));
         }
       }).catch(function () {
         submitting = false;
         if (btn) { btn.textContent = originalLabel; btn.disabled = false; }
-        showFormError(errBox, GENERIC_ERROR);
+        showFormError(errBox, failure || GENERIC_ERROR);
       });
     });
   }
