@@ -150,6 +150,11 @@ async function handleContact(request, env, ctx) {
   const ville = rawFields.ville;
   const pays = rawFields.pays;
   const projet = rawFields.projet;
+  const sale = projet === 'Vendre mon bien' || projet === 'Estimer mon bien';
+  if (sale && pays !== 'France' && pays !== 'Espagne') {
+    return jsonResponse({ success: false, error: 'Choisissez le pays du bien (France ou Espagne).' }, 400);
+  }
+  const recipient = sale && pays === 'France' ? 'guillaume.roque@iadfrance.fr' : RECIPIENT;
   const message = rawFields.message;
   const pageOrigine = rawFields.page_origine;
 
@@ -183,7 +188,7 @@ async function handleContact(request, env, ctx) {
       body: JSON.stringify({
         nom, email, telephone, ville, pays, projet, message,
         page_origine: pageOrigine,
-        destinataire: RECIPIENT
+        destinataire: recipient
       })
     });
 
@@ -206,7 +211,7 @@ async function handleContact(request, env, ctx) {
     console.error('contact_upstream_failed', err && err.message);
     return jsonResponse({
       success: false,
-      error: "L'envoi n'a pas pu être finalisé côté serveur. Merci de réessayer plus tard, ou de contacter Elodie directement par téléphone."
+      error: "L'envoi n'a pas pu être finalisé côté serveur. Merci de réessayer plus tard, ou de joindre directement votre conseiller par téléphone."
     }, 502);
   }
 
