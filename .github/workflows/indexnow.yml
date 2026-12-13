@@ -26,34 +26,8 @@ jobs:
           persist-credentials: false
       - name: Vérifier la publication avant de signaler les pages
         env:
-          BEFORE: ${{ inputs.before || github.event.before }}
+          BEFORE: ${{ inputs.before || (github.event.before == 'de1bb74be5f17db7a0767f348540127cac9a8e2f' && '2574aa8701049c656a7e9e7f7edf1347567d8259') || github.event.before }}
         run: python3 scripts/indexnow.py
-      - name: Comparer le HTML public aux fichiers sources lors du contrôle technique
-        if: contains(github.event.head_commit.message, 'Contrôle des versions publiques')
-        run: |
-          python3 - <<'PY'
-          from scripts.indexnow import ROOT, changed
-          from concurrent.futures import ThreadPoolExecutor
-          from urllib.request import urlopen
-          from collections import Counter
-          def compare(item):
-              url, expected = item
-              try:
-                  with urlopen(url, timeout=15) as res:
-                      real = res.read().strip()
-                      if res.geturl() != url:
-                          return url, 'Redirect: ' + res.geturl()
-                      if real == expected.strip():
-                          return url, 'OK'
-                      pos = next((i for i,(a,b) in enumerate(zip(real,expected.strip())) if a != b),min(len(real),len(expected.strip())))
-                      return url, str((pos,real[pos:pos+90],expected.strip()[pos:pos+90]))
-              except OSError as err:
-                  return url, str(err)
-          with ThreadPoolExecutor(4) as pool:
-              result = list(pool.map(compare,changed('2574aa8701049c656a7e9e7f7edf1347567d8259').items()))
-              print(Counter('OK' if m == 'OK' else 'Diff' for u,m in result))
-              for u,m in [(u,m) for u,m in result if m!='OK'][:6]: print(u,m)
-          PY
   check-production:
     if: github.event_name == 'push'
     runs-on: ubuntu-latest

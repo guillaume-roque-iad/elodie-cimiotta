@@ -6,7 +6,7 @@ import os
 import re
 import subprocess
 import time
-import urllib.request
+import http.client
 from urllib.parse import urlsplit
 from xml.etree import ElementTree
 
@@ -24,9 +24,6 @@ def changed(before):
             ["git", "diff", "--name-only", "--diff-filter=AMR", "-z", base, "HEAD", "--"]
         ).decode().split("\0"))
     files = diff(before)
-    # First activation includes the two preceding releases, once only.
-    if KEY_FILE in files and before == "b96c8652a616a66b699266c0330ae6ce20ffc9e6":
-        files = diff("2574aa8701049c656a7e9e7f7edf1347567d8259")
     targets = {}
     for loc in ElementTree.parse("sitemap.xml").iterfind(".//{*}loc"):
         url = loc.text
@@ -41,12 +38,23 @@ def changed(before):
 
 def published(item):
     url, expected = item
-    request = urllib.request.Request(url, headers={"Cache-Control": "no-cache"})
+    conn = http.client.HTTPSConnection(HOST, timeout=15)
     try:
-        with urllib.request.urlopen(request, timeout=12) as res:
-            return res.geturl() == url and res.read().strip() == expected.strip()
-    except OSError:
+        conn.request("GET", urlsplit(url).path, headers={"User-Agent": "ElodieCimiotta-DeploymentCheck/1.0"})
+        res = conn.getresponse()
+        data = res.read().strip()
+        if res.status == 200 and data == expected.strip():
+            return True
+        if res.status == 403:
+            raise RuntimeError("Publication check forbidden: " + url)
+        print(url, res.status, "length", len(data), "expected", len(expected.strip()), flush=True)
+        if res.status == 200 and len(data) != len(expected.strip()):
+            print("Response transformed or stale:", url, flush=True)
         return False
+    except (OSError, http.client.HTTPException):
+        return False
+    finally:
+        conn.close()
 
 
 def main():
@@ -70,12 +78,18 @@ def main():
     if pending:
         raise RuntimeError("Deployment unconfirmed: " + ", ".join(sorted(pending)))
     body = json.dumps(dict(host=HOST, key=KEY, keyLocation=key_url, urlList=sorted(pages)))
-    request = urllib.request.Request("https://api.indexnow.org/indexnow",
-        data=body.encode(), headers={"Content-Type": "application/json; charset=utf-8"})
-    with urllib.request.urlopen(request, timeout=30) as res:
+    conn = http.client.HTTPSConnection("api.indexnow.org", timeout=30)
+    try:
+        conn.request("POST", "/indexnow", body=body.encode(), headers={
+            "Content-Type": "application/json; charset=utf-8",
+            "User-Agent": "ElodieCimiotta-IndexNow/1.0"
+        })
+        res = conn.getresponse()
         print("IndexNow HTTP", res.status, "URLs", len(pages))
         if res.status not in (200, 202):
-            raise RuntimeError("Unexpected response")
+            raise RuntimeError("IndexNow: " + res.read(512).decode(errors="replace"))
+    finally:
+        conn.close()
 
 
 if __name__ == "__main__":
