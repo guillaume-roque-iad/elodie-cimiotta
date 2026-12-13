@@ -6,3 +6,4 @@ worker.js
 README-api-contact.md
 .github/
 scripts/indexnow.py
+scripts/check_dates.py

@@ -132,7 +132,7 @@
       b.setAttribute('role', 'dialog');
       b.setAttribute('aria-label', 'Consentement aux cookies');
       b.innerHTML =
-        '<p>Avec votre accord, Google Analytics mesure l’audience. <a href="/mentions-legales#rgpd">Confidentialité</a></p>' +
+        '<p>Autoriser Google Analytics à mesurer les visites ? <a href="/mentions-legales#rgpd">Confidentialité</a></p>' +
         '<div><button type="button" id="ccRefuse">Refuser</button>' +
         '<button type="button" id="ccAccept">Accepter</button></div>';
       document.body.appendChild(b);

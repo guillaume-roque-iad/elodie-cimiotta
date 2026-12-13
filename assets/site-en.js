@@ -132,7 +132,7 @@
       b.setAttribute('role', 'dialog');
       b.setAttribute('aria-label', 'Cookie preferences');
       b.innerHTML =
-        '<p>With your permission, we use Google Analytics to measure visits. <a href="/en/legal-and-privacy#rgpd">Privacy policy</a></p>' +
+        '<p>Allow Google Analytics to measure visits? <a href="/en/legal-and-privacy#rgpd">Privacy policy</a></p>' +
         '<div><button type="button" id="ccRefuse">Decline</button>' +
         '<button type="button" id="ccAccept">Accept</button></div>';
       document.body.appendChild(b);
