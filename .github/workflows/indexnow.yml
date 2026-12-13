@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - '**.html'
+      - '.github/workflows/indexnow.yml'
+      - 'worker.js'
+      - 'wrangler.toml'
       - '7c360ee960d1d44ef152b6b471339e40.txt'
   workflow_dispatch:
     inputs:
@@ -25,3 +28,45 @@ jobs:
         env:
           BEFORE: ${{ inputs.before || github.event.before }}
         run: python3 scripts/indexnow.py
+  check-production:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: Vérifier les redirections, les en-têtes et les fichiers publics
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import http.client, time, re
+          host = 'elodie-cimiotta-iad.com'
+          def check(path, status, header=None, value=None):
+              conn = http.client.HTTPSConnection(host, timeout=15)
+              try:
+                  conn.request('GET', path)
+                  r = conn.getresponse()
+                  data = r.read()
+                  actual = r.getheader(header, '') if header else ''
+                  print(path, r.status, actual, flush=True)
+                  assert r.status == status
+                  if header == 'Location':
+                      assert actual == value or actual == 'https://' + host + value
+                  if header == 'Cache-Control':
+                      assert set(value.split(', ')) <= set(map(str.strip,actual.split(',')))
+                  return data
+              finally:
+                  conn.close()
+          for attempt in range(8):
+              try:
+                  for directory in ['/es','/ca','/conseils','/es/consejos','/ca/consells']:
+                      check(directory + '?utm_source=test',308,'Location',directory + '/?utm_source=test')
+                      check(directory + '/',200)
+                  html = check('/',200).decode()
+                  for asset in re.findall(r'(?:href|src)="(/assets/[^"]+\.(?:css|js)\?v=[^"]+)"',html):
+                      check(asset,200,'Cache-Control','public, max-age=31536000, immutable')
+                  assert b'Contact: mailto:' in check('/.well-known/security.txt',200)
+                  assert check('/7c360ee960d1d44ef152b6b471339e40.txt',200).strip() == b'7c360ee960d1d44ef152b6b471339e40'
+                  break
+              except (AssertionError, OSError):
+                  if attempt == 7: raise
+                  time.sleep(20)
+          PY
