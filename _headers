@@ -1,3 +1,15 @@
+https://team-lucky.com/*
+  Strict-Transport-Security: max-age=15552000
+
+/team-lucky-home-v1.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/team-lucky-home-fr-v1.css
+  Cache-Control: public, max-age=31536000, immutable
+
+/montserrat-title-home-v1.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
 # Working files are public resources, not search landing pages.
 # Keep crawling allowed in robots.txt so engines can read this directive.
 /seo/*
@@ -12,16 +24,16 @@
 # These font filenames carry an explicit version. Use a new filename when
 # replacing their content; HTML and unversioned scripts keep their current cache.
 /montserrat-home-v10.woff2
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=31536000, immutable
 
 /montserrat-latin-v8.woff2
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=31536000, immutable
 
 /montserrat-latin-v9.woff2
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=31536000, immutable
 
 /montserrat-title-v12.woff2
-  Cache-Control: public, max-age=86400
+  Cache-Control: public, max-age=31536000, immutable
 
 # Editorial HTML only. Keep the form, simulator and rolling agenda outside this policy.
 /conseils/*

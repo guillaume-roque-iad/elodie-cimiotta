@@ -38,6 +38,9 @@ export async function onRequest({ request, next }) {
   for (const header of ['Content-Length', 'Content-Encoding', 'Last-Modified', 'ETag', 'Accept-Ranges']) {
     headers.delete(header);
   }
+  if (new URL(request.url).hostname === 'team-lucky.com') {
+    headers.set('Strict-Transport-Security', 'max-age=15552000');
+  }
   headers.set('Cache-Control', 'no-store');
   headers.set('Cloudflare-CDN-Cache-Control', 'no-store');
   const body = request.method === 'HEAD' ? null : filterAgenda(await response.text(), Date.now());
