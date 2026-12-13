@@ -1,0 +1,28 @@
+name: Contrôle des pages avant publication
+on:
+  push:
+    branches: [seo/controle-elodie-20261213]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Vérifier les dates sur deux exécutions
+        run: |
+          python3 scripts/check_dates.py e25eac2108824810485730bd68f1463b38d0126b
+          python3 scripts/check_dates.py HEAD
+      - name: Contrôler 12 pages et les formulaires sans envoi
+        if: always()
+        run: |
+          npm install --prefix "$RUNNER_TEMP/qa" --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
+          export NODE_PATH="$RUNNER_TEMP/qa/node_modules"
+          export CHROME="$(which google-chrome)"
+          python3 -m http.server 8123 --bind 127.0.0.1 >/dev/null 2>&1 &
+          sleep 1
+          node scripts/controle.cjs
