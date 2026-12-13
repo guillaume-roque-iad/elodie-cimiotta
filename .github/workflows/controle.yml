@@ -1,4 +1,4 @@
-name: Contrôle des pages avant publication
+name: Vérification du site publié et Lighthouse
 on:
   push:
     branches: [seo/controle-elodie-20261213]
@@ -7,22 +7,20 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 9
     steps:
       - uses: actions/checkout@v5
         with:
-          fetch-depth: 0
           persist-credentials: false
-      - name: Vérifier les dates sur deux exécutions
-        run: |
-          python3 scripts/check_dates.py e25eac2108824810485730bd68f1463b38d0126b
-          python3 scripts/check_dates.py HEAD
-      - name: Contrôler 12 pages et les formulaires sans envoi
+      - name: Vérifier les pages Cloudflare et les redirections
+        run: python3 scripts/production.py
+      - name: Mesure Lighthouse sur le domaine public
         if: always()
         run: |
-          npm install --prefix "$RUNNER_TEMP/qa" --ignore-scripts --no-audit --no-fund playwright-core@1.55.0
-          export NODE_PATH="$RUNNER_TEMP/qa/node_modules"
-          export CHROME="$(which google-chrome)"
-          python3 -m http.server 8123 --bind 127.0.0.1 >/dev/null 2>&1 &
-          sleep 1
-          node scripts/controle.cjs
+          npm install --prefix "$RUNNER_TEMP/qa" --ignore-scripts --no-audit --no-fund lighthouse@12.8.2
+          for device in mobile desktop; do
+            opts=""
+            if [ "$device" = desktop ]; then opts="--preset=desktop"; fi
+            "$RUNNER_TEMP/qa/node_modules/.bin/lighthouse" https://elodie-cimiotta-iad.com/ $opts --only-categories=seo,performance,accessibility,best-practices --chrome-flags="--headless" --quiet --output=json --output-path="$RUNNER_TEMP/result.json"
+            node -e "let j=require(process.argv[1]);console.log('RESULT',process.argv[2],j.finalDisplayedUrl,Object.values(j.categories).map(k=>[k.id,k.score]));console.log('SEO',j.categories.seo.auditRefs.map(t=>j.audits[t.id]).filter(a=>a.score===0).map(a=>[a.id,a.displayValue]));console.log('DETAILS',j.audits['largest-contentful-paint'].displayValue,j.audits['cumulative-layout-shift'].displayValue,j.audits['document-title'].score);console.log('accessibility',j.categories.accessibility.auditRefs.map(t=>j.audits[t.id]).filter(a=>a.score===0).map(a=>[a.id,a.details?.items?.slice(0,2).map(i=>i.node?.selector)]))" "$RUNNER_TEMP/result.json" "$device"
+          done
