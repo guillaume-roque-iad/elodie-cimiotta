@@ -202,6 +202,40 @@
       window.addEventListener('pageshow', updateOrientation);
       updateOrientation();
     }
+    // Le formulaire conserve les champs et le point de contact existants.
+    var criteria = f.querySelector('.ec-criteria');
+    if (criteria && project && country) {
+      function syncCriteria() {
+        var buy = project.value === 'Acheter un bien';
+        var value = (project.value === 'Estimer mon bien' || project.value === 'Vendre mon bien') && country.value === 'Espagne';
+        criteria.hidden = !(buy || value);
+        criteria.disabled = criteria.hidden;
+        var legend = criteria.querySelector('legend');
+        legend.textContent = buy ? legend.dataset.buy : legend.dataset.sell;
+        criteria.querySelector('label[data-buy]').hidden = !buy;
+        criteria.querySelector('label[data-sell]').hidden = !value;
+        criteria.querySelector('#ec-max').disabled = !buy;
+        criteria.querySelector('#ec-size').disabled = !value;
+      }
+      f.addEventListener('change', syncCriteria);
+      window.addEventListener('pageshow', syncCriteria);
+      document.querySelectorAll('a[data-search],a[data-value]').forEach(function (a) {
+        a.addEventListener('click', function () {
+          project.value = a.hasAttribute('data-search') ? 'Acheter un bien' : 'Estimer mon bien';
+          country.value = a.dataset.search || a.dataset.value || '';
+          project.dispatchEvent(new Event('change', {bubbles:true}));
+        });
+      });
+      syncCriteria();
+    }
+    function projectMessage(message) {
+      if (!criteria || criteria.hidden) return message;
+      var rows = [];
+      criteria.querySelectorAll('input').forEach(function(input) {
+        if (!input.disabled && input.value.trim()) rows.push(input.parentElement.textContent.trim() + ' : ' + input.value.trim());
+      });
+      return rows.concat(message).join('\n').trim();
+    }
     var renderedAt = Date.now();
     var btn = f.querySelector('.fsub');
     var originalLabel = btn ? btn.textContent : '';
@@ -243,7 +277,7 @@
         ville: get('ville'),
         pays: get('pays'),
         projet: get('projet'),
-        message: get('message'),
+        message: projectMessage(get('message')),
         page_origine: get('page_origine') || window.location.href,
         site_web: get('site_web'), // honeypot : transmis au serveur, jamais enregistré ni envoyé par email
         rendered_at: renderedAt
@@ -254,6 +288,12 @@
         es: 'No se ha podido enviar. Llame a Guillaume Roque al +33 6 62 10 83 96.',
         ca: 'No s’ha pogut enviar. Truqui a Guillaume Roque al +33 6 62 10 83 96.'
       }[document.documentElement.lang] : null;
+      if (payload.message.length > 5000) {
+        submitting = false;
+        if (btn) { btn.textContent = originalLabel; btn.disabled = false; }
+        showFormError(errBox, {fr:"Raccourcissez votre message et vos critères à 5 000 caractères.",es:"Reduzca el mensaje y los criterios a 5.000 caracteres.",ca:"Escurci el missatge i els criteris a 5.000 caràcters."}[document.documentElement.lang]);
+        return;
+      }
       fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
