@@ -1,0 +1,52 @@
+/* Shared responsive adjustments, loaded after the page-specific styles. */
+html body .topbar a{display:inline-flex;align-items:center;justify-content:center;min-height:36px;font-size:.875rem;line-height:1.35;white-space:normal;text-align:center;padding:5px 0}
+body .site-header .menu-toggle,body .site-header .nav-links a,body .site-header .language-bar a,body .site-footer a,body .article-breadcrumb,body .article-meta,body .eyebrow,body .lucky-agenda .agenda-checked,body .article-shell .source,body .hero-copy .microcopy{font-size:.875rem!important}
+body .site-header .menu-toggle,body .site-header .language-bar a{min-height:40px}
+body .site-header .language-bar .language-inner{width:100%;display:flex;flex-flow:row wrap;gap:0 12px;overflow:visible}
+body .site-footer .footer-links a,body .article-breadcrumb a,body .tl-links a,body .source a,body .article-shell li>a,body .new-article li>a,body .agenda-checked a,body .language-return a{display:inline-block;min-height:28px;line-height:1.75;max-width:100%;overflow-wrap:anywhere}
+body .site-footer .footer-links a,body .article-breadcrumb a{padding-block:3px}
+body .site-header .language-bar a:focus-visible,body .topbar a:focus-visible,body .site-footer a:focus-visible{outline:2px solid currentColor;outline-offset:1px}
+body input[type=checkbox],body .consent input[type=checkbox],#simq .lead-agreement input[type=checkbox]{width:24px!important;height:24px!important;flex:0 0 24px!important;accent-color:#006390}
+body .hero{padding-block:clamp(1.5rem,4vw,3.8rem) 3rem}
+body .hero .hero-copy h1{font-size:clamp(2rem,4.35vw,4.6rem);line-height:1.07;text-wrap:balance;overflow-wrap:anywhere;margin-block:1rem}
+body .hero-copy .hero-answer{margin-block:0;line-height:1.55}
+body .hero-copy .microcopy{margin-top:12px;line-height:1.5}
+body .hero .hero-actions{margin-top:1.15rem;gap:.65rem}
+body .article-shell .article-meta,body .new-article .article-meta{line-height:1.7}
+body .article-meta a,body .article-answer a,body .simulator-heading a:not(.btn),body .lead-agreement a{color:#005d83;text-decoration:underline;text-underline-offset:.2em}
+body .article-shell .article-answer a{font-weight:600}
+body .site-footer .footer-brand:after{content:"";display:block;width:54px;height:54px;flex-shrink:0;background:url('/gelules-iad/IAD_ICONS-08.png') center/contain no-repeat}
+body .site-footer .footer-brand{flex-wrap:wrap}
+body .simulator-heading:before{display:none}
+body .simulator-heading{padding-block:20px}
+body .simulator-heading h1{font-size:clamp(1.9rem,3.2vw,3rem);margin-block:.65rem}
+body .simulator-heading>p:first-of-type,body .simulator-heading>p.tl-method-intro{font-size:1rem;line-height:1.55;margin-bottom:12px;max-width:70ch}
+body .simulator-heading .btn{min-height:46px;color:white;background:#006390}
+body #simulator-frame,body #hypotheses-calcul{scroll-margin-top:10rem}
+body .simulator-heading .simulator-method{margin-top:12px}
+body .simulator-heading .tl-sim-nav{display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;font-size:.95rem}
+body .simulator-heading .tl-sim-nav a{min-height:32px;display:inline-flex;align-items:center}
+body .simulator-heading .tl-sim-nav a.btn{min-height:46px}
+body .site-header .language-return{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:2px 14px;padding:3px 8px;font-size:.875rem;color:#005c7e;background:#e9fcff}
+body .site-header .language-return a{color:inherit;text-decoration:underline}
+#simq .lead-agreement,#simq .lead-appointment-note{font-size:.9rem;line-height:1.6}
+#simq .tl-gross{font-size:1.4rem;line-height:1.35;color:#00587b;display:block;margin:.45rem 0}
+@media(max-width:760px){
+body .site-header .language-bar .language-inner{justify-content:center;padding:1px 5px;column-gap:4px;row-gap:0}
+body .site-header .language-inner>span{display:none}
+body .site-header .language-bar a{flex:none;padding:4px 5px;line-height:1.3;justify-content:center;min-height:36px}
+body .site-header .nav{min-height:60px;padding-block:6px}
+body .hero{padding-block:1.2rem 2.5rem}
+body .hero .hero-copy h1{font-size:clamp(1.82rem,7.8vw,2.4rem);margin-block:.75rem}
+body .hero-copy .eyebrow{letter-spacing:.04em}
+body .hero .hero-copy .hero-answer{font-size:1rem;line-height:1.45;margin:0 auto}
+body .hero .hero-actions{margin-top:.9rem;gap:.5rem}
+body .hero .hero-actions a.btn{min-height:46px;padding-block:11px}
+body .hero .hero-grid{gap:1.65rem}
+body .site-footer .footer-brand:after{width:46px;height:46px}
+body .simulator-heading{padding-block:12px}
+body .simulator-heading .tl-sim-nav{gap:.3rem .9rem}
+body .simulator-heading .tl-sim-nav a.btn{width:100%;justify-content:center}
+body .simulator-heading h1{font-size:clamp(1.6rem,6.4vw,2.1rem)}
+}
+@media(max-width:370px){body .site-header .team-signature{display:none}}

@@ -88,3 +88,36 @@ test('Middleware shares one snapshot, reuses it on outage and falls back on a co
   loader.mock.mockImplementation(async () => Response.redirect('https://invalid.example/', 301));
   assert.equal(await getAgenda(context), null);
 });
+
+test('Public HTML cache isolates languages and skips queries, cookies and stale sessions', async t => {
+  const clock=t.mock.method(Date,'now',()=>now);
+  const old=globalThis.caches;
+  t.after(()=>{globalThis.caches=old;});
+  let htmlReads=0; const store=new Map();
+  const address=k=>typeof k==='string'?k:k.url;
+  globalThis.caches={default:{
+    async match(key){return store.get(address(key))?.clone()},
+    async put(key,value){store.set(address(key),value.clone())}
+  }};
+  t.mock.method(globalThis,'fetch',async()=>new Response(agenda,{headers:{'Content-Type':'text/html'}}));
+  const read=(suffix='',headers={},method='GET')=>onRequest({
+    request:new Request('https://team-lucky.com/'+suffix,{headers,method}),waitUntil(){},
+    next:async()=>{htmlReads++;return new Response(home(suffix==='en/'?'en':'fr'),{headers:{'Content-Type':'text/html','Vary':'Accept-Encoding'}})}
+  });
+  assert.equal((await read()).headers.get('X-Team-Lucky-Cache'),'MISS');
+  assert.equal((await read()).headers.get('X-Team-Lucky-Cache'),'HIT');
+  assert.equal(htmlReads,1);
+  assert.match(await (await read('en/')).text(),/<html lang="en">/);
+  for(const [suffix,headers] of [['?test=1',{}],['',{Cookie:'test=1'}],['',{Authorization:'test'}]]) {
+    assert.equal((await read(suffix,headers)).headers.get('X-Team-Lucky-Cache'),null);
+  }
+  assert.equal((await read('',{},'HEAD')).headers.get('X-Team-Lucky-Cache'),null);
+  store.clear();
+  clock.mock.mockImplementation(()=>Date.parse(start)-7000);
+  assert.match((await read()).headers.get('Cache-Control'),/s-maxage=7$/);
+  const item=[...store.entries()].find(([k])=>k.includes('/home-'));
+  assert.match(item[1].headers.get('Cache-Control'),/max-age=6,/);
+  store.clear();
+  clock.mock.mockImplementation(()=>Date.parse(start));
+  assert.doesNotMatch(await (await read()).text(),/session=2027-04-06/);
+});

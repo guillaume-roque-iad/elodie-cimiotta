@@ -30,8 +30,19 @@ def generate(modified=None):
   if re.search(r'<meta\b[^>]*content=[\"\'][^\"\']*noindex',raw,re.I):continue
   expected=BASE+('/'+rel[:-10] if rel.endswith('index.html') else '/'+rel[:-5])
   if m.canonical!=[expected]:raise ValueError(f'{rel}: canonical {m.canonical}, expected {expected}')
+  # Article metadata records editorial dates, independent of global navigation changes.
+  ld=[json.loads(data) for data in re.findall(r'<script type="application/ld\+json">(.*?)</script>',raw,re.S)]
+  articles=[node for graph in ld for node in graph.get('@graph',[graph]) if node.get('@type')=='Article']
+  if len(articles)>1:raise ValueError(f'{rel}: duplicate Article graph')
   digest=hashlib.sha256(raw.encode()).hexdigest();old=state.get(rel,{})
-  if old.get('sha256')==digest:lastmod=old['lastmod']
+  if articles:
+   article=articles[0]
+   lastmod=article['dateModified']
+   if date.fromisoformat(article['datePublished'])>date.fromisoformat(lastmod):raise ValueError('Article predates its publication: '+rel)
+   visible_dates=set(re.findall(r'<time datetime="(\d{4}-\d\d-\d\d)"',raw))
+   if not {lastmod,article['datePublished']}<=visible_dates:raise ValueError('Article date not visible: '+rel)
+   if not modified and old.get('sha256')!=digest:raise ValueError(f'{rel}: verify Article dates and refresh manifest')
+  elif old.get('sha256')==digest:lastmod=old['lastmod']
   elif modified:lastmod=modified
   else:raise ValueError(f'{rel}: content changed; supply --modified with actual editorial change date')
   date.fromisoformat(lastmod)

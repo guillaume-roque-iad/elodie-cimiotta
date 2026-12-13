@@ -1,4 +1,4 @@
-# Team Lucky
+# Team Lucky iad — équipe immobilière d’Élodie Cimiotta
 
 > Site de présentation de l’accompagnement proposé par Élodie Cimiotta aux personnes qui envisagent de devenir conseillères ou conseillers immobiliers indépendants au sein du réseau iad.
 
@@ -7,7 +7,7 @@ Team Lucky est un site indépendant d’équipe, non officiel iad France et iad 
 ## Informations principales
 
 - Élodie Cimiotta est conseillère et manager iad depuis 2018.
-- Son [profil immobilier](https://elodie-cimiotta-iad.com/) indique 15 conseillers actifs le 13 décembre 2026.
+- [Élodie Cimiotta à Roses, profil officiel iad España](https://www.iadespana.es/fr/conseiller-immobilier/elodie.cimiotta).
 - Team Lucky est l’équipe de conseillers immobiliers indépendants iad animée par Élodie Cimiotta. Membre d’iad España, elle accompagne les futurs conseillers en France et en Espagne. Pour les transactions, Élodie accompagne les acheteurs en France et les acheteurs et vendeurs sur la Costa Brava. En France, Guillaume Roque, conseiller iad France, prend en charge les estimations et les mandats de vente.
 - Les pages d’accueil sont disponibles en français, espagnol, catalan, portugais, italien, allemand et anglais. Cette disponibilité linguistique ne constitue pas une implantation dans chacun de ces pays.
 - Les conseils et les informations légales sont disponibles dans les sept langues du site.
@@ -42,9 +42,7 @@ Team Lucky est un site indépendant d’équipe, non officiel iad France et iad 
 
 ## Contact
 
-- E-mail : elodie.cimiotta@iadespana.es
-- Espagne : +34 613 599 378
-- France : +33 6 42 34 46 12
+- [Échanger avec Élodie ou demander une présentation](https://team-lucky.com/#contact)
 
 ## Source officielle du réseau
 
@@ -90,3 +88,10 @@ Team Lucky est un site indépendant d’équipe, non officiel iad France et iad 
 - [How to become an iad property adviser in France or Spain](https://team-lucky.com/en/guides/become-an-iad-property-adviser/)
 - [iad France commission, fees and running costs](https://team-lucky.com/en/guides/iad-france-commission-and-costs/)
 - [Working as a self-employed property adviser in Spain](https://team-lucky.com/en/guides/working-as-a-property-adviser-in-spain/)
+
+## Rémunération et frais
+
+- [Commissions de transaction en France](https://www.join-iad.fr/remuneration/)
+- [Pack Premium et conditions Starter+ en France](https://www.join-iad.fr/pack-premium/)
+- [Production+ en 2025](https://www.join-iad.fr/dispositif-production-plus/). Les paliers détaillés du simulateur sont illustratifs. Confirmer les conditions en vigueur auprès d’iad France.
+- [Conditions en Espagne](https://www.join-iad.es/beneficios/). Les calculs français ne s’appliquent pas à une activité en Espagne.

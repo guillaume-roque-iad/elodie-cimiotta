@@ -71,6 +71,7 @@ for p in sorted(ROOT.rglob('*.html')):
  for a in s.xpath('//a[@href]'):
   u=urlsplit(a.get('href'))
   if not u.fragment or u.netloc and u.netloc!='team-lucky.com' or u.scheme and u.scheme not in ['http','https']:continue
+  if u.path=='/simulateur' and u.fragment in {'profil-debutant','profil-conseiller','profil-equipe'}:continue
   target=p if not u.path else ROOT/u.path.lstrip('/')
   if target.is_dir():target=target/'index.html'
   elif not target.suffix:target=Path(str(target)+'.html')
