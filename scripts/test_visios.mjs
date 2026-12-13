@@ -69,7 +69,8 @@ test('Middleware shares one snapshot, reuses it on outage and falls back on a co
     request:new Request('https://team-lucky.com/?private=1'), waitUntil() {},
     next:async () => new Response(home(),{headers:{'Content-Type':'text/html'}}),
   };
-  const loader = t.mock.method(globalThis, 'fetch', async url => {
+  const loader = t.mock.method(globalThis, 'fetch', async (url, init) => {
+    assert.equal(init.redirect, 'manual');
     assert.equal(url,'https://tribu-immo.com/presentation-opportunites-affaires');
     return new Response(agenda,{headers:{'Content-Type':'text/html'}});
   });
@@ -84,4 +85,6 @@ test('Middleware shares one snapshot, reuses it on outage and falls back on a co
   assert.equal(loader.mock.callCount(),2);
   cached = null;
   assert.equal(await (await onRequest(context)).text(),filterAgenda(home(), Date.now()));
+  loader.mock.mockImplementation(async () => Response.redirect('https://invalid.example/', 301));
+  assert.equal(await getAgenda(context), null);
 });

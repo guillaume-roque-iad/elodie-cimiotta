@@ -61,7 +61,8 @@ export async function getAgenda(context) {
   const controller = new AbortController();
   const timer = setTimeout(() => controller.abort(), 2800);
   try {
-    const response = await fetch(origin + path, {redirect:'error', signal:controller.signal});
+    // Older Pages compatibility dates support manual redirects. Reject 3xx via response.ok.
+    const response = await fetch(origin + path, {redirect:'manual', signal:controller.signal});
     if (!response.ok || !response.headers.get('content-type')?.includes('text/html')) throw new Error('Calendar unavailable');
     const sessions = parseAgenda(await response.text());
     const snapshot = {checked: Date.now(), sessions};
