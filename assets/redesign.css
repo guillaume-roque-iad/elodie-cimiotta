@@ -358,3 +358,15 @@ body #ccManage{font-size:.875rem!important;min-height:40px;display:inline-flex;a
 }
 @media(max-width:340px){.home-intro.hero .hero-btns{grid-template-columns:1fr}.home-intro.hero .hero-btns .hero-action{align-items:center;flex-direction:row;gap:10px}}
 @media(max-height:500px) and (orientation:landscape){body #ccBanner{flex-direction:row;align-items:center}body #ccBanner>div{width:auto;grid-template-columns:1fr 1fr}}
+
+@media(max-width:380px),(max-height:680px) and (max-width:760px){
+ .home-intro.hero .hero-tag{display:none}
+ .home-intro.hero{padding-block-start:14px}
+ .home-intro.hero h1{font-size:1.55rem;margin:0 0 10px;line-height:1.13}
+ .home-intro.hero .hero-sub{line-height:1.4;margin-bottom:10px}
+}
+@media(max-height:600px) and (max-width:760px){
+ .home-intro.hero>div:first-child{display:flex;flex-direction:column}
+ .home-intro.hero h1{order:-2}
+ .home-intro.hero .ec-first{order:-1}
+}

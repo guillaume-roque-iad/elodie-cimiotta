@@ -10,15 +10,15 @@ async function run(){
  p.on('pageerror',err=>errors.push(err.message));
  for(const path of ['/','/es/','/ca/','/en/','/agent-immobilier-francophone-roses.html','/en/estate-agent-roses.html','/a-propos-elodie-cimiotta.html','/en/about-elodie-cimiotta.html','/article-rosas-elodie.html','/en/guides/buying-property-in-spain.html','/en/guides/index.html','/article-dpe-herault-elodie.html']){
  const resp=await p.goto('http://127.0.0.1:8123'+path,{waitUntil:'load'}); assert.equal(resp.status(),200);
- for(const width of [390,320,1440]){
- await p.setViewportSize({width,height:width==1440?960:width===320?640:844});
+ for(const width of [390,320,360,1440]){
+ await p.setViewportSize({width,height:width==1440?960:width===320?568:width===360?640:844});
  await p.evaluate(()=>document.fonts.ready);
  await p.waitForTimeout(100);
  let data=await p.evaluate(()=>{
  const first=document.querySelector('.ec-first'),banner=document.querySelector('#ccBanner'),icon=document.querySelector('.ec-iad-mark');
  return {overflow:document.documentElement.scrollWidth-innerWidth,cta:first?.getBoundingClientRect().bottom,consent:banner?.offsetHeight,top:banner?.getBoundingClientRect().top,icon:icon?.naturalWidth&&icon.offsetWidth,broken:[...document.images].filter(el=>el.complete&&!el.naturalWidth).map(el=>el.src),choices:[...document.querySelectorAll('#ccBanner button')].map(b=>b.offsetHeight)};
  });
- console.log(path,width,JSON.stringify(data));
+ if(path==="/"||path==="/en/")console.log(path,width,JSON.stringify(data));
  if(data.overflow>1||!data.icon||data.broken.length||data.choices.length!==2||data.choices.some(h=>h<44)||data.cta>data.top) errors.push([path,width,data]);
  }
  if(path.includes('estate-agent')||path.includes('agent-immobilier')){
