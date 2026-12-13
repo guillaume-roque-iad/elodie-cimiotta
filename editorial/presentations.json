@@ -1,15 +1,20 @@
 {
   "timeZone": "Europe/Paris",
-  "verifiedOn": "2026-10-30",
-  "source": "Dates POA Narbonne validées ; visio et liens d'inscription repris de l'accueil français publié.",
+  "verifiedOn": "2026-12-13",
+  "source": "Rencontres de Narbonne validées par l’équipe. Copie de secours des visios publiées sur https://tribu-immo.com/presentation-opportunites-affaires",
   "venues": {
     "narbonne": {
       "name": "Narbonne",
-      "address": ["2 Espace Soleil, 11100 Narbonne", "Bâtiment C · 1er étage"]
+      "address": [
+        "2 Espace Soleil, 11100 Narbonne",
+        "Bâtiment C · 1er étage"
+      ]
     },
     "online": {
       "name": "Google Meet",
-      "address": ["Google Meet"]
+      "address": [
+        "Google Meet"
+      ]
     }
   },
   "archivedDates": [
@@ -17,18 +22,40 @@
     "2026-09-29",
     "2026-10-05",
     "2026-10-13",
-    "2026-10-27"
+    "2026-10-27",
+    "2026-11-10",
+    "2026-12-08"
   ],
   "events": [
     {
-      "id": "visio-2026-11-10",
-      "date": "2026-11-10",
+      "id": "visio-2026-12-22",
+      "date": "2026-12-22",
       "start": "18:30",
       "end": "19:15",
       "format": "visio",
       "venue": "online",
-      "languages": ["fr"],
-      "registrationUrl": "https://tribu-immo.com/presentation-opportunites-affaires?session=2026-11-10#inscription"
+      "languages": ["fr", "es", "ca", "pt", "it", "de", "en"],
+      "registrationUrl": "https://tribu-immo.com/presentation-opportunites-affaires?session=2026-12-22#inscription"
+    },
+    {
+      "id": "visio-2027-01-05",
+      "date": "2027-01-05",
+      "start": "18:30",
+      "end": "19:15",
+      "format": "visio",
+      "venue": "online",
+      "languages": ["fr", "es", "ca", "pt", "it", "de", "en"],
+      "registrationUrl": "https://tribu-immo.com/presentation-opportunites-affaires?session=2027-01-05#inscription"
+    },
+    {
+      "id": "visio-2027-01-19",
+      "date": "2027-01-19",
+      "start": "18:30",
+      "end": "19:15",
+      "format": "visio",
+      "venue": "online",
+      "languages": ["fr", "es", "ca", "pt", "it", "de", "en"],
+      "registrationUrl": "https://tribu-immo.com/presentation-opportunites-affaires?session=2027-01-19#inscription"
     },
     {
       "id": "narbonne-2027-01-12",

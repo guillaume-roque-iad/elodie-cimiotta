@@ -1,32 +1,27 @@
-# Agenda des présentations
+# Présentations du réseau iad sur Team Lucky
 
-`editorial/presentations.json` est la source des dates, horaires, lieux, langues proposées et liens d’inscription. Les heures sont interprétées dans le fuseau `Europe/Paris` ; le générateur calcule les décalages hiver/été et les libellés des sept langues sans utiliser le fuseau du navigateur.
+Les sept pages d’accueil reprennent automatiquement les visios ouvertes à l’inscription sur [Tribu Immo](https://tribu-immo.com/presentation-opportunites-affaires). Pour annoncer, décaler ou retirer une visio, mettre à jour sur Tribu Immo la carte de la séance et le choix correspondant du formulaire. Aucune deuxième saisie sur Team Lucky n’est nécessaire.
 
-Le calendrier reprend les trois POA de Narbonne du 12 janvier, du 20 avril et du 29 juin 2027, de 18 h 30 à 19 h 30. La visio du 10 novembre 2026 est terminée. Les liens français vers Tribu Immo et Billetweb, ainsi que les demandes via le formulaire dans les autres langues, sont conservés.
+## Affichage public
 
-## Mise à jour avant publication
+À la consultation, Cloudflare Pages appelle `functions/_middleware.js` sur les sept routes d’accueil. Le module `scripts/visios.mjs` lit la page publique française de Tribu Immo et croise les cartes en ligne avec les dates proposées par le formulaire. Les événements signalés comme annulés ou reportés sont exclus. Seuls les horaires en heure de Paris sont repris. Les liens d’inscription sont reconstruits sur le domaine officiel avec la date présélectionnée. Pour le catalan, l’inscription s’effectue en espagnol et le bouton le précise.
 
-1. Vérifier les nouvelles dates et liens auprès de leur source, puis modifier le JSON. Les événements passés peuvent rester dans `events` pour le suivi éditorial. Seules les dates saisies dans `archivedDates` sont affichées dans l’historique public.
-2. Régénérer les cartes, les choix du formulaire et les archives dans le HTML initial :
+La dernière lecture est partagée entre les langues pendant trois minutes par point de présence. Le HTML est mis en cache jusqu’à 90 secondes, au plus tard jusqu’à la prochaine séance. La date de vérification affichée correspond à la dernière lecture réussie. En cas d’indisponibilité, le site réutilise la dernière réponse valide conservée en cache jusqu’à 24 heures ou le calendrier de secours intégré aux pages. Le serveur et le navigateur retirent les cartes et les choix du formulaire dès le début de la séance.
 
-   ```sh
-   python3 scripts/generate_presentations.py --as-of 2026-12-12T13:00:00+01:00
-   ```
+Les réunions de Narbonne et l’historique restent gérés dans `editorial/presentations.json`. Le formulaire Team Lucky sert à contacter Élodie. Les inscriptions aux visios se font sur le formulaire de Tribu Immo. Les liens Billetweb des rencontres en salle sont conservés en français.
 
-   Remplacer la date de référence par celle de la publication. Une valeur sans fuseau est interprétée en heure de Paris. Sans `--as-of`, le script utilise l’heure courante. Le même JSON et la même référence produisent le même contenu.
+## Calendrier de secours et réunions en salle
 
-3. Contrôler le résultat sans écrire les fichiers, puis exécuter les régressions :
+Modifier le JSON pour les dates en salle, l’historique ou le renouvellement des dates de secours après vérification. Exécuter les commandes suivantes à la racine du dépôt. Le générateur accepte aussi `--as-of` suivi d’une date ISO pour les tests reproductibles.
 
-   ```sh
-   python3 scripts/generate_presentations.py --as-of 2026-12-12T13:00:00+01:00 --check
-   python3 scripts/test_presentations.py
-   node --check team-lucky-v7.js
-   ```
+```sh
+python3 scripts/generate_presentations.py
+python3 scripts/generate_presentations.py --check
+python3 scripts/test_presentations.py
+node --test scripts/test_visios.mjs
+node --check team-lucky-v7.js
+python3 scripts/generate_sitemap.py --modified "$(TZ=Europe/Paris date +%F)"
+python3 scripts/check_seo.py --allow-agenda-options
+```
 
-Le générateur ne modifie ni les métadonnées SEO, ni le sitemap, ni les autres champs du formulaire. Le contrôle `--check` signale un HTML à régénérer avec un code de sortie 1. Aucune inscription n’est envoyée par ces commandes.
-
-## Entre deux publications
-
-Cloudflare Pages exécute `functions/_middleware.js` sur les sept accueils définis par `_routes.json`. La réponse HTML écarte les cartes et les options expirées dès l'heure de début, en comparant leur horodatage ISO à l'heure serveur. Ces réponses sont servies avec `Cache-Control: no-store`. L’historique affiché reprend uniquement les dates d’archive renseignées explicitement dans le JSON.
-
-Le navigateur applique le même seuil aux pages laissées ouvertes. Il vérifie également le choix au moment de l'envoi du formulaire. Si l'événement sélectionné est expiré, il demande un nouveau choix.
+Les tests s’exécutent hors ligne et ne créent aucune inscription. Vérifier ensuite les cartes et la présélection sur la page publique sans soumettre le formulaire.

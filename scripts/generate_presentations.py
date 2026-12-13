@@ -96,13 +96,20 @@ def render_card(event, lang, source, timezone):
     venue = source["venues"][event["venue"]]
     badge = UI[lang]["online"] if event["format"] == "visio" else venue["name"]
     address = "<br>".join(escape(line) for line in venue["address"])
-    if lang == "fr":
-        online = event["format"] == "visio"
+    if event["format"] == "visio":
+        registration_lang = "es" if lang == "ca" else lang
+        prefix = "" if lang == "fr" else "/" + registration_lang
+        url = event["registrationUrl"].replace("https://tribu-immo.com/", "https://tribu-immo.com" + prefix + "/")
+        attributes = ' class="textlink" href="' + escape(url, quote=True) + '" data-evt="presentation-date"'
+        cta = {
+            "fr": "Je m’inscris gratuitement", "es": "Inscribirme gratis", "ca": "Inscripció gratuïta (en castellà)",
+            "pt": "Inscrever-me gratuitamente", "it": "Iscriviti gratis", "de": "Kostenlos anmelden",
+            "en": "Register for free",
+        }[lang] + " ↗"
+    elif lang == "fr":
         attributes = ' class="textlink" href="' + escape(event["registrationUrl"], quote=True) + '"'
-        if not online:
-            attributes += ' target="_blank" rel="noopener"'
-        attributes += ' data-evt="' + ("presentation-date" if online else "presentation-billetweb") + '"'
-        cta = "Je m’inscris gratuitement ↗" if online else "Je m’inscris sur Billetweb ↗"
+        attributes += ' target="_blank" rel="noopener" data-evt="presentation-billetweb"'
+        cta = "Je m’inscris sur Billetweb ↗"
     else:
         attributes = ' href="' + UI[lang]["contact"] + '" data-presentation="' + escape(event_label(event, lang, source), quote=True) + '"'
         cta = UI[lang]["cta"]

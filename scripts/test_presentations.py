@@ -21,7 +21,7 @@ class PresentationTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.source, cls.timezone = load_source()
-        cls.now = parse_as_of("2026-10-30T10:00:00+01:00", cls.timezone)
+        cls.now = parse_as_of("2026-12-13T10:00:00+01:00", cls.timezone)
         cls.pages = {lang: (ROOT / ("index.html" if lang == "fr" else lang + "/index.html")).read_text() for lang in LANGUAGES}
 
     def render(self, lang, at=None):
@@ -35,14 +35,14 @@ class PresentationTests(unittest.TestCase):
         self.assertEqual(localized_date("2027-06-29", "en"), "June 29, 2027")
 
     def test_cards_clicks_and_submitted_values_agree_in_all_languages(self):
-        expected_dates = ["2027-01-12", "2027-04-20", "2027-06-29"]
+        expected_dates = ["2026-12-22", "2027-01-05", "2027-01-12", "2027-01-19", "2027-04-20", "2027-06-29"]
         for lang in LANGUAGES:
             with self.subTest(language=lang):
                 page = self.render(lang)
                 page_cards = cards(page)
                 choices = {identifier: (start, unescape(value), unescape(text)) for start, identifier, value, text in options(page)}
-                self.assertEqual(len(choices), 4 if lang == "fr" else 3)
-                self.assertEqual([start[:10] for start, _, _ in page_cards], (["2026-11-10"] if lang == "fr" else []) + expected_dates)
+                self.assertEqual(len(choices), len(expected_dates))
+                self.assertEqual([start[:10] for start, _, _ in page_cards], expected_dates)
                 for start, identifier, card in page_cards:
                     choice_start, value, text = choices[identifier]
                     date_text = localized_date(start[:10], lang)
@@ -50,20 +50,24 @@ class PresentationTests(unittest.TestCase):
                     self.assertIn(date_text, unescape(card))
                     self.assertIn(date_text, value)
                     self.assertIn(date_text, text)
-                    if lang != "fr":
+                    if identifier.startswith("visio-"):
+                        prefix = "" if lang == "fr" else "/" + ("es" if lang == "ca" else lang)
+                        self.assertIn(f'href="https://tribu-immo.com{prefix}/presentation-opportunites-affaires?session={start[:10]}#inscription"', card)
+                    elif lang != "fr":
                         click_value = re.search(r'\bdata-presentation="([^"]+)"', card).group(1)
                         self.assertEqual(unescape(click_value), value)
 
     def test_french_destinations_and_translated_contact_flow_are_preserved(self):
         fr = self.render("fr")
-        self.assertIn('href="https://tribu-immo.com/presentation-opportunites-affaires?session=2026-11-10#inscription"', fr)
+        self.assertIn('href="https://tribu-immo.com/presentation-opportunites-affaires?session=2026-12-22#inscription"', fr)
         for suffix in ("1", "2", "3"):
             self.assertIn('href="https://www.billetweb.fr/decouvrez-le-metier-de-conseiller-immobilier-iad-presentation-a-narbonne' + suffix + '"', fr)
         self.assertEqual(len(re.findall(r'<optgroup\b[^>]*data-meeting-format', fr)), 2)
         self.assertIn("Je souhaite d’abord des informations", fr)
         for lang, anchor in (("es", "#contacto"), ("ca", "#contacte"), ("pt", "#contact"), ("it", "#contact"), ("de", "#contact"), ("en", "#contact")):
-            for _, _, card in cards(self.render(lang)):
-                self.assertIn('href="' + anchor + '"', card)
+            for _, identifier, card in cards(self.render(lang)):
+                if identifier.startswith("narbonne-"):
+                    self.assertIn('href="' + anchor + '"', card)
 
     def test_expired_dates_are_only_in_archive_in_initial_html(self):
         for lang in LANGUAGES:

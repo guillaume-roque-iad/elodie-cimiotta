@@ -36,11 +36,13 @@
   }
 
 
-  // Dates and labels are generated into the initial HTML from one agenda source.
-  // This guard only expires choices between deployments; it never invents dates.
+  // The server merges live online sessions with local dates. Expire them even in an open tab.
   var presentationSelect = document.getElementById('presentation');
   var expiredSelection = false;
+  var agendaTimer;
   function refreshDates() {
+    clearTimeout(agendaTimer);
+    var nextStart = Infinity;
     var now = Date.now();
     var count = 0;
     document.querySelectorAll('[data-poa-start]').forEach(function(card) {
@@ -48,6 +50,7 @@
       if (!Number.isFinite(start) || start <= now) {
         card.remove();
       } else {
+        nextStart = Math.min(nextStart, start);
         count++;
       }
     });
@@ -70,6 +73,7 @@
         link.hidden = count === 0;
       });
     }
+    if (count) agendaTimer = setTimeout(refreshDates, Math.min(nextStart - now, 2147483647));
     return expiredSelection;
   }
   refreshDates();
@@ -89,7 +93,7 @@
         event.preventDefault();
         return;
       }
-      // French external registration links keep their existing destination.
+      // External registration links keep their existing destination.
       if (!link.hasAttribute('data-presentation') || !presentationSelect) return;
       var option = Array.from(presentationSelect.options).find(function(candidate) {
         return candidate.dataset.presentationId === link.dataset.presentationId;
