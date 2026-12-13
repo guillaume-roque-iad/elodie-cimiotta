@@ -67,12 +67,12 @@ body :is(.nb-cta,.btn-w,.scard-btn,.btn-estim,.dev-cta,.fsub,.hb-primary,.cta-bo
 }
 body :is(.nb-cta,.btn-w,.scard-btn,.btn-estim,.dev-cta,.fsub,.hb-primary,.cta-box a):not(.secondary):not(.hb-ghost):hover{background:#006B9A!important;color:#fff!important;border-color:#006B9A;text-decoration:underline;text-underline-offset:3px;transform:none}
 body :is(.nb-cta,.btn-w,.scard-btn,.btn-estim,.dev-cta,.fsub,.hb-primary,.cta-box a):not(.secondary):not(.hb-ghost):active{background:#00B4EC!important;color:#000!important;border-color:#00B4EC}
-body .home-intro .btn-w.secondary,body .hb-ghost,body #ccRefuse{
+body .home-intro .btn-w.secondary,body .hb-ghost{
  display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:48px;max-width:100%;padding:14px 26px;background:#fff!important;color:#000!important;border:1px solid #00B4EC!important;border-radius:999px;font-family:Montserrat,Helvetica,Arial,sans-serif;font-weight:700;font-style:italic;line-height:1.4;text-align:center;text-decoration:none;box-shadow:none;transform:none;
 }
 body .home-intro .btn-w.secondary::after,body .hb-ghost::after{content:'→';font-size:22px;font-style:normal;line-height:1;color:#007DAF}
-body .home-intro .btn-w.secondary:hover,body .hb-ghost:hover,body #ccRefuse:hover{background:#E9FCFF!important;text-decoration:underline;text-underline-offset:3px;transform:none}
-body .home-intro .btn-w.secondary:active,body .hb-ghost:active,body #ccRefuse:active{background:#95EBFF!important}
+body .home-intro .btn-w.secondary:hover,body .hb-ghost:hover{background:#E9FCFF!important;text-decoration:underline;text-underline-offset:3px;transform:none}
+body .home-intro .btn-w.secondary:active,body .hb-ghost:active{background:#95EBFF!important}
 body .home-intro .btn-o{background:transparent;border:0;color:#007DAF;font-style:normal;font-weight:600;text-decoration:none;padding:12px 8px}
 body .home-intro .btn-o:hover{color:#006390;text-decoration:underline;text-underline-offset:3px}
 body :is(.menu-toggle,.btab,.avbtn){border:1px solid #000;background:#fff;color:#000;border-radius:999px;font-family:Montserrat,Helvetica,Arial,sans-serif;font-weight:600;font-style:normal;box-shadow:none}
@@ -80,8 +80,8 @@ body :is(.menu-toggle,.btab,.avbtn):hover{background:#fff;text-decoration:underl
 body :is(.menu-toggle,.btab,.avbtn):active{background:#00B4EC;color:#000}
 body .btab.active,body .menu-toggle[aria-expanded="true"]{background:#95EBFF;color:#000;border-color:#000}
 body .language-switcher{border-color:#000}.language-switcher a[aria-current="page"]{background:#95EBFF}.language-switcher a:hover{text-decoration:underline;text-underline-offset:3px}.language-switcher a:active{background:#00B4EC}
-body #ccAccept{background:#007DAF!important;color:#fff!important;border:1px solid #007DAF!important;border-radius:999px;font-weight:700;font-style:italic;min-height:48px}
-body #ccAccept:hover{background:#006B9A!important;text-decoration:underline}body #ccAccept:active{background:#00B4EC!important;color:#000!important}
+
+
 body :is(.nb-cta,.btn-w,.btn-o,.scard-btn,.btn-estim,.dev-cta,.fsub,.hb-primary,.hb-ghost,.cta-box a,.btab,.menu-toggle,.avbtn,#ccAccept,#ccRefuse):focus-visible{outline:3px solid #006390;outline-offset:4px}
 body button.fsub:disabled:not(.secondary):not(.hb-ghost){background:#D0CDC6!important;color:#333!important;border-color:#D0CDC6!important;text-decoration:none;cursor:wait;opacity:1}
 body .avbtn:disabled{background:#f1ece5;color:#3c4a5f;border-color:#D0CDC6;text-decoration:none;cursor:default}
@@ -136,3 +136,62 @@ body .avbtn{transition:none}
 @media(min-width:1251px) and (max-width:1320px){.navbar .menu-toggle{display:block;margin-left:auto}.navbar .nav-links{display:none;position:absolute;top:100%;left:0;right:0;background:#fff;padding:22px 6vw;border-bottom:1px solid #e4e7eb;align-items:stretch}.navbar .nav-links.is-open{display:flex;flex-direction:column}.navbar .language-switcher{margin-left:0}}
 @media(max-width:1320px){.navbar .nav-links{gap:10px}.navbar .nav-links>a.nav-pill{justify-content:flex-start;min-height:48px;padding:14px 18px;font-size:14px}.navbar .nav-links .nb-cta{margin-left:0;white-space:normal}.navbar{padding-inline:24px}}
 @media(max-width:640px){.navbar{padding-inline:16px;gap:4px 12px}.navbar .nav-links{padding:20px 24px}}
+
+/* Navigation et premier écran */
+.navbar .menu-toggle,.navbar .language-switcher a{box-sizing:border-box;min-width:44px;min-height:44px}
+.navbar .language-switcher a:focus-visible,.role-note :focus-visible{outline:2px solid #006390;outline-offset:1px}
+.role-note{background:#e9fcff;color:#123b51;text-align:center;font-size:14px;line-height:1.55}
+.role-note summary{list-style:none;cursor:pointer;line-height:1.4;padding:12px 4px}
+.role-note summary::-webkit-details-marker{display:none}
+.role-note a,.role-note .role-more{color:#005d80;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.role-note .role-more{margin-left:10px}
+.role-more:after{content:"";display:inline-block;width:.45em;height:.45em;margin:0 .2em .2em .55em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+details[open] .role-more:after{transform:rotate(225deg);vertical-align:-.22em}
+.role-note details p{max-width:850px;margin:0 auto;padding:2px 18px 16px;font-size:14px;text-align:left;color:inherit}
+.home-intro.hero h1 em{display:block}
+@media(max-width:640px){
+ html{scroll-padding-top:80px}
+ .navbar{display:flex;flex-flow:row nowrap;justify-content:space-between;height:72px;min-height:72px;padding:0 3vw;gap:6px;box-sizing:border-box}
+ .navbar .nb-brand{gap:7px;flex-shrink:0}
+ .navbar .nb-brand .nb-logo.iad-real-estate{width:clamp(44px,14vw,70px);height:auto}
+ .navbar .nb-personal-logo{width:clamp(46px,15vw,62px);height:auto}
+ .navbar .menu-toggle{margin:0;padding:6px 10px;font-size:12px}
+ .navbar .language-switcher{margin:0;padding:1px;gap:0}
+ .navbar .language-switcher a{padding:0;font-size:12px}
+ .navbar .nav-links{top:100%;max-height:calc(100dvh - 200px);overflow:auto}
+ body .role-note{font-size:clamp(10px,2.95vw,14px)!important}
+ .role-note summary{padding:13px 3px;letter-spacing:-.02em}
+ .role-note .role-more{margin-left:2px}
+ .role-more:after{margin-left:.32em}
+ .role-note a,.role-note .role-more{font-weight:500}
+ .home-intro.hero{padding:26px 5vw 40px;min-height:0;gap:30px}
+ .home-intro.hero>div:first-child{width:100%;min-width:0}
+ .home-intro.hero .hero-tag{font-size:12px;letter-spacing:.06em;margin-bottom:12px}
+ .home-intro.hero h1{font-size:clamp(22px,6.1vw,38px);letter-spacing:-.04em;line-height:1.2;margin:0 0 16px}
+ .home-intro.hero h1 em{margin-top:4px}
+ .home-intro.hero .hero-sub{font-size:16px;line-height:1.5;margin:0 0 12px}
+ .home-intro.hero .hero-intro-name{font-size:14px;line-height:1.5;margin:0 0 20px}
+ .home-intro.hero .hero-btns{gap:10px;margin-bottom:18px}
+ .home-intro.hero .hero-action{min-height:72px;padding:12px 18px}
+}
+@media(max-width:365px){
+ .navbar{padding:0 5px;gap:3px}
+ .navbar .nb-brand{gap:3px}
+ .navbar .menu-toggle{padding:4px 6px}
+ .role-more:after{display:none}
+ .role-note .role-more{margin-left:1px}
+ .home-intro.hero h1{font-size:6vw}
+}
+@media(max-width:304px){.navbar{height:auto;flex-wrap:wrap;justify-content:center}}
+/* Consentement */
+#ccBanner{box-sizing:border-box;position:fixed;inset:auto 0 0;z-index:99999;background:#fff;border-top:1px solid #d0e7f0;box-shadow:0 -4px 20px #0001;display:flex;align-items:center;justify-content:center;gap:18px;padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));max-height:70vh;overflow:auto}
+#ccBanner p{margin:0;font:500 13px/1.4 Montserrat,Arial,sans-serif;color:#21374a;text-align:center}
+#ccBanner p a{font:inherit;color:#005d80;text-decoration:underline}
+#ccBanner>div{display:grid;grid-template-columns:repeat(2,minmax(110px,1fr));gap:10px}
+body #ccBanner button{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border:1px solid #007daf!important;background:#fff!important;color:#005d80!important;border-radius:999px;font:700 13px/1.35 Montserrat,Arial,sans-serif;cursor:pointer}
+body #ccBanner button:hover,body #ccBanner button:focus-visible{background:#e9fcff!important;color:#005d80!important;text-decoration:underline}
+@media(max-width:760px){
+ #ccBanner{flex-direction:column;justify-content:flex-start;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px));gap:7px}
+ #ccBanner>div{width:min(100%,360px);grid-template-columns:1fr 1fr}
+ #ccBanner p{font-size:12px;line-height:1.4}
+}

@@ -131,16 +131,10 @@
       b.id = 'ccBanner';
       b.setAttribute('role', 'dialog');
       b.setAttribute('aria-label', 'Consentiment de galetes');
-      b.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#fff;border-top:1px solid #e5e5e5;box-shadow:0 -4px 20px rgba(0,0,0,.12);padding:16px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;font-family:Montserrat,Helvetica,Arial,sans-serif';
       b.innerHTML =
-        '<p style="margin:0;flex:1 1 260px;max-width:640px;font-size:13px;line-height:1.5;color:#333">' +
-        'Aquest lloc utilitza Google Analytics per mesurar l’audiència, només si ho accepteu. ' +
-        'Google Analytics no es carrega fins que premeu «Acceptar». Podeu canviar d’opinió en qualsevol moment; consulteu la nostra ' +
-        '<a href="/ca/mentions-legales#rgpd" style="color:#0079A3;text-decoration:underline">política de privacitat</a>.</p>' +
-        '<div style="display:flex;gap:10px;flex-shrink:0">' +
-        '<button type="button" id="ccRefuse" style="padding:10px 22px;border-radius:999px;border:1.5px solid #3C4A5F;background:#fff;color:#3C4A5F;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer">Rebutjar</button>' +
-        '<button type="button" id="ccAccept" style="padding:10px 22px;border-radius:999px;border:none;background:#00B4EC;color:#000;font-family:inherit;font-weight:700;font-style:italic;font-size:13px;cursor:pointer">Acceptar</button>' +
-        '</div>';
+        '<p>Amb el seu permís, Google Analytics mesura l’audiència. <a href="/ca/mentions-legales#rgpd">Privacitat</a></p>' +
+        '<div><button type="button" id="ccRefuse">Rebutjar</button>' +
+        '<button type="button" id="ccAccept">Acceptar</button></div>';
       document.body.appendChild(b);
       document.getElementById('ccAccept').addEventListener('click', function () {
         writeConsent('accepted');

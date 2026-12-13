@@ -131,16 +131,10 @@
       b.id = 'ccBanner';
       b.setAttribute('role', 'dialog');
       b.setAttribute('aria-label', 'Consentement aux cookies');
-      b.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:99999;background:#fff;border-top:1px solid #e5e5e5;box-shadow:0 -4px 20px rgba(0,0,0,.12);padding:16px 20px;display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:center;font-family:Montserrat,Helvetica,Arial,sans-serif';
       b.innerHTML =
-        '<p style="margin:0;flex:1 1 260px;max-width:640px;font-size:13px;line-height:1.5;color:#333">' +
-        'Ce site utilise Google Analytics pour mesurer l’audience, uniquement si vous l’acceptez. ' +
-        'Aucun script Google Analytics n’est chargé tant que vous n’avez pas cliqué sur «Accepter», et vous pouvez changer d’avis à tout moment — voir notre ' +
-        '<a href="/mentions-legales#rgpd" style="color:#0079A3;text-decoration:underline">politique de confidentialité</a>.</p>' +
-        '<div style="display:flex;gap:10px;flex-shrink:0">' +
-        '<button type="button" id="ccRefuse" style="padding:10px 22px;border-radius:999px;border:1.5px solid #3C4A5F;background:#fff;color:#3C4A5F;font-family:inherit;font-weight:700;font-size:13px;cursor:pointer">Refuser</button>' +
-        '<button type="button" id="ccAccept" style="padding:10px 22px;border-radius:999px;border:none;background:#00B4EC;color:#000;font-family:inherit;font-weight:700;font-style:italic;font-size:13px;cursor:pointer">Accepter</button>' +
-        '</div>';
+        '<p>Avec votre accord, Google Analytics mesure l’audience. <a href="/mentions-legales#rgpd">Confidentialité</a></p>' +
+        '<div><button type="button" id="ccRefuse">Refuser</button>' +
+        '<button type="button" id="ccAccept">Accepter</button></div>';
       document.body.appendChild(b);
       document.getElementById('ccAccept').addEventListener('click', function () {
         writeConsent('accepted');
