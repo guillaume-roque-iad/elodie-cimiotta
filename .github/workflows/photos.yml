@@ -1,0 +1,24 @@
+name: Préparer les illustrations des guides
+on:
+  push:
+    branches: [seo/illustrations-locales-20261213]
+    paths: ['scripts/prepare_photos.py','.github/workflows/photos.yml']
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          sudo apt-get -qq update
+          sudo apt-get -qq install -y python3-pil
+          /usr/bin/python3 scripts/prepare_photos.py
+      - name: Conserver uniquement les images sur la branche de préparation
+        run: |
+          git add assets/lieux/*.webp
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Décliner les photos des guides en WebP pour mobile et ordinateur"
+          git push origin HEAD:refs/heads/seo/illustrations-locales-20261213
