@@ -218,9 +218,15 @@ async function handleContact(request, env, ctx) {
   return jsonResponse({ success: true }, 200);
 }
 
+const DIRECTORY_ROUTES = new Set(['/es', '/ca', '/conseils', '/es/consejos', '/ca/consells']);
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (DIRECTORY_ROUTES.has(url.pathname)) {
+      url.pathname += '/';
+      return Response.redirect(url.href, 308);
+    }
     if (url.pathname === '/api/contact') {
       return handleContact(request, env, ctx);
     }

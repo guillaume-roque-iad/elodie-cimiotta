@@ -4,3 +4,5 @@ README.md
 .gitignore
 worker.js
 README-api-contact.md
+.github/
+scripts/indexnow.py

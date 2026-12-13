@@ -1,0 +1,27 @@
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**.html'
+      - '7c360ee960d1d44ef152b6b471339e40.txt'
+  workflow_dispatch:
+    inputs:
+      before:
+        description: 'SHA précédant les modifications à signaler'
+        required: true
+permissions:
+  contents: read
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Vérifier la publication avant de signaler les pages
+        env:
+          BEFORE: ${{ inputs.before || github.event.before }}
+        run: python3 scripts/indexnow.py

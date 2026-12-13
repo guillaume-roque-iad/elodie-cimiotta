@@ -1,0 +1,3 @@
+Contact: mailto:elodie.cimiotta@iadespana.es
+Expires: 2027-12-01T00:00:00Z
+Canonical: https://elodie-cimiotta-iad.com/.well-known/security.txt

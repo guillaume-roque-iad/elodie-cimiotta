@@ -5,4 +5,4 @@ main = "worker.js"
 [assets]
 directory = "."
 binding = "ASSETS"
-run_worker_first = ["/assets/*.css", "/assets/*.js"]
+run_worker_first = ["/assets/*.css", "/assets/*.js", "/es", "/ca", "/conseils", "/es/consejos", "/ca/consells"]
