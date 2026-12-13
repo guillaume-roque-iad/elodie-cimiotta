@@ -26,7 +26,7 @@ jobs:
           persist-credentials: false
       - name: Vérifier la publication avant de signaler les pages
         env:
-          BEFORE: ${{ inputs.before || (github.event.before == '01a34a80e26c832a47283a297b0953dfce12cf36' && '2574aa8701049c656a7e9e7f7edf1347567d8259') || github.event.before }}
+          BEFORE: ${{ inputs.before || github.event.before }}
         run: python3 scripts/indexnow.py
   check-production:
     if: github.event_name == 'push'
