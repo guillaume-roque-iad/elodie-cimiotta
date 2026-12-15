@@ -387,6 +387,48 @@
         ],
         "limitations": "Reprise du sujet et du plan du 8 décembre ; texte exact du brouillon non récupéré. Références françaises uniquement ; pas de volume de recherche mesuré."
       }
+    },
+    {
+      "isoWeek": "2026-W51",
+      "date": "2026-12-15",
+      "slot": "TU",
+      "slug": "bilan-trois-premiers-mois-conseiller-immobilier",
+      "audience": "conseillers indépendants en début d’activité et professionnels souhaitant faire un bilan trimestriel",
+      "title": "Comment faire le bilan de ses trois premiers mois comme conseiller immobilier ?",
+      "languages": [
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "de",
+        "en"
+      ],
+      "paths": [
+        "/conseils/bilan-trois-premiers-mois-conseiller-immobilier/",
+        "/es/consejos/balance-primeros-tres-meses-asesor-inmobiliario/",
+        "/pt/conselhos/balanco-primeiros-tres-meses-consultor-imobiliario/",
+        "/it/consigli/bilancio-primi-tre-mesi-consulente-immobiliare/",
+        "/de/ratgeber/bilanz-erste-drei-monate-immobilienberater/",
+        "/en/guides/review-first-three-months-property-adviser/"
+      ],
+      "research": {
+        "checked": "2026-12-15",
+        "signals": [
+          {
+            "url": "https://entreprendre.service-public.gouv.fr/vosdroits/F36048",
+            "note": "Fiche officielle vérifiée le 19 janvier 2026 sur les indicateurs, objectifs et actions correctrices."
+          },
+          {
+            "url": "https://bpifrance-creation.fr/encyclopedie/gerer-piloter-lentreprise/piloter-gerer-son-entreprise/tableaux-bord-gestion",
+            "note": "Méthode générale de comparaison des prévisions et des résultats."
+          }
+        ],
+        "officialReferences": [
+          "https://entreprendre.service-public.gouv.fr/vosdroits/F36048",
+          "https://bpifrance-creation.fr/encyclopedie/gerer-piloter-lentreprise/piloter-gerer-son-entreprise/tableaux-bord-gestion"
+        ],
+        "limitations": "Exemple fictif, aucun quota ou revenu garanti, pas de classement de recherche établi. Sources françaises de gestion générale ; aucune règle fiscale ou juridique extrapolée. Six langues demandées, catalan disponible dans la navigation vers son index sans équivalence inventée."
+      }
     }
   ]
 }

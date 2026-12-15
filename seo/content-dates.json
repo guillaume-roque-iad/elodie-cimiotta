@@ -67,6 +67,10 @@
     "sha256": "5a54888aedba80cc57cf326060864f6db48d2dd12783d7b547fcadf0ecdfddf2",
     "lastmod": "2026-12-13"
   },
+  "conseils/bilan-trois-premiers-mois-conseiller-immobilier/index.html": {
+    "sha256": "5b9cac38ee6b2e8b59e6a8a2f9d39b8be5e1f4fa1d227ba5d5a0317fbaa3ffd1",
+    "lastmod": "2026-12-15"
+  },
   "conseils/changer-reseau-immobilier-criteres-verifier/index.html": {
     "sha256": "a1095df433e72b3aea31a120d05fdba194851f2f5c72a944209c7dd21032a2c5",
     "lastmod": "2026-12-13"
@@ -92,8 +96,8 @@
     "lastmod": "2026-12-13"
   },
   "conseils/index.html": {
-    "sha256": "1d112dc564f122a1ff41be396b19272689bfec8d30654e0dda692ba08945bcbe",
-    "lastmod": "2026-12-13"
+    "sha256": "83961f8f96c9eb0e18466389f9748695e99f2f36188a4758c44baa370642fa80",
+    "lastmod": "2026-12-15"
   },
   "conseils/organiser-30-premiers-jours-conseiller-immobilier/index.html": {
     "sha256": "5e441892bef9b249195b0a328cb741cde8cfa60f945d9f5d29f4af811fbb281d",
@@ -122,6 +126,10 @@
   "de/index.html": {
     "sha256": "d688184267119e3bd729d2fdd1088ef1393e38dba4e963b7132647e1c53ef5ce",
     "lastmod": "2026-12-13"
+  },
+  "de/ratgeber/bilanz-erste-drei-monate-immobilienberater/index.html": {
+    "sha256": "dbb5c4fe10a3b80ba1d82f7a649be51a21414f8f417f21e42d047913727421c4",
+    "lastmod": "2026-12-15"
   },
   "de/ratgeber/den-ersten-termin-mit-einem-immobilienverkaufer-vorbereiten/index.html": {
     "sha256": "4191867e0885e1dc0d0ca209d47c9ce0fcd2f9b7a96e4145e077bec7e5da302f",
@@ -164,8 +172,8 @@
     "lastmod": "2026-09-29"
   },
   "de/ratgeber/index.html": {
-    "sha256": "cb4b0eeeeeb7ebaca1099c45ec4629dffd086acb169a8572e6673f4627e8bd90",
-    "lastmod": "2026-12-13"
+    "sha256": "14e59ad9621b8ed663b4c99946163276718fad8ad474df624c9d424a5c9b010b",
+    "lastmod": "2026-12-15"
   },
   "de/ratgeber/nebenberuflich-als-immobilienberater-starten/index.html": {
     "sha256": "ab7c8e543d67e7b8f389618935871f2757e924b2cb15f680d757ef8d52339fc6",
@@ -212,8 +220,8 @@
     "lastmod": "2026-12-13"
   },
   "en/guides/index.html": {
-    "sha256": "d2cb0d7252779df406a657c9b61ef52c4ee037aa9e7f33c3b10d2fe39027cf27",
-    "lastmod": "2026-12-13"
+    "sha256": "d25387109724b4d73ee58e7bbe6c16c9efb4c68af0de504d90a72e160c953d7d",
+    "lastmod": "2026-12-15"
   },
   "en/guides/moving-into-property-without-sales-experience/index.html": {
     "sha256": "a522d1c3ddf98b8a7fe8d97605e5a044349e0d619c7cfaafef81c3f6b1e1a2a8",
@@ -222,6 +230,10 @@
   "en/guides/new-property-consultants-essential-skills/index.html": {
     "sha256": "d5f92d403c0d1569ca0a1000ddac6f294d6910d59f1dcc74556d95d209796dc3",
     "lastmod": "2026-11-10"
+  },
+  "en/guides/review-first-three-months-property-adviser/index.html": {
+    "sha256": "0af67098322ed2cf04642e16d5913cbf08f8733e9ec0a717b63f6892cb73e608",
+    "lastmod": "2026-12-15"
   },
   "en/guides/starting-as-a-part-time-property-consultant/index.html": {
     "sha256": "16a0ddfb6b8ad6000f8ed77e0fac0182a2569f0249caae5d4d926684254c213e",
@@ -254,6 +266,10 @@
   "es/consejos/asesor-inmobiliario-principiante-habilidades-clave/index.html": {
     "sha256": "407598833fc51fe1d2b1fde95a48945acb7bd607babc932f392a881718fed135",
     "lastmod": "2026-11-10"
+  },
+  "es/consejos/balance-primeros-tres-meses-asesor-inmobiliario/index.html": {
+    "sha256": "4321f80f23f565cc818bdc7c0db4b5f9b8fcb16d215fbddb74cb5226cfb14502",
+    "lastmod": "2026-12-15"
   },
   "es/consejos/cambiar-de-red-inmobiliaria-que-debes-comprobar/index.html": {
     "sha256": "024bb743f1edf07eb838b49b6d07f9248446a83d701c4a533ce81c7183386088",
@@ -292,8 +308,8 @@
     "lastmod": "2026-11-17"
   },
   "es/consejos/index.html": {
-    "sha256": "f4a68653f745b578cabd5a4a9e29b4e86d26cd606378c94267d5b80beb698267",
-    "lastmod": "2026-12-13"
+    "sha256": "048947e4e7b6517b7e8998e15398d7076511607ba1fd3ce297914d16b4923572",
+    "lastmod": "2026-12-15"
   },
   "es/consejos/pasarte-al-sector-inmobiliario-sin-experiencia-comercial/index.html": {
     "sha256": "af2a2c529a40779d282cb0d402db040a58170f1cce701095d3a6143b8676522c",
@@ -314,6 +330,10 @@
   "index.html": {
     "sha256": "d9b61d160cfda5dd26f226ac6c65574ea26dbe2720ffd70f9be6da02b1e81baa",
     "lastmod": "2026-12-13"
+  },
+  "it/consigli/bilancio-primi-tre-mesi-consulente-immobiliare/index.html": {
+    "sha256": "af6b29687bb28dac5504f42cc873d98fb4c6e46b330bbadfbef2daa84b9a588e",
+    "lastmod": "2026-12-15"
   },
   "it/consigli/cambiare-rete-immobiliare-cosa-valutare/index.html": {
     "sha256": "e4be60c92e37adc63722e78c5a3531dc07921a5b7d99ef21d6182f7f9f225a0f",
@@ -348,8 +368,8 @@
     "lastmod": "2026-09-22"
   },
   "it/consigli/index.html": {
-    "sha256": "e3de676d87f9f2f229c0d35cc668099ce11ec19f15ffafd5ee698a837704712e",
-    "lastmod": "2026-12-13"
+    "sha256": "5408b5167005642089e8e15647a416760e5d7f7252558c4e0a41474fcf51280f",
+    "lastmod": "2026-12-15"
   },
   "it/consigli/iniziare-come-consulente-immobiliare-part-time/index.html": {
     "sha256": "7273f6cf3115de714c2b8a9ba0a255141714c8a3d9711d8c8c50889b508198bf",
@@ -391,6 +411,10 @@
     "sha256": "25bea28606b02d315632e03f7a95063d041b16e427c27b52c53160777d4a485b",
     "lastmod": "2026-12-13"
   },
+  "pt/conselhos/balanco-primeiros-tres-meses-consultor-imobiliario/index.html": {
+    "sha256": "4de62ba76012a2f33d68645afdb98d865b67b699a360a710503be359e61d0af8",
+    "lastmod": "2026-12-15"
+  },
   "pt/conselhos/comecar-como-consultor-imobiliario-a-tempo-parcial/index.html": {
     "sha256": "971cfb6863011a85f3b3bb87aa9bd4547f44d96336095b98cc397753a940bd30",
     "lastmod": "2026-10-06"
@@ -428,8 +452,8 @@
     "lastmod": "2026-11-24"
   },
   "pt/conselhos/index.html": {
-    "sha256": "2986d73466324795cc8122347861a999704620fa374e3ad1fcf0b70f6710691d",
-    "lastmod": "2026-12-13"
+    "sha256": "430788687f5e863b9d76072b8561fd324c93b705e329701c1091d9c37e121011",
+    "lastmod": "2026-12-15"
   },
   "pt/conselhos/mudar-de-rede-imobiliaria-o-que-avaliar/index.html": {
     "sha256": "025de2b7cc1d7bbe4f6b6a4c42ebd9bb32ef13b38ed02f568eb337889f0aebe8",
