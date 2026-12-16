@@ -141,13 +141,7 @@ body .avbtn{transition:none}
 .navbar .menu-toggle,.navbar .language-switcher a{box-sizing:border-box;min-width:44px;min-height:44px}
 .navbar .language-switcher a:focus-visible,.role-note :focus-visible{outline:2px solid #006390;outline-offset:1px}
 .role-note{background:#e9fcff;color:#123b51;text-align:center;font-size:14px;line-height:1.55}
-.role-note summary{list-style:none;cursor:pointer;line-height:1.4;padding:12px 4px}
-.role-note summary::-webkit-details-marker{display:none}
-.role-note a,.role-note .role-more{color:#005d80;font-weight:600;text-decoration:underline;text-underline-offset:3px}
-.role-note .role-more{margin-left:10px}
-.role-more:after{content:"";display:inline-block;width:.45em;height:.45em;margin:0 .2em .2em .55em;border:solid currentColor;border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
-details[open] .role-more:after{transform:rotate(225deg);vertical-align:-.22em}
-.role-note details p{max-width:850px;margin:0 auto;padding:2px 18px 16px;font-size:14px;text-align:left;color:inherit}
+.role-note a{color:#005d80;font-weight:600;text-decoration:underline;text-underline-offset:3px}
 .home-intro.hero h1 em{display:block}
 @media(max-width:640px){
  html{scroll-padding-top:80px}
@@ -160,10 +154,8 @@ details[open] .role-more:after{transform:rotate(225deg);vertical-align:-.22em}
  .navbar .language-switcher a{padding:0;font-size:12px}
  .navbar .nav-links{top:100%;max-height:calc(100dvh - 200px);overflow:auto}
  body .role-note{font-size:clamp(10px,2.95vw,14px)!important}
- .role-note summary{padding:13px 3px;letter-spacing:-.02em}
- .role-note .role-more{margin-left:2px}
- .role-more:after{margin-left:.32em}
- .role-note a,.role-note .role-more{font-weight:500}
+ .role-note .role-sale{padding:13px 3px;letter-spacing:-.02em}
+ .role-note a{font-weight:500}
  .home-intro.hero{padding:26px 5vw 40px;min-height:0;gap:30px}
  .home-intro.hero>div:first-child{width:100%;min-width:0}
  .home-intro.hero .hero-tag{font-size:12px;letter-spacing:.06em;margin-bottom:12px}
@@ -178,8 +170,6 @@ details[open] .role-more:after{transform:rotate(225deg);vertical-align:-.22em}
  .navbar{padding:0 5px;gap:3px}
  .navbar .nb-brand{gap:3px}
  .navbar .menu-toggle{padding:4px 6px}
- .role-more:after{display:none}
- .role-note .role-more{margin-left:1px}
  .home-intro.hero h1{font-size:6vw}
 }
 @media(max-width:304px){.navbar{height:auto;flex-wrap:wrap;justify-content:center}}
@@ -198,12 +188,8 @@ body #ccBanner button:hover,body #ccBanner button:focus-visible{background:#e9fc
 
 /* Navigation, actions, guides et projet immobilier */
 body .role-note{display:flex;align-items:flex-start;justify-content:center;flex-wrap:wrap;column-gap:2rem;font-size:.875rem!important}
-.role-note summary{padding:0 6px;min-height:44px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem}
-.role-note summary a,.role-note summary .role-more,.ec-phone a,.ec-actions a,.ec-related a,.ec-article-action a,.guide-contact a,.ec-legal a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-weight:600;line-height:1.35}
-.role-note summary .role-more{margin:0;text-decoration:none}
-.role-note summary .role-more:after{content:"+";display:inline-flex;align-items:center;justify-content:center;transform:none;width:1em;height:1em;font-size:1.125rem;border:0;margin:0 0 0 .15rem;vertical-align:baseline}
-.role-note details[open] .role-more:after{content:"−";transform:none}
-.role-note details[open]{max-width:min(100%,720px)}
+.role-note .role-sale{padding:0 6px;min-height:44px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:.45rem}
+.role-note .role-sale a,.ec-phone a,.ec-actions a,.ec-related a,.ec-article-action a,.guide-contact a,.ec-legal a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;font-weight:600;line-height:1.35}
 .ec-phone,.ec-actions,.ec-related{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;align-items:center;justify-content:center}
 .ec-phone a{gap:6px;color:#07374e;text-decoration:none}
 .ec-phone strong{text-decoration:underline;text-underline-offset:3px;white-space:nowrap}
@@ -245,8 +231,8 @@ body .role-note{display:flex;align-items:flex-start;justify-content:center;flex-
 @media(max-width:820px){
  .ec-phone{gap:0;justify-content:space-evenly;width:100%;background:#fff;border-top:1px solid #cae7f0}
  .ec-phone a{padding:4px 2px}
- body .role-note summary{font-size:.875rem;gap:5px}
- .role-note summary a{font-weight:700}
+ body .role-note .role-sale{font-size:.875rem;gap:5px}
+ .role-note .role-sale a{font-weight:700}
  .breadcrumb a,.ad-crumb a,.lang-switch a{min-height:44px}
  .navbar .menu-toggle,.navbar .language-switcher a,body #ccBanner p{font-size:.875rem}
  #ccBanner{padding-block:8px}
@@ -268,7 +254,6 @@ body .role-note{display:flex;align-items:flex-start;justify-content:center;flex-
  .navbar .nb-brand .nb-logo.iad-real-estate{width:40px}
  .navbar .nb-personal-logo{width:42px}
  .navbar{padding-inline:4px;gap:3px}
- .role-note summary .role-more{font-size:0;min-width:28px}.role-note summary .role-more:after{font-size:1.125rem;margin:0}
 }
 @media(max-width:330px){.navbar .nb-personal-logo{display:none}.navbar{flex-wrap:wrap;min-height:68px;height:auto}}
 
@@ -276,9 +261,7 @@ body .role-note{display:flex;align-items:flex-start;justify-content:center;flex-
 @media(max-width:480px){
  .navbar .menu-toggle{font-size:.875rem}
  .ec-phone a{min-width:0;flex:1}
- .role-note details{width:100%}
- .role-note summary{line-height:1.35}
- .role-note .role-more{min-width:28px}
+ .role-note .role-sale{line-height:1.35}
  .home-intro.hero .hero-tag{font-size:.875rem}
  .article-hero .ec-actions{gap:.5rem 1rem}
  .article-body .ec-budget{padding:16px}
@@ -292,12 +275,12 @@ body .role-note{display:flex;align-items:flex-start;justify-content:center;flex-
  .hero-action-copy{overflow-wrap:anywhere}
 }
 @media(max-width:355px){
- .role-note summary a{font-size:.875rem}
+ .role-note .role-sale a{font-size:.875rem}
  .navbar .nb-personal-logo{display:none}
 }
 
 /* Four-language navigation and the original iad home pictogram. */
-body .role-note summary .ec-iad-mark{display:inline-block;width:30px;height:30px;flex-shrink:0;vertical-align:middle;object-fit:contain}
+body .role-note .role-sale .ec-iad-mark{display:inline-block;width:30px;height:30px;flex-shrink:0;vertical-align:middle;object-fit:contain}
 html[lang=en] .article-body h2,html[lang=en] .article-hero h1{overflow-wrap:anywhere;text-wrap:balance}
 html[lang=en] .article-body .ec-references a{overflow-wrap:anywhere}
 html[lang=en] .article-body .ec-references li{margin-bottom:6px}
@@ -305,14 +288,12 @@ html[lang=en] .article-body .ec-references{font-size:1rem}
 html[lang=en] .article-hero .lead{max-width:740px}
 html[lang=en] .article-body .local-view img{height:auto}
 @media(min-width:1321px) and (max-width:1460px){.navbar{padding-inline:16px;gap:12px}.navbar .nav-links{gap:10px}.navbar .nb-name{display:none}.navbar .nb-sep{display:none}}
-@media(max-width:480px){.navbar{padding-inline:5px;gap:4px}.navbar .menu-toggle{padding-inline:6px}.navbar .nb-brand{gap:3px}.navbar .nb-brand .nb-logo.iad-real-estate{width:44px}.navbar .nb-personal-logo{width:46px}.navbar .language-switcher{flex-shrink:0}body .role-note summary .ec-iad-mark{width:24px;height:24px}}
+@media(max-width:480px){.navbar{padding-inline:5px;gap:4px}.navbar .menu-toggle{padding-inline:6px}.navbar .nb-brand{gap:3px}.navbar .nb-brand .nb-logo.iad-real-estate{width:44px}.navbar .nb-personal-logo{width:46px}.navbar .language-switcher{flex-shrink:0}body .role-note .role-sale .ec-iad-mark{width:24px;height:24px}}
 @media(max-width:365px){.navbar .nb-personal-logo{display:none}.navbar .nb-brand .nb-logo.iad-real-estate{width:40px}}
 @media(max-width:319px){.navbar{flex-wrap:wrap;height:auto}}
 
 @media(max-width:440px){
- body .role-note summary .ec-iad-mark{display:none}
- body .role-note summary .role-more{font-size:0;min-width:24px}
- body .role-note summary .role-more:after{font-size:1.125rem;margin:0}
+ body .role-note .role-sale .ec-iad-mark{display:none}
 }
 html[lang=en] .ec-references a{font-size:1rem}
 html[lang=en] .article-body .guide-contact{margin-block:2rem}
@@ -335,7 +316,7 @@ html[lang=en] .article-body .guide-contact{margin-block:2rem}
 .article-body a[href],.article-body p{overflow-wrap:anywhere}
 .article-body .ec-cost a{font-size:1rem}
 body .ec-phone a{font-size:.94rem;min-height:44px}
-body .role-note summary .ec-iad-mark{display:inline-block}
+body .role-note .role-sale .ec-iad-mark{display:inline-block}
 body:has(#ccBanner){padding-bottom:100px}
 body:has(#ccBanner) #ccManage{display:none}
 html:has(#ccBanner){scroll-padding-bottom:132px}
@@ -353,8 +334,8 @@ body #ccManage{font-size:.875rem!important;min-height:40px;display:inline-flex;a
  body #ccBanner p{font-size:.875rem;line-height:1.3}
  body #ccBanner>div{gap:10px;max-width:390px}
  body:has(#ccBanner){padding-bottom:calc(120px + env(safe-area-inset-bottom,0px))}
- .role-note summary{flex-wrap:wrap}
- body .role-note summary .ec-iad-mark{width:22px;height:22px}
+ .role-note .role-sale{flex-wrap:wrap}
+ body .role-note .role-sale .ec-iad-mark{width:22px;height:22px}
 }
 @media(max-width:340px){.home-intro.hero .hero-btns{grid-template-columns:1fr}.home-intro.hero .hero-btns .hero-action{align-items:center;flex-direction:row;gap:10px}}
 @media(max-height:500px) and (orientation:landscape){body #ccBanner{flex-direction:row;align-items:center}body #ccBanner>div{width:auto;grid-template-columns:1fr 1fr}}
@@ -379,3 +360,8 @@ body #ccManage{font-size:.875rem!important;min-height:40px;display:inline-flex;a
 #ec-contact{scroll-margin-top:8rem}
 :where(footer) a,a:where([href^="tel:"],[href^="mailto:"]){display:inline-block;min-height:24px;max-width:100%;overflow-wrap:anywhere}
 :where(.breadcrumb) a{min-height:24px}
+
+.role-note-full{padding:1.25rem 6vw;background:#f4f9fc;color:#32485b}
+.role-note-full p{max-width:850px;margin:0 auto;font-size:.875rem;line-height:1.6}
+.guide-cover,.guide-cover img{display:block;width:100%;height:auto}
+.article-hero h1 + .article-cat,.ec-guides-intro h1 + .ec-guides-eyebrow{margin:0 0 1rem}
