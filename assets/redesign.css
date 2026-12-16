@@ -370,3 +370,12 @@ body #ccManage{font-size:.875rem!important;min-height:40px;display:inline-flex;a
  .home-intro.hero h1{order:-2}
  .home-intro.hero .ec-first{order:-1}
 }
+
+/* Accès au contact et dimensions minimales des liens */
+.article-hero .ec-top-cta{margin-top:1.25rem}
+.ec-top-cta a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:.65rem 1.25rem;border:2px solid currentColor;border-radius:100px;background:#fff;color:var(--bleu,#00709c);font-size:1rem;font-weight:700;text-decoration:none}
+.ec-top-cta a:hover{text-decoration:underline}
+.ec-top-cta a:focus-visible{outline:3px solid #111;outline-offset:4px;box-shadow:0 0 0 4px #fff}
+#ec-contact{scroll-margin-top:8rem}
+:where(footer) a,a:where([href^="tel:"],[href^="mailto:"]){display:inline-block;min-height:24px;max-width:100%;overflow-wrap:anywhere}
+:where(.breadcrumb) a{min-height:24px}

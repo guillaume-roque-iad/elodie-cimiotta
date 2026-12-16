@@ -31,11 +31,16 @@ for item in ElementTree.parse('sitemap.xml').iterfind('.//{*}url'):
     path = url[len(ROOT):] + ('index' if url.endswith('/') else '') + '.html'
     html = Path(path).read_text(encoding='utf-8')
     data = graph(html)
-    modified = item.findtext('{*}lastmod')
+    # A sitemap may omit lastmod when the editorial date is uncertain.
+    lastmod = item.findtext('{*}lastmod')
+    modified = next(node['dateModified'] for node in data
+                    if node['@type'] in ('WebPage', 'CollectionPage', 'AboutPage', 'Article'))
+    if lastmod is not None and lastmod != modified:
+        errors.append(f'{path} / lastmod and dateModified differ')
     date.fromisoformat(modified)
     for node in data:
         if node['@type'] in ('WebPage', 'CollectionPage', 'AboutPage', 'Article') and node.get('dateModified') != modified:
-            errors.append(f'{path} / lastmod and dateModified differ')
+            errors.append(f'{path} / inconsistent dateModified')
         if node['@type'] != 'Article':
             continue
         count += 1
