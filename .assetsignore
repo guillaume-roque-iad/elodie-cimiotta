@@ -7,3 +7,8 @@ README-api-contact.md
 .github/
 scripts/indexnow.py
 scripts/check_dates.py
+.git
+.git/*
+.git/**
+.github
+.github/**
