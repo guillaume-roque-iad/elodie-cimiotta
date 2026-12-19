@@ -223,6 +223,9 @@ const DIRECTORY_ROUTES = new Set(['/es', '/ca', '/en', '/en/guides', '/conseils'
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (url.pathname.startsWith('/.git')) {
+      return new Response(null, { status: 403, headers: { 'Cache-Control': 'no-store' } });
+    }
     if (DIRECTORY_ROUTES.has(url.pathname)) {
       url.pathname += '/';
       return Response.redirect(url.href, 308);
