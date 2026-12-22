@@ -429,6 +429,48 @@
         ],
         "limitations": "Exemple fictif, aucun quota ou revenu garanti, pas de classement de recherche établi. Sources françaises de gestion générale ; aucune règle fiscale ou juridique extrapolée. Six langues demandées, catalan disponible dans la navigation vers son index sans équivalence inventée."
       }
+    },
+    {
+      "isoWeek": "2026-W52",
+      "date": "2026-12-22",
+      "slot": "TU",
+      "slug": "retour-visite-immobiliere-progres-conseiller",
+      "audience": "conseillers indépendants débutants et expérimentés souhaitant améliorer leurs visites",
+      "title": "Comment transformer un retour de visite immobilière en plan de progression ?",
+      "languages": [
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "de",
+        "en"
+      ],
+      "paths": [
+        "/conseils/retour-visite-immobiliere-progres-conseiller/",
+        "/es/consejos/comentarios-visita-inmobiliaria-mejorar-asesor/",
+        "/pt/conselhos/feedback-visita-imobiliaria-melhorar-consultor/",
+        "/it/consigli/feedback-visita-immobiliare-migliorare-consulente/",
+        "/de/ratgeber/besichtigungsfeedback-immobilienberater-verbessern/",
+        "/en/guides/property-viewing-feedback-improve-adviser/"
+      ],
+      "research": {
+        "checked": "2026-12-22",
+        "signals": [
+          {
+            "url": "https://www.join-iad.fr/metier-conseiller-immobilier-iad/",
+            "note": "Missions du conseiller : visites et accompagnement client."
+          },
+          {
+            "url": "https://www.guy-hoquet.com/vendre/mettre-en-vente/organiser-visite-immobiliere-vendre",
+            "note": "Question publique sur les retours après visite."
+          }
+        ],
+        "officialReferences": [
+          "https://www.join-iad.fr/metier-conseiller-immobilier-iad/",
+          "https://www.join-iad.fr/accompagnement-a-chaque-etape/"
+        ],
+        "limitations": "Exemple fictif et méthode sans promesse, aucun volume de requêtes établi. Avis Claude non réalisé : quota Make épuisé. Six langues prévues ; catalan vers son index existant."
+      }
     }
   ]
 }
