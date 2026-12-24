@@ -71,4 +71,4 @@ footer{overflow-wrap:anywhere}
 .fc a,.fbot p{margin:6px 0}
 .fleg{font-size:12px}
 @media(min-width:761px) and (max-width:1000px){.g4{grid-template-columns:1fr 1fr}.quick{grid-template-columns:1fr}.hero .w,#contact .w{gap:20px}.ft{grid-template-columns:1fr 1fr}}
-@media(max-width:760px){.ft,.fg2,.ec-criteria{grid-template-columns:1fr}.ft{gap:18px}.svc .card a{padding:7px 0}.card img{max-width:100%}.tel{display:block}.tel .w>span:not(:last-child){display:none}.tel .w{font-size:12px;text-align:center;padding:6px 18px}.hero .pic{width:100%}.w,.ft,.fbot{padding-inline:18px}.avis .g3{margin-inline:-18px}.info p{margin-top:10px}}
+@media(max-width:760px){.ft,.fg2,.ec-criteria{grid-template-columns:1fr}.ft{gap:18px}.svc .card a{padding:7px 0}.card img{max-width:100%}.hero .pic{width:100%}.w,.ft,.fbot{padding-inline:18px}.avis .g3{margin-inline:-18px}.info p{margin-top:10px}}
