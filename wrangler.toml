@@ -6,4 +6,4 @@ main = "worker.js"
 directory = "."
 binding = "ASSETS"
 not_found_handling = "404-page"
-run_worker_first = ["/.git*", "/api/contact", "/assets/*.css", "/assets/*.js", "/es", "/ca", "/en", "/en/guides", "/conseils", "/es/consejos", "/ca/consells"]
+run_worker_first = ["/videos/*.mp4", "/.git*", "/api/contact", "/assets/*.css", "/assets/*.js", "/es", "/ca", "/en", "/en/guides", "/conseils", "/es/consejos", "/ca/consells"]
