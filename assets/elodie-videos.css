@@ -1,0 +1,30 @@
+.ec-video {
+  width: 100%;
+  max-width: 960px;
+  min-width: 0;
+  margin: 28px auto;
+  text-align: center;
+}
+.elodie > .ec-video {
+  grid-column: 1 / -1;
+  margin-block: 0;
+}
+.ec-video video {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #000;
+}
+.ec-video .ec-video-contact {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 24px;
+  border-radius: 100px;
+  background: var(--bleu-prof, #00709c);
+  color: white;
+  font-size: 15px;
+  font-weight: 700;
+  text-decoration: none;
+}
+.ec-video-contact:hover, .ec-video-contact:focus-visible {
+  text-decoration: underline;
+}
