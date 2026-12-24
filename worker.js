@@ -220,31 +220,6 @@ async function handleContact(request, env, ctx) {
 
 const DIRECTORY_ROUTES = new Set(['/es', '/ca', '/en', '/en/guides', '/conseils', '/es/consejos', '/ca/consells']);
 
-// Some static asset responses ignore Range. Only slice a full 200 response.
-async function serveVideo(request, response) {
-  const headers = new Headers(response.headers);
-  headers.set('Content-Type', 'video/mp4');
-  headers.set('Accept-Ranges', 'bytes');
-  const range = /^bytes=(\d*)-(\d*)$/i.exec(request.headers.get('Range') || '');
-  if (response.status !== 200 || request.method !== 'GET' || !range ||
-      !(range[1] || range[2]) || request.headers.has('If-Range')) {
-    return new Response(response.body, { status: response.status, headers });
-  }
-
-  const bytes = await response.arrayBuffer();
-  const size = bytes.byteLength;
-  const start = range[1] ? Number(range[1]) : Math.max(0, size - Number(range[2]));
-  const end = range[1] && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
-  if (start > end) {
-    headers.set('Content-Range', `bytes */${size}`);
-    headers.delete('Content-Length');
-    return new Response(null, { status: 416, headers });
-  }
-  headers.set('Content-Range', `bytes ${start}-${end}/${size}`);
-  headers.set('Content-Length', String(end - start + 1));
-  return new Response(bytes.slice(start, end + 1), { status: 206, headers });
-}
-
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
@@ -259,9 +234,6 @@ export default {
       return handleContact(request, env, ctx);
     }
     const response = await env.ASSETS.fetch(request);
-    if (response.ok && url.pathname.startsWith('/videos/') && url.pathname.endsWith('.mp4')) {
-      return serveVideo(request, response);
-    }
     if (
       (response.ok || response.status === 304) &&
       (request.method === 'GET' || request.method === 'HEAD') &&
