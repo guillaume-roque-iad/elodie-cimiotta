@@ -3,7 +3,7 @@
 
 <head>
 
-<script defer src="/assets/site-ca.js?v=ec-20261224-metricool"></script>
+<script defer src="/assets/site-ca.js?v=parcours1"></script>
 
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -51,943 +51,95 @@
 
 
 
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bleu:#00B4EC;--bleu-dark:#0090C0;--bleu-prof:#00709C;--bleu-bg:#E8F7FD;
-  --corail:#EA584A;--corail-dark:#C84133;
-  --noir:#111;--gris-fonce:#333;--gris:#6B7280;
-  --gris-clair:#F4F9FC;--blanc:#fff;--bleu-fonce:#005F80;--r:16px;
-}
-html{scroll-behavior:smooth}
-body{font-family:Montserrat,Helvetica,Arial,sans-serif;color:var(--noir);background:var(--blanc);-webkit-font-smoothing:antialiased;font-size:16px;line-height:1.6}
 
-/* NAVBAR */
-.navbar{height:60px;padding:0 5vw;display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.95);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,180,236,.12);position:sticky;top:0;z-index:999}
-.nb-brand{display:flex;align-items:center;gap:14px;text-decoration:none}
-.nb-logo{height:30px;width:auto}
-.nb-sep{width:1px;height:26px;background:rgba(0,0,0,.1)}
-.nb-name{font-size:12px;font-weight:700;color:var(--noir);line-height:1.25}
-.nb-name em{color:var(--corail-dark);font-style:normal}
-.nb-cta{background:var(--bleu-prof);color:#fff;font-size:13px;font-weight:700;padding:10px 26px;border-radius:100px;text-decoration:none;transition:background .2s}
-.nb-cta:hover{background:var(--bleu-dark)}
 
-/* HERO */
-.hero{background:var(--bleu-prof);min-height:88vh;display:grid;grid-template-columns:1fr 400px;align-items:center;padding:80px 8vw;gap:60px;position:relative;overflow:hidden}
-.hero::before{content:'';position:absolute;top:-100px;right:-100px;width:500px;height:500px;background:radial-gradient(circle,rgba(255,255,255,.08) 0%,transparent 70%);pointer-events:none}
-.hero::after{content:'';position:absolute;bottom:-80px;left:10%;width:400px;height:400px;background:radial-gradient(circle,rgba(234,88,74,.12) 0%,transparent 70%);pointer-events:none}
-.hero-tag{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.25);color:#fff;font-size:12px;font-weight:600;padding:6px 16px;border-radius:100px;margin-bottom:24px;letter-spacing:.04em}
-.hero-tag::before{content:'';width:6px;height:6px;background:#fff;border-radius:50%;opacity:.8}
-.hero h1{font-size:clamp(36px,5vw,64px);font-weight:800;color:#fff;line-height:1.05;letter-spacing:-.035em;margin-bottom:20px}
-.hero h1 em{color:var(--corail);font-style:normal;display:block}
-.hero-sub{font-size:17px;color:rgba(255,255,255,.92);line-height:1.65;margin-bottom:36px;max-width:460px}
-.hero-btns{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:50px}
-.btn-w{background:#fff;color:var(--bleu-prof);font-size:14px;font-weight:700;padding:15px 32px;border-radius:100px;text-decoration:none;transition:all .2s;display:inline-block}
-.btn-w:hover{background:var(--gris-clair);transform:translateY(-1px)}
-.btn-o{background:transparent;color:rgba(255,255,255,.95);font-size:14px;font-weight:500;padding:15px 32px;border-radius:100px;text-decoration:none;border:1.5px solid rgba(255,255,255,.3);transition:all .2s;display:inline-block}
-.btn-o:hover{color:#fff;border-color:rgba(255,255,255,.6)}
-.hero-zones{display:flex;gap:10px;flex-wrap:wrap}
-.zone-badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);color:#fff;font-size:12px;font-weight:600;padding:7px 14px;border-radius:100px}
-.hero-right{position:relative}
-.hero-photo{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:24px;display:block}
-.hero-card{position:absolute;bottom:20px;left:-24px;background:rgba(255,255,255,.95);backdrop-filter:blur(16px);border-radius:14px;padding:14px 18px;box-shadow:0 8px 32px rgba(0,0,0,.12)}
-.hero-card strong{display:block;font-size:13px;font-weight:700;color:var(--noir);margin-bottom:2px}
-.hero-card span{font-size:11px;color:var(--gris)}
-.hero-rating{position:absolute;top:-16px;right:-16px;background:var(--corail);border-radius:14px;padding:14px 18px;text-align:center;box-shadow:0 6px 20px rgba(234,88,74,.35)}
-.hero-rating strong{display:block;font-size:26px;font-weight:800;color:#fff;line-height:1;letter-spacing:-.03em}
-.hero-rating span{font-size:10px;color:rgba(255,255,255,.8);font-weight:600}
 
-/* METRICS */
-.metrics{background:var(--blanc);display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #E5F4FB}
-.metric{padding:44px 28px;text-align:center;border-right:1px solid #E5F4FB}
-.metric:last-child{border:none}
-.metric strong{display:block;font-size:48px;font-weight:800;color:#0079A3;letter-spacing:-.04em;line-height:1;margin-bottom:6px}
-.metric strong em{color:var(--corail);font-style:normal}
-.metric span{font-size:12px;color:var(--gris);text-transform:uppercase;letter-spacing:.1em;font-weight:600}
-
-/* SECTION HELPERS */
-.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--bleu);margin-bottom:14px}
-.stitle{font-size:clamp(28px,4vw,50px);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin-bottom:16px}
-.stitle em{color:var(--corail);font-style:normal}
-.ssub{font-size:17px;color:var(--gris);line-height:1.65;max-width:560px}
-
-/* GEO — bloc de réponses directes */
-.geo{padding:70px 8vw;background:var(--gris-clair)}
-.geo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;margin-top:40px}
-.geo-card{background:var(--blanc);border-radius:16px;padding:26px 28px;border:1px solid rgba(0,0,0,.04)}
-.geo-card h3{font-size:15px;font-weight:800;color:var(--noir);margin-bottom:10px;letter-spacing:-.01em}
-.geo-card p{font-size:14px;color:var(--gris);line-height:1.65}
-@media(max-width:800px){.geo-grid{grid-template-columns:1fr}}
-
-/* SECTEURS */
-.secteurs{padding:100px 8vw;background:var(--blanc)}
-.sh{text-align:center;margin-bottom:64px}
-.sh .ssub{margin:0 auto}
-.sgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.scard{border-radius:22px;overflow:hidden;position:relative;min-height:300px;display:flex;align-items:flex-end}
-.scard-bg{position:absolute;inset:0;background:linear-gradient(135deg,var(--bleu-prof) 0%,var(--bleu-fonce) 100%)}
-.scard-bg.espagne{background:linear-gradient(135deg,#E03B2E 0%,#AA2A1F 100%)}
-.scard-body{position:relative;z-index:1;padding:32px;color:#fff;width:100%}
-.scard-flag{font-size:28px;margin-bottom:10px;display:block}
-.scard h3{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-bottom:8px}
-.scard p{font-size:14px;color:rgba(255,255,255,.92);line-height:1.6;margin-bottom:16px}
-.scard-tags{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
-.scard-tag{background:rgba(255,255,255,.15);border:1px solid rgba(255,255,255,.2);font-size:11px;font-weight:600;color:#fff;padding:4px 12px;border-radius:100px}
-.scard-btn{display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--bleu-prof);font-size:12px;font-weight:700;padding:10px 20px;border-radius:100px;text-decoration:none;transition:all .2s}
-.scard-btn.rouge{color:#C4341F}
-.scard-btn:hover{transform:translateY(-2px)}
-
-/* ELODIE */
-.elodie{padding:100px 8vw;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;background:var(--gris-clair)}
-.elodie-img{position:relative}
-.elodie-photo{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:top;border-radius:24px;display:block}
-.elodie-tag{position:absolute;bottom:24px;right:-20px;background:#fff;border-radius:14px;padding:14px 20px;box-shadow:0 8px 32px rgba(0,0,0,.1)}
-.elodie-tag strong{display:block;font-size:13px;font-weight:700;color:var(--corail-dark);margin-bottom:2px}
-.elodie-tag span{font-size:11px;color:var(--gris)}
-.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
-.chip{background:var(--bleu-bg);color:var(--bleu-fonce);font-size:12px;font-weight:600;padding:7px 16px;border-radius:100px}
-.cinfo{display:flex;align-items:center;gap:10px;font-size:14px;color:var(--gris);margin-bottom:10px}
-.cinfo a{color:var(--bleu);text-decoration:none;font-weight:600}
-
-/* SERVICES */
-.services{padding:100px 8vw;background:var(--blanc)}
-.svh{text-align:center;margin-bottom:64px}
-.svh .ssub{margin:0 auto}
-.svgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--bleu-bg);border-radius:20px;overflow:hidden}
-.svcard{background:var(--blanc);padding:36px 28px;transition:background .2s}
-.svcard:hover{background:#FAFCFE}
-.svicon{width:44px;height:44px;background:var(--bleu-bg);border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;margin-bottom:18px}
-.svcard h3{font-size:17px;font-weight:700;color:var(--noir);margin-bottom:8px}
-.svcard p{font-size:13px;color:var(--gris);line-height:1.65}
-.sva{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;color:var(--bleu);margin-top:14px;text-decoration:none}
-.sva::after{content:' →'}
-
-/* AVIS */
-.avis{padding:100px 8vw;background:var(--gris-clair);overflow:hidden}
-.avh{display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:32px;margin-bottom:48px}
-.avh-left{max-width:560px}
-.avbadge{display:inline-flex;align-items:center;gap:16px;background:#fff;border:1px solid rgba(0,180,236,.15);padding:16px 24px;border-radius:100px;box-shadow:0 4px 16px rgba(0,0,0,.04)}
-.avbadge-logo{width:24px;height:24px}
-.avbadge-score{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:800;color:var(--noir)}
-.avbadge-score .stars{color:#F5B800;font-size:14px}
-.avbadge-count{font-size:12px;color:var(--gris);font-weight:500}
-.avcarousel{position:relative}
-.avview{overflow:hidden;padding:8px 0 32px;margin:0 -12px}
-.avtrack{display:flex;gap:20px;padding:0 12px;transition:transform .65s cubic-bezier(.25,.1,.25,1)}
-.avcard{flex:0 0 calc((100% - 40px)/3);background:#fff;border-radius:var(--r);padding:26px;border:1px solid rgba(0,0,0,.04);box-shadow:0 2px 8px rgba(0,0,0,.04);display:flex;flex-direction:column;min-height:280px;transition:transform .3s,box-shadow .3s}
-.avcard:hover{transform:translateY(-4px);box-shadow:0 12px 32px rgba(0,0,0,.08)}
-.avhead{display:flex;align-items:center;gap:12px;margin-bottom:12px}
-.avav{width:40px;height:40px;border-radius:50%;flex-shrink:0;display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:14px}
-.avname{font-weight:700;font-size:13px;color:var(--noir)}
-.avsub{font-size:11px;color:var(--gris)}
-.avsub.guide{color:var(--bleu);font-weight:600}
-.avstars{color:#F5B800;font-size:13px;letter-spacing:2px;margin-bottom:8px}
-.avdate{font-size:11px;color:var(--gris);font-weight:600;text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px;display:flex;align-items:center;gap:8px}
-.avdate .new{background:var(--corail);color:#fff;padding:2px 7px;border-radius:4px;font-size:9px}
-.avtext{font-size:13px;color:var(--gris-fonce);line-height:1.65;flex:1}
-.avtrans{margin-top:10px;padding-top:10px;border-top:1px dashed rgba(0,0,0,.08);font-size:11px;color:var(--gris);font-style:italic}
-.av-grn{background:#4A8E4A}.av-orn{background:#E67E22}.av-pur{background:#8B5A9B}.av-teal{background:#3A9B8F}.av-red{background:#C0392B}.av-blu{background:#3498DB}.av-gry{background:#7F8C8D}.av-brn{background:#8B6F47}.av-dk{background:#34495E}
-.avctrl{display:flex;justify-content:space-between;align-items:center;padding:0 12px}
-.avarrows{display:flex;gap:10px}
-.avbtn{width:44px;height:44px;border-radius:50%;background:#fff;border:1px solid rgba(0,0,0,.08);display:flex;align-items:center;justify-content:center;color:var(--noir);cursor:pointer;transition:all .2s}
-.avbtn:hover:not(:disabled){background:var(--noir);color:#fff}
-.avbtn:disabled{opacity:.3;cursor:not-allowed}
-.avbtn svg{width:16px;height:16px}
-.avdots{display:flex;gap:18px;align-items:center}
-.avdot{width:7px;height:7px;border-radius:50%;background:rgba(0,0,0,.15);border:none;padding:0;cursor:pointer;transition:all .3s}
-.avdot.active{width:24px;border-radius:100px;background:var(--corail)}
-.avcta{text-align:center;margin-top:28px}
-.avcta a{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;color:var(--bleu);text-decoration:none;border-bottom:1.5px solid transparent;padding-bottom:2px;transition:border-color .2s}
-.avcta a:hover{border-color:var(--bleu)}
-@media(max-width:960px){.avcard{flex:0 0 calc((100% - 20px)/2)}}
-@media(max-width:640px){.avcard{flex:0 0 100%}}
-
-/* BLOG */
-.blog{padding:100px 8vw;background:var(--blanc)}
-.bh{text-align:center;margin-bottom:64px}
-.bh .ssub{margin:0 auto}
-.btabs{display:flex;justify-content:center;gap:8px;margin-bottom:40px;flex-wrap:wrap}
-.btab{font-size:12px;font-weight:600;padding:8px 18px;border-radius:100px;border:none;background:var(--gris-clair);color:var(--gris);cursor:pointer;transition:all .2s}
-.btab.active{background:var(--noir);color:#fff}
-.bgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.bcard{background:var(--gris-clair);border-radius:18px;overflow:hidden;text-decoration:none;display:block;transition:all .2s}
-.bcard:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,180,236,.1)}
-.btop{height:4px;background:var(--bleu)}
-.btop.co{background:var(--corail)}
-.btop.dk{background:var(--bleu-fonce)}
-.bbody{padding:22px}
-.bcat{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--bleu);margin-bottom:8px}
-.bcat.co{color:var(--corail)}
-.bcat.dk{color:var(--bleu-fonce)}
-.bcard h3{font-size:14px;font-weight:700;color:var(--noir);line-height:1.35;margin-bottom:8px}
-.bcard p{font-size:12px;color:var(--gris);line-height:1.6;margin-bottom:12px}
-.blire{font-size:12px;font-weight:700;color:var(--bleu)}
-.blire::after{content:' →'}
-
-/* ESTIMATION */
-.estim{padding:90px 8vw;text-align:center;background:linear-gradient(135deg,var(--bleu-prof) 0%,var(--bleu-fonce) 100%)}
-.estim .stitle{color:#fff}
-.estim .ssub{color:rgba(255,255,255,.92);margin:0 auto 36px}
-.btn-estim{display:inline-flex;align-items:center;gap:12px;background:#fff;color:var(--bleu-prof);font-size:15px;font-weight:700;padding:16px 40px;border-radius:100px;text-decoration:none;transition:all .2s;box-shadow:0 8px 30px rgba(0,0,0,.15)}
-.btn-estim:hover{transform:translateY(-2px)}
-
-/* FORMULAIRE */
-#contact{padding:100px 8vw;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
-.fl h2{font-size:clamp(24px,3.5vw,44px);font-weight:800;letter-spacing:-.03em;line-height:1.05;margin-bottom:16px}
-.fl h2 em{color:var(--corail);font-style:normal}
-.fl p{font-size:15px;color:var(--gris);line-height:1.65;margin-bottom:28px}
-.ftrust{display:flex;flex-direction:column;gap:10px}
-.fti{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--gris);font-weight:500}
-.fti::before{content:'✓';width:22px;height:22px;background:var(--bleu-bg);color:var(--bleu);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:800;flex-shrink:0}
-.fr{background:var(--gris-clair);border-radius:22px;padding:36px 30px}
-.fg{margin-bottom:16px}
-.fg label{display:block;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;color:var(--gris);margin-bottom:7px}
-.fg input,.fg select,.fg textarea{width:100%;padding:12px 16px;border:1.5px solid transparent;border-radius:10px;background:#fff;font-size:14px;font-family:inherit;color:var(--noir);outline:none;transition:border-color .2s}
-.fg input:focus,.fg select:focus,.fg textarea:focus{border-color:var(--bleu)}
-.fg textarea{min-height:90px;resize:vertical}
-.fsub{width:100%;background:var(--bleu-prof);color:#fff;font-size:14px;font-weight:700;padding:15px;border:none;border-radius:10px;cursor:pointer;transition:background .2s;font-family:inherit}
-.fsub:hover{background:var(--bleu-fonce)}
-.fg2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-
-/* FOOTER */
-footer{background:var(--bleu-fonce);padding:50px 8vw 32px}
-.ft{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:32px}
-.fb p{font-size:13px;color:rgba(255,255,255,.72);line-height:1.65;margin-top:14px;max-width:280px}
-.fc h3{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:rgba(255,255,255,.75);margin-bottom:14px}
-.fc a{display:block;font-size:13px;color:rgba(255,255,255,.82);text-decoration:none;margin-bottom:9px;transition:color .2s}
-.fc a:hover{color:#fff;text-decoration:underline}
-.fbot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:14px}
-.fleg{font-size:11px;color:rgba(255,255,255,.85);line-height:1.5;max-width:600px}
-.fcopy{font-size:12px;color:#C7E0E8}
-.fcopy a{color:inherit}
-.fcopy a:hover{color:#fff}
-.fcopy a:focus-visible{outline:2px solid #C7E0E8;outline-offset:2px;border-radius:2px}
-
-/* RESPONSIVE */
-@media(max-width:1024px){
-  .hero{grid-template-columns:1fr;padding:60px 6vw}
-  .hero-right{max-width:340px;margin:40px auto 0}
-  .hero-card{left:8px}
-  .hero-rating{right:8px}
-  .metrics{grid-template-columns:repeat(2,1fr)}
-  .sgrid{grid-template-columns:1fr}
-  .elodie{grid-template-columns:1fr}
-  .elodie-img{max-width:340px;margin:0 auto 40px}
-  .elodie-tag{right:8px}
-  .svgrid{grid-template-columns:1fr 1fr}
-  .bgrid{grid-template-columns:1fr 1fr}
-  #contact{grid-template-columns:1fr}
-  .ft{grid-template-columns:1fr 1fr}
-}
-@media(max-width:600px){
-  .metrics{grid-template-columns:1fr 1fr}
-  .svgrid{grid-template-columns:1fr}
-  .bgrid{grid-template-columns:1fr}
-  .ft{grid-template-columns:1fr}
-  .fg2{grid-template-columns:1fr}
-  .btabs{gap:6px}
-  .fc a{padding:8px 0}
-  .navbar{padding:0 4vw;gap:8px}
-  .nb-sep{display:none}
-  .nb-name{display:none}
-  .nb-cta{padding:10px 18px;font-size:12px}
-}
-/* Accessibilité — accents texte suffisamment contrastés sur fond clair (WCAG AA 4.5:1) */
-.eyebrow,.sva,.blire,.avcta a,.cinfo a,.bcat:not(.co):not(.dk){color:#0079A3}
-.bcat.co{color:#C84133}
-</style>
-<link rel="stylesheet" href="/assets/redesign.css?v=ec-seo3">
-
-<script defer src="/assets/navigation.js?v=orientation-1"></script>
+<script defer src="/assets/navigation.js?v=parcours1"></script>
 <link rel="alternate" hreflang="fr" href="https://elodie-cimiotta-iad.com/"><link rel="alternate" hreflang="es" href="https://elodie-cimiotta-iad.com/es/"><link rel="alternate" hreflang="ca" href="https://elodie-cimiotta-iad.com/ca/"><link rel="alternate" hreflang="en" href="https://elodie-cimiotta-iad.com/en/">
 <link rel="alternate" hreflang="x-default" href="https://elodie-cimiotta-iad.com/"><meta property="og:url" content="https://elodie-cimiotta-iad.com/ca/">
 <meta name="twitter:title" content="Élodie Cimiotta | Compra Hérault-Aude · Compravenda a Roses">
 <meta name="twitter:description" content="Compri a l’Hérault o a l’Aude amb Élodie Cimiotta. A la Costa Brava l’acompanya per comprar o vendre. A França, de les vendes se n’ocupa Guillaume Roque.">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","inLanguage":"ca","mainEntity":[{"@type":"Question","name":"L’Élodie ven immobles a França?","acceptedAnswer":{"@type":"Answer","text":"No. A França només assessora els compradors. Guillaume Roque (iad France) atén els venedors i fa les valoracions. A Espanya, l’Élodie acompanya compradors i venedors a la Costa Brava. Guillaume Roque · +33 6 62 10 83 96"}},{"@type":"Question","name":"Agència immobiliària o agent immobiliari iad a Quarante (34310) i Saint-Chinian (34360)?","acceptedAnswer":{"@type":"Answer","text":"Élodie Cimiotta és una assessora immobiliària independent de la xarxa iad (agent comercial), i no una agència immobiliària tradicional amb aparador. A França, acompanya exclusivament els compradors. Guillaume Roque (iad France) dona suport als venedors."}},{"@type":"Question","name":"Quina és l'àrea d'intervenció d'Élodie a Quarante i Saint-Chinian?","acceptedAnswer":{"@type":"Answer","text":"Élodie treballa a tots els pobles d'un radi de 15 km al voltant de Quarante (34310), així com al sector de Saint-Pons-de-Thomières i als 15 km dels voltants. Això cobreix especialment Saint-Chinian, Capestang, Cruzy, Creissan, Puisserguier, Cazedarnes i Riols per la banda de l'Hérault, així com Argeliers i Ouveillan per la banda de l'Aude."}},{"@type":"Question","name":"Com contactar amb un agent immobiliari a Quarante o Saint-Chinian?","acceptedAnswer":{"@type":"Answer","text":"Pot contactar directament amb Élodie a 06 42 34 46 12 o a través del formulari de contacte del lloc: per al seu projecte de compra a França o el seu projecte immobiliari a Espanya."}},{"@type":"Question","name":"Quines despeses cal afegir al preu d’un habitatge a Roses?","acceptedAnswer":{"@type":"Answer","text":"Prevegi impostos, notaria, registre i, si escau, despeses de finançament. Compari pressupostos amb la calculadora de compra."}},{"@type":"Question","name":"Quan cal demanar el NIE per comprar a Espanya?","acceptedAnswer":{"@type":"Answer","text":"El NIE identifica les persones estrangeres davant l’administració espanyola. Quan concreti el projecte, consulti els documents i els terminis amb el consolat d’Espanya a París."}},{"@type":"Question","name":"Com es prepara una hipoteca a Espanya des de França?","acceptedAnswer":{"@type":"Answer","text":"Reuneixi justificants d’ingressos, estalvis i despeses. Confirmi amb el banc l’aportació necessària abans de fer una oferta. Prepari la documentació."}},{"@type":"Question","name":"Què cal revisar en comprar una segona residència a Roses?","acceptedAnswer":{"@type":"Answer","text":"Demani les actes de la comunitat, les quotes i les obres previstes. Comprovi els accessos i l’aparcament fora de temporada. Guia de segona residència."}},{"@type":"Question","name":"Com es demana una valoració a Roses?","acceptedAnswer":{"@type":"Answer","text":"Indiqui el barri, la superfície, la planta, si hi ha ascensor i els espais exteriors. Demani una valoració a l’Élodie."}}],"publisher":{"@id":"https://elodie-cimiotta-iad.com/#agent-immobilier"}},{"@type":"WebPage","@id":"https://elodie-cimiotta-iad.com/ca/#webpage","url":"https://elodie-cimiotta-iad.com/ca/","name":"Élodie Cimiotta | Compra Hérault-Aude · Compravenda a Roses","description":"Compri a l’Hérault o a l’Aude amb Élodie Cimiotta. A la Costa Brava l’acompanya per comprar o vendre. A França, de les vendes se n’ocupa Guillaume Roque.","inLanguage":"ca","isPartOf":{"@id":"https://elodie-cimiotta-iad.com/#website"},"dateModified":"2026-12-13","about":{"@id":"https://elodie-cimiotta-iad.com/#elodie-cimiotta"},"publisher":{"@id":"https://elodie-cimiotta-iad.com/#agent-immobilier"}},{"@type":"Person","@id":"https://elodie-cimiotta-iad.com/#elodie-cimiotta","name":"Élodie Cimiotta","jobTitle":"Assessora immobiliària independent d’iad España","url":"https://elodie-cimiotta-iad.com/","telephone":["+33642344612","+34613599378"],"email":"elodie.cimiotta@iadespana.es","knowsAbout":["Compra a l’Hérault i a l’Aude","Compra i venda a la Costa Brava"],"knowsLanguage":["fr","es"],"sameAs":["https://www.facebook.com/Elodie.cimiotta.transactionimmo/","https://www.google.com/maps?cid=6386072553264324792","https://www.iadespana.es/agente-inmobiliario/elodie.cimiotta"],"description":"Élodie Cimiotta assessora compradors a la zona de Quarante i Saint-Chinian i compradors i venedors a Roses i la Costa Brava.","alternateName":"Elodie Cimiotta","image":"https://elodie-cimiotta-iad.com/img-a3b729327a4e.jpg","affiliation":{"@id":"https://elodie-cimiotta-iad.com/#iad-espana"},"worksFor":{"@id":"https://elodie-cimiotta-iad.com/#iad-espana"}},{"@type":"Organization","@id":"https://elodie-cimiotta-iad.com/#iad-espana","name":"iad España","legalName":"iad España Inmobiliaria a Domicilio, S.L.","taxID":"B-67131573","url":"https://www.iadespana.es/","identifier":{"@type":"PropertyValue","propertyID":"AICAT","value":"8564"}},{"@type":"RealEstateAgent","@id":"https://elodie-cimiotta-iad.com/#agent-immobilier","name":"Élodie Cimiotta | iad España","member":{"@id":"https://elodie-cimiotta-iad.com/#elodie-cimiotta"},"telephone":["+33642344612","+34613599378"],"email":"elodie.cimiotta@iadespana.es","url":"https://elodie-cimiotta-iad.com/","address":{"@type":"PostalAddress","addressLocality":"Quarante","postalCode":"34310","addressRegion":"Hérault","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Quarante","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Saint-Chinian","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Capestang","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Cruzy","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Creissan","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Puisserguier","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Saint-Pons-de-Thomières","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Argeliers","containedInPlace":{"@type":"AdministrativeArea","name":"Aude","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Ouveillan","containedInPlace":{"@type":"AdministrativeArea","name":"Aude","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Roses","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}},{"@type":"City","name":"Empuriabrava","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}},{"@type":"City","name":"Cadaqués","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}},{"@type":"City","name":"L'Escala","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}},{"@type":"City","name":"Begur","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}}],"sameAs":["https://www.facebook.com/Elodie.cimiotta.transactionimmo/","https://www.google.com/maps?cid=6386072553264324792","https://www.iadespana.es/agente-inmobiliario/elodie.cimiotta"],"image":"https://elodie-cimiotta-iad.com/img-a3b729327a4e.jpg","logo":"https://elodie-cimiotta-iad.com/assets/logo-elodie-cimiotta-640.webp","description":"Élodie Cimiotta assessora compradors a la zona de Quarante i Saint-Chinian i compradors i venedors a Roses i la Costa Brava.","parentOrganization":{"@id":"https://elodie-cimiotta-iad.com/#iad-espana"}},{"@type":"WebSite","@id":"https://elodie-cimiotta-iad.com/#website","name":"Élodie Cimiotta Immobilier","url":"https://elodie-cimiotta-iad.com/","inLanguage":["fr","es","ca","en"],"publisher":{"@id":"https://elodie-cimiotta-iad.com/#agent-immobilier"},"alternateName":["Élodie Cimiotta iad","Élodie Cimiotta Inmobiliaria","Élodie Cimiotta Immobiliària"]},{"@type":"Person","@id":"https://elodie-cimiotta-iad.com/#guillaume-roque","name":"Guillaume Roque","telephone":"+33662108396","url":"https://immobiliernarbonne.com/","sameAs":["https://www.iadfrance.fr/conseiller-immobilier/guillaume.roque"],"affiliation":{"@id":"https://elodie-cimiotta-iad.com/#iad-france"},"worksFor":{"@id":"https://elodie-cimiotta-iad.com/#iad-france"}},{"@type":"Organization","name":"iad France","url":"https://www.iadfrance.fr/","@id":"https://elodie-cimiotta-iad.com/#iad-france"}]}</script>
-<link rel="stylesheet" href="/assets/elodie-videos.css">
-<script defer src="/assets/elodie-videos.js"></script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "VideoObject",
-  "name": "Presentació de l’Élodie Cimiotta",
-  "description": "Presentació d'Élodie Cimiotta, assessora immobiliària a França i Espanya",
-  "inLanguage": "ca",
-  "thumbnailUrl": "https://elodie-cimiotta-iad.com/videos/elodie-1-presentation-ca.jpg",
-  "contentUrl": "https://elodie-cimiotta-iad.com/videos/elodie-1-presentation-ca.mp4",
-  "uploadDate": "2026-12-24",
-  "duration": "PT17S"
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "VideoObject",
-  "name": "Dos territoris, de Quarante a Roses",
-  "description": "Mapa de les zones: Quarante i Hauts Cantons, Roses i Costa Brava",
-  "inLanguage": "ca",
-  "thumbnailUrl": "https://elodie-cimiotta-iad.com/videos/elodie-2-deux-territoires-boucle-ca.jpg",
-  "contentUrl": "https://elodie-cimiotta-iad.com/videos/elodie-2-deux-territoires-boucle-ca.mp4",
-  "uploadDate": "2026-12-24",
-  "duration": "PT15S"
-}
-</script>
-</head>
-
-<body><a class="skip-link" href="#contenu">Vagi al contingut</a>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"FAQPage","inLanguage":"ca","mainEntity":[{"@type":"Question","name":"L’Élodie ven immobles a França?","acceptedAnswer":{"@type":"Answer","text":"No. A França només assessora els compradors. Guillaume Roque (iad France) atén els venedors i fa les valoracions. A Espanya, l’Élodie acompanya compradors i venedors a la Costa Brava. Guillaume Roque · +33 6 62 10 83 96"}},{"@type":"Question","name":"Quines despeses cal afegir al preu d’un habitatge a Roses?","acceptedAnswer":{"@type":"Answer","text":"Prevegi impostos, notaria, registre i, si escau, despeses de finançament. Compari pressupostos amb la calculadora de compra."}},{"@type":"Question","name":"Quan cal demanar el NIE per comprar a Espanya?","acceptedAnswer":{"@type":"Answer","text":"El NIE identifica les persones estrangeres davant l’administració espanyola. Quan concreti el projecte, consulti els documents i els terminis amb el consolat d’Espanya a París."}},{"@type":"Question","name":"Com es prepara una hipoteca a Espanya des de França?","acceptedAnswer":{"@type":"Answer","text":"Reuneixi justificants d’ingressos, estalvis i despeses. Confirmi amb el banc l’aportació necessària abans de fer una oferta. Prepari la documentació."}},{"@type":"Question","name":"Com es demana una valoració a Roses?","acceptedAnswer":{"@type":"Answer","text":"Indiqui el barri, la superfície, la planta, si hi ha ascensor i els espais exteriors. Demani una valoració a l’Élodie."}}],"publisher":{"@id":"https://elodie-cimiotta-iad.com/#agent-immobilier"}},{"@type":"WebPage","@id":"https://elodie-cimiotta-iad.com/ca/#webpage","url":"https://elodie-cimiotta-iad.com/ca/","name":"Élodie Cimiotta | Compra Hérault-Aude · Compravenda a Roses","description":"Compri a l’Hérault o a l’Aude amb Élodie Cimiotta. A la Costa Brava l’acompanya per comprar o vendre. A França, de les vendes se n’ocupa Guillaume Roque.","inLanguage":"ca","isPartOf":{"@id":"https://elodie-cimiotta-iad.com/#website"},"dateModified":"2026-12-24","about":{"@id":"https://elodie-cimiotta-iad.com/#elodie-cimiotta"},"publisher":{"@id":"https://elodie-cimiotta-iad.com/#agent-immobilier"}},{"@type":"Person","@id":"https://elodie-cimiotta-iad.com/#elodie-cimiotta","name":"Élodie Cimiotta","jobTitle":"Assessora immobiliària independent d’iad España","url":"https://elodie-cimiotta-iad.com/","telephone":["+33642344612","+34613599378"],"email":"elodie.cimiotta@iadespana.es","knowsAbout":["Compra a l’Hérault i a l’Aude","Compra i venda a la Costa Brava"],"knowsLanguage":["fr","es"],"sameAs":["https://www.facebook.com/Elodie.cimiotta.transactionimmo/","https://www.google.com/maps?cid=6386072553264324792","https://www.iadespana.es/agente-inmobiliario/elodie.cimiotta"],"description":"Élodie Cimiotta assessora compradors a la zona de Quarante i Saint-Chinian i compradors i venedors a Roses i la Costa Brava.","alternateName":"Elodie Cimiotta","image":"https://elodie-cimiotta-iad.com/img-a3b729327a4e.jpg","affiliation":{"@id":"https://elodie-cimiotta-iad.com/#iad-espana"},"worksFor":{"@id":"https://elodie-cimiotta-iad.com/#iad-espana"}},{"@type":"Organization","@id":"https://elodie-cimiotta-iad.com/#iad-espana","name":"iad España","legalName":"iad España Inmobiliaria a Domicilio, S.L.","taxID":"B-67131573","url":"https://www.iadespana.es/","identifier":{"@type":"PropertyValue","propertyID":"AICAT","value":"8564"}},{"@type":"RealEstateAgent","@id":"https://elodie-cimiotta-iad.com/#agent-immobilier","name":"Élodie Cimiotta | iad España","member":{"@id":"https://elodie-cimiotta-iad.com/#elodie-cimiotta"},"telephone":["+33642344612","+34613599378"],"email":"elodie.cimiotta@iadespana.es","url":"https://elodie-cimiotta-iad.com/","address":{"@type":"PostalAddress","addressLocality":"Quarante","postalCode":"34310","addressRegion":"Hérault","addressCountry":"FR"},"areaServed":[{"@type":"City","name":"Quarante","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Saint-Chinian","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Capestang","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Cruzy","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Creissan","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Puisserguier","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Saint-Pons-de-Thomières","containedInPlace":{"@type":"AdministrativeArea","name":"Hérault","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Argeliers","containedInPlace":{"@type":"AdministrativeArea","name":"Aude","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Ouveillan","containedInPlace":{"@type":"AdministrativeArea","name":"Aude","containedInPlace":{"@type":"Country","name":"France"}}},{"@type":"City","name":"Roses","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}},{"@type":"City","name":"Empuriabrava","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}},{"@type":"City","name":"Cadaqués","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}},{"@type":"City","name":"L'Escala","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}},{"@type":"City","name":"Begur","containedInPlace":{"@type":"AdministrativeArea","name":"Girona","containedInPlace":{"@type":"Country","name":"Spain"}}}],"sameAs":["https://www.facebook.com/Elodie.cimiotta.transactionimmo/","https://www.google.com/maps?cid=6386072553264324792","https://www.iadespana.es/agente-inmobiliario/elodie.cimiotta"],"image":"https://elodie-cimiotta-iad.com/img-a3b729327a4e.jpg","logo":"https://elodie-cimiotta-iad.com/assets/logo-elodie-cimiotta-640.webp","description":"Élodie Cimiotta assessora compradors a la zona de Quarante i Saint-Chinian i compradors i venedors a Roses i la Costa Brava.","parentOrganization":{"@id":"https://elodie-cimiotta-iad.com/#iad-espana"}},{"@type":"WebSite","@id":"https://elodie-cimiotta-iad.com/#website","name":"Élodie Cimiotta Immobilier","url":"https://elodie-cimiotta-iad.com/","inLanguage":["fr","es","ca","en"],"publisher":{"@id":"https://elodie-cimiotta-iad.com/#agent-immobilier"},"alternateName":["Élodie Cimiotta iad","Élodie Cimiotta Inmobiliaria","Élodie Cimiotta Immobiliària"]},{"@type":"Person","@id":"https://elodie-cimiotta-iad.com/#guillaume-roque","name":"Guillaume Roque","telephone":"+33662108396","url":"https://immobiliernarbonne.com/","sameAs":["https://www.iadfrance.fr/conseiller-immobilier/guillaume.roque"],"affiliation":{"@id":"https://elodie-cimiotta-iad.com/#iad-france"},"worksFor":{"@id":"https://elodie-cimiotta-iad.com/#iad-france"}},{"@type":"Organization","name":"iad France","url":"https://www.iadfrance.fr/","@id":"https://elodie-cimiotta-iad.com/#iad-france"}]}</script>
 
 
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Presentació de l’Élodie Cimiotta","description":"Presentació d'Élodie Cimiotta, assessora immobiliària a França i Espanya","inLanguage":"ca","thumbnailUrl":"https://elodie-cimiotta-iad.com/videos/elodie-1-presentation-ca.jpg","contentUrl":"https://elodie-cimiotta-iad.com/videos/elodie-1-presentation-ca.mp4","uploadDate":"2026-12-24","duration":"PT17S"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Dos territoris, de Quarante a Roses","description":"Mapa de les zones: Quarante i Hauts Cantons, Roses i Costa Brava","inLanguage":"ca","thumbnailUrl":"https://elodie-cimiotta-iad.com/videos/elodie-2-secteurs-ca.jpg","contentUrl":"https://elodie-cimiotta-iad.com/videos/elodie-2-secteurs-ca.mp4","uploadDate":"2026-12-24","duration":"PT10S"}</script>
+<link rel="stylesheet" href="/assets/accueil.css"><link rel="stylesheet" href="/assets/parcours.css"></head>
 
-<!-- NAVBAR -->
-<nav class="navbar" aria-label="Navegació principal"><a href="/ca/" class="nb-brand"><img class="nb-logo iad-real-estate" src="/assets/optimized-iad-96.webp" srcset="/assets/optimized-iad-64.webp 64w, /assets/optimized-iad-96.webp 96w, /assets/optimized-iad-128.webp 128w, /assets/optimized-iad-192.webp 192w" sizes="(max-width: 360px) 56px, (max-width: 640px) 64px, (max-width: 1100px) 88px, 96px" alt="iad Immobilier" width="320" height="226" decoding="async"><img class="nb-personal-logo" src="/assets/optimized-elodie-logo-100.webp" srcset="/assets/optimized-elodie-logo-84.webp 84w, /assets/optimized-elodie-logo-100.webp 100w, /assets/optimized-elodie-logo-168.webp 168w, /assets/optimized-elodie-logo-200.webp 200w" sizes="(max-width: 360px) 72px, (max-width: 640px) 84px, (max-width: 1100px) 92px, 100px" alt="Élodie CIMIOTTA — Immobiliària a França i Espanya" width="320" height="320" decoding="async"><span class="nb-sep"></span><span class="nb-name">Élodie CIMIOTTA<small>Assessora immobiliària · iad España</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">Menú</button><div id="main-menu" class="nav-links"><a href="/ca/#secteurs" class="nav-pill"><img src="/assets/iad-icons/globe.svg" width="20" height="20" alt="" aria-hidden="true"><span>França i Espanya</span></a><a href="/ca/#elodie" class="nav-pill"><img src="/assets/iad-icons/team.svg" width="20" height="20" alt="" aria-hidden="true"><span>Élodie</span></a><a href="/ca/consells/" class="nav-pill"><img src="/assets/iad-icons/document.svg" width="20" height="20" alt="" aria-hidden="true"><span>Consells</span></a><a href="/ca/#contact" class="nb-cta">Parlem del seu projecte ↗</a></div><div class="language-switcher" role="group" aria-label="Idioma del lloc web"><a href="/" lang="fr" hreflang="fr" title="Français" aria-label="Français">FR</a><a href="/es/" lang="es" hreflang="es" title="Español" aria-label="Español">ES</a><a href="/ca/" lang="ca" hreflang="ca" title="Català" aria-label="Català" aria-current="page">CA</a><a href="/en/" lang="en" hreflang="en" title="English" aria-label="English">EN</a></div></nav><aside class="role-note"><div class="ec-phone"><a href="tel:+33642344612" aria-label="Truqui a l’Élodie · França +33 6 42 34 46 12">França <strong>06 42 34 46 12</strong></a><a href="tel:+34613599378" aria-label="Truqui a l’Élodie · Espanya +34 613 599 378">Espanya <strong>+34 613 599 378</strong></a></div><div class="role-sale"><img class="ec-iad-mark" src="/assets/iad-home.webp" width="36" height="36" alt="" aria-hidden="true" decoding="async">Vendre a França · <a href="https://www.immobiliernarbonne.com/">Guillaume Roque</a></div></aside>
-
-
-
+<body><a class="skip-link" href="#contenu">Vagi al contingut</a><header class="ec-top"><div class="ec-row"><a href="/ca/" class="ec-brand"><img src="/assets/optimized-iad-96.webp" alt="iad Immobilier"><img src="/assets/optimized-elodie-logo-100.webp" alt="Élodie CIMIOTTA — Immobiliària a França i Espanya"></a>
+<div role="navigation" aria-label="Navegació principal" id="ec-links"><div class="ec-drop"><button type="button" aria-expanded="false">Comprar</button><div class="ec-options"><a href="/ca/comprar-herault-aude">França<span>Hérault i Aude</span></a><a href="/ca/agent-immobiliari-roses">Espanya<span>Roses · Costa Brava</span></a></div></div><div class="ec-drop"><button type="button" aria-expanded="false">Vendre / Valorar</button><div class="ec-options"><a href="/ca/vendre-costa-brava-elodie">Vendre a Espanya<span>Amb Élodie</span></a><a href="/ca/estimation-immobiliere-roses-costa-brava-elodie">Valorar a Espanya<span>Amb Élodie</span></a><a href="https://www.immobiliernarbonne.com/">Vendre o valorar a França<span>Amb Guillaume Roque · iad France</span></a></div></div>
+<a href="/ca/#avis">Opinions</a><a href="/ca/consells/">Consells</a><a href="/ca/#elodie">Élodie</a><a href="/ca/#contact" class="ec-hot">Contacte</a></div>
+<div class="ec-drop ec-locale"><button aria-label="Idioma · Català" type="button" aria-expanded="false">CA</button><div class="ec-options"><a href="/">Français</a><a href="/es/">Español</a><a href="/en/">English</a></div></div><button class="ec-toggle" aria-controls="ec-links" aria-expanded="false">Menú</button></div></header><div class="tel"><div class="w"><span>França <a href="tel:+33642344612">06 42 34 46 12</a></span><span>Espanya <a href="tel:+34613599378">+34 613 599 378</a></span><span>A França, l’Élodie només acompanya compradors. Venda i valoració amb <a href="https://www.immobiliernarbonne.com/">Guillaume Roque</a></span></div></div>
 <main id="contenu">
-
-<!-- HERO -->
-<section class="hero home-intro">
-  
-  <div>
-    
-    <div class="hero-tag">HERAULT · AUDE · COSTA BRAVA</div>
-    
-    <h1>Élodie Cimiotta, <em>la seva assessora immobiliària a Quarante i Roses</em></h1><p class="hero-sub">L’ajudo a comprar a l’Hérault i a l’Aude, i a comprar o vendre a la Costa Brava amb iad España.</p><a href="#contact" class="ec-first">Parlem del meu projecte</a>
-    
-    <div class="hero-btns"><a href="#contact" class="hero-action" data-search="France"><span class="hero-action-icon" aria-hidden="true"><img src="/assets/iad-icons/key.svg" width="24" height="24" alt="" aria-hidden="true"></span><span class="hero-action-copy"><strong>Comprar a França</strong><span>Hérault i Aude</span></span></a><a href="/ca/agent-immobiliari-roses" class="hero-action" ><span class="hero-action-icon" aria-hidden="true"><img src="/assets/iad-icons/key.svg" width="24" height="24" alt="" aria-hidden="true"></span><span class="hero-action-copy"><strong>Comprar a Roses</strong><span>Costa Brava</span></span></a><a href="#contact" class="hero-action" data-value="Espagne"><span class="hero-action-icon" aria-hidden="true"><img src="/assets/iad-icons/home.svg" width="24" height="24" alt="" aria-hidden="true"></span><span class="hero-action-copy"><strong>Valorar a Espanya</strong><span>Roses · Costa Brava</span></span></a><a href="https://www.immobiliernarbonne.com/" class="hero-action" ><span class="hero-action-icon" aria-hidden="true"><img src="/assets/iad-icons/home.svg" width="24" height="24" alt="" aria-hidden="true"></span><span class="hero-action-copy"><strong>Vendre a França</strong><span>Guillaume Roque</span></span></a></div><div class="ec-actions"><a href="#contact">Contacti amb l’Élodie</a></div>
-  
-  </div>
-  
-  <div class="hero-right">
-    
-    <picture>
-      
-      <source type="image/avif" srcset="/img-a1d68288b51c-400.avif 400w, /img-a1d68288b51c-600.avif 600w" sizes="(max-width: 1024px) 340px, 400px">
-      
-      <source type="image/webp" srcset="/img-a1d68288b51c-400.webp 400w, /img-a1d68288b51c-600.webp 600w" sizes="(max-width: 1024px) 340px, 400px">
-      
-      <img src="/img-a1d68288b51c-400.jpg" alt="Élodie Cimiotta, assessora immobiliària d’iad a França i Espanya" class="hero-photo" width="400" height="533" fetchpriority="high">
-    
-    </picture>
-    
-    <div class="hero-card">
-      
-      <strong>Élodie Cimiotta</strong>
-      
-      <span>Assessora i mànager iad · des del 2018</span>
-    
-    </div>
-    
-  
-    
-  </div>
-
-</section>
-
-
-
-<!-- METRICS -->
-<div class="metrics">
-  
-  <div class="metric"><strong>Roses</strong><span>Costa Brava</span></div>
-  
-  <div class="metric"><strong>2018</strong><span>a la xarxa iad</span></div>
-  
-  <div class="metric"><strong>2</strong><span>països coberts</span></div>
-  
-  <div class="metric"><a href="https://www.google.com/maps?cid=6386072553264324792" target="_blank" rel="noopener" style="text-decoration:none"><strong style="font-size:clamp(21px,3vw,36px)">Opinions</strong><span>Llegir a Google ↗</span></a></div>
-
+<section class="hero"><div class="w"><div><h1>Élodie Cimiotta, <em>la seva assessora immobiliària a Quarante i Roses</em></h1><p>L’ajudo a comprar a l’Hérault i a l’Aude, i a comprar o vendre a la Costa Brava amb iad España.</p><div class="quick"><a href="/ca/comprar-herault-aude"><img alt="" aria-hidden="true" height="24" src="/assets/iad-icons/key.svg" width="24"/><span>Comprar a França<span>Hérault i Aude</span></span></a><a href="/ca/agent-immobiliari-roses"><img alt="" aria-hidden="true" height="24" src="/assets/iad-icons/key.svg" width="24"/><span>Comprar a Roses<span>Costa Brava</span></span></a><a href="/ca/estimation-immobiliere-roses-costa-brava-elodie"><img alt="" aria-hidden="true" height="24" src="/assets/iad-icons/home.svg" width="24"/><span>Valorar a Espanya<span>Roses · Costa Brava</span></span></a><a href="https://www.immobiliernarbonne.com/"><img alt="" aria-hidden="true" height="24" src="/assets/iad-icons/home.svg" width="24"/><span>Vendre a França<span>Amb Guillaume Roque</span></span></a></div></div><div class="pic"><picture>
+<source sizes="(max-width: 1024px) 340px, 400px" srcset="/img-a1d68288b51c-400.avif 400w, /img-a1d68288b51c-600.avif 600w" type="image/avif"/>
+<source sizes="(max-width: 1024px) 340px, 400px" srcset="/img-a1d68288b51c-400.webp 400w, /img-a1d68288b51c-600.webp 600w" type="image/webp"/>
+<img alt="Élodie Cimiotta, assessora immobiliària d’iad a França i Espanya" class="hero-photo" fetchpriority="high" height="533" src="/img-a1d68288b51c-400.jpg" width="400"/>
+</picture></div></div></section>
+<section class="soft avis" id="avis"><div class="w"><div class="head"><div><h2 class="stitle">Experiències <em>de clients</em></h2><p><b>5/5 en 19 ressenyes de Google</b> · Dades publicades en aquest web el 12 de desembre de 2026</p></div><a href="https://www.google.com/maps?cid=6386072553264324792">Veure opinions a Google</a></div><div class="g3"><article class="card"><span class="st">★★★★★</span><p>Élodie té totes les qualitats requerides! Somrient, sensible i rigorosa, és gràcies a la seva professionalitat que ens va recolzar en la compra de la nostra primera casa. GRÀCIES!</p><p class="who"><b>Esperendza Robert</b>, Octubre 2025</p></article><article class="card"><span class="st">★★★★★</span><p>Gràcies a Élodie per ajudar-nos a comprar el nostre primer niu! Molt amable i honest, molt professional, especialment apreciat per una primera adquisició.</p><p class="who"><b>Eva Félix</b>, novembre de 2025</p></article><article class="card"><span class="st">★★★★★</span><p>Molt dinàmica, té talent per fer coincidir els clients amb la casa adequada. Excel·lent comunicador, respon ràpidament en qualsevol moment!</p><p class="who"><b>Miles Barrington</b>, Maig 2025</p></article></div></div></section>
+<section id="secteurs"><div class="w"><div class="head"><h2>Dos territoris, <em>una experiència</em></h2></div><div class="terr"><div class="film"><video aria-label="Mapa de les zones: Quarante i Hauts Cantons, Roses i Costa Brava" controls="" height="1080" loop="" muted="" playsinline="" poster="/videos/elodie-2-secteurs-ca.jpg" preload="metadata" width="1920">
+<source src="/videos/elodie-2-secteurs-ca.mp4" type="video/mp4"/>
+</video><div class="controls" hidden><button>Pausa</button></div></div><div class="two"><div class="card"><h3>França · Quarante & Hauts Cantons</h3><p>Quarante i els pobles en un radi de 15 km, a més de la zona de Saint-Pons-de-Thomières · Capestang, Cruzy, Creissan, Puisserguier, Saint-Chinian, Argeliers, Ouveillan…</p><div class="actions"><a href="/ca/comprar-herault-aude" class="btn">Comprar a França</a><a href="https://www.iadfrance.fr/annonces/quarante-34310/vente">Veure anuncis</a></div></div><div class="card"><h3>Espanya · Roses & Costa Brava</h3><p>Cases, pisos i vil·les a la Costa Brava. L’Élodie us acompanya en la compra i gestiona la venda del vostre habitatge.</p><div class="actions"><a href="/ca/agent-immobiliari-roses" class="btn">Comprar a Roses</a><a href="https://www.iadespana.es/ca/anuncis/roses-17480/venda/pis">Veure anuncis</a></div></div></div></div></div></section>
+<section class="soft svc"><div class="w"><div class="head"><h2>Serveis <em>a mida</em></h2></div><div class="g4"><div class="card"><img src="/assets/iad-icons/key.svg" alt=""><h3>Cerca i compra</h3><p>Un habitatge a mida a França o a Espanya.</p><a href="#contact" data-intent="buy">Cercar un habitatge</a></div><div class="card"><img src="/assets/iad-icons/home.svg" alt=""><h3>Venda a Espanya</h3><p>Presentació i difusió en portals francesos i espanyols.</p><a href="#contact" data-intent="sell">Vendre a Roses</a></div><div class="card"><img src="/assets/iad-icons/document.svg" alt=""><h3>Valoració a Espanya</h3><p>Gratuïta i sense compromís a la Costa Brava.</p><a href="#contact" data-intent="value">Valorar el meu habitatge a Espanya</a></div><div class="card"><img src="/assets/iad-icons/growth.svg" alt=""><h3>Inversió per llogar</h3><p>Anàlisi de rendibilitat i selecció d’immobles.</p><a href="#contact" data-intent="invest">Estudiar el meu projecte</a></div></div><p class="note">A França, l’Élodie només acompanya compradors. Venda i valoració amb <a href="https://www.immobiliernarbonne.com/">Guillaume Roque · iad France</a> · <a href="tel:+33662108396">+33 6 62 10 83 96</a></p></div></section>
+<section id="elodie"><div class="w el"><div class="film"><video aria-label="Presentació d'Élodie Cimiotta, assessora immobiliària a França i Espanya" controls="" height="1080" muted="" playsinline="" poster="/videos/elodie-1-presentation-ca.jpg" preload="metadata" width="1920">
+<source src="/videos/elodie-1-presentation-ca.mp4" type="video/mp4"/>
+</video><div class="controls" hidden><button>Pausa</button><button>Activa el so</button></div></div><div><h2>Élodie Cimiotta, <em>al vostre costat</em></h2><p>Assessora immobiliària independent i mànager a iad des del 2018, l’Élodie coneix el mercat local i els tràmits entre França i Espanya.</p><ul><li><img src="/assets/iad-icons/check.svg" alt="">Cerca a l’Hérault i a l’Aude</li><li><img src="/assets/iad-icons/check.svg" alt="">Compra i venda a Espanya</li><li><img src="/assets/iad-icons/check.svg" alt="">Assessorament personalitzat de principi a fi</li></ul><a href="/ca/sobre-elodie-cimiotta" class="btn">Conèixer la seva trajectòria</a></div></div></section>
+<section id="articles" class="soft"><div class="w"><div class="head"><h2>Consells <em>i guies</em></h2><a href="/ca/consells/">Veure tots els consells</a></div><div class="g3"><a href="/ca/article-acheter-ancien-elodie" class="card art"><small>Comprar a França</small><h3>Comprar als vells: punts a comprovar</h3><p>Sostre, humitat, DPE, diagnòstics: la llista de verificació abans de signar.</p><u>Llegeixi l'article</u></a><a href="/ca/article-nota-simple-achat-roses-costa-brava-elodie" class="card art"><small>Comprar · Espanya</small><h3>Què cal comprovar en una nota simple abans de comprar a Roses?</h3><p>Titular, descripció, càrregues i data: les comprovacions abans de lliurar arres.</p><u>Llegir l’article</u></a><a href="/ca/article-quarante-elodie" class="card art"><small>Mercat local</small><h3>Immobles a Quarante (34310) l'any 2026</h3><p>Preus, tendències i oportunitats a Quarante i els seus voltants.</p><u>Llegeixi l'article</u></a></div></div></section>
+<section id="faq"><div class="w"><h2>Preguntes freqüents</h2><details><summary>L’Élodie ven immobles a França?</summary><p>No. A França només assessora els compradors. Guillaume Roque (iad France) atén els venedors i fa les valoracions. A Espanya, l’Élodie acompanya compradors i venedors a la Costa Brava. <a href="tel:+33662108396">Guillaume Roque · +33 6 62 10 83 96</a></p></details><details><summary>Quines despeses cal afegir al preu d’un habitatge a Roses?</summary><p>Prevegi impostos, notaria, registre i, si escau, despeses de finançament. Compari pressupostos amb la <a href="/ca/agent-immobiliari-roses#budget">calculadora de compra</a>.</p></details><details><summary>Quan cal demanar el NIE per comprar a Espanya?</summary><p>El NIE identifica les persones estrangeres davant l’administració espanyola. Quan concreti el projecte, consulti els documents i els terminis amb el <a href="https://exteriores.gob.es/Consulados/paris/fr/ServiciosConsulares/Paginas/Consular/NIE.aspx">consolat d’Espanya a París</a>.</p></details><details><summary>Com es prepara una hipoteca a Espanya des de França?</summary><p>Reuneixi justificants d’ingressos, estalvis i despeses. Confirmi amb el banc l’aportació necessària abans de fer una oferta. <a href="/ca/article-dossier-pret-immobilier-espagne-france-elodie">Prepari la documentació</a>.</p></details><details><summary>Com es demana una valoració a Roses?</summary><p>Indiqui el barri, la superfície, la planta, si hi ha ascensor i els espais exteriors. <a href="/ca/estimation-immobiliere-roses-costa-brava-elodie#estimation-form">Demani una valoració a l’Élodie</a>.</p></details></div></section>
+<section id="contact"><div class="w"><div class="info"><h2>El seu projecte, <br/>la meva <em>prioritat.</em></h2><p>Resposta en 24 hores.</p><p><span>França <a href="tel:+33642344612">06 42 34 46 12</a></span><span>Espanya <a href="tel:+34613599378">+34 613 599 378</a></span></p><p><a href="mailto:elodie.cimiotta@iadespana.es">elodie.cimiotta@iadespana.es</a></p></div><div class="fr">
+<div aria-live="polite" id="fse" role="status" style="display:none;text-align:center;padding:48px 20px">
+<div style="width:72px;height:72px;background:rgba(0,180,236,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:36px"><img alt="" aria-hidden="true" class="iad-icon iad-charter-icon" height="32" loading="lazy" src="/assets/iad-icons/check.svg" width="32"/></div>
+<h3 style="font-size:20px;font-weight:800;color:var(--noir);margin-bottom:10px">Missatge enviat!</h3>
+<p style="font-size:14px;color:var(--gris);line-height:1.6">Gràcies per la seva consulta.</p>
 </div>
-
-
-
-<!-- GEO — réponses directes -->
-
-
-<!-- SECTEURS -->
-<section class="secteurs" id="secteurs">
-  
-  <div class="sh">
-    
-    <div class="eyebrow">Àrees d'intervenció</div>
-    
-    <h2 class="stitle">Dos territoris, <br>una <em>mateixa experiència.</em></h2>
-    
-    <p class="ssub">Élodie està present en dos mercats complementaris: Hérault a França i la Costa Brava a Espanya.</p>
-  
-  </div>
-  
-
-<div class="ec-video">
-<video muted loop playsinline controls preload="metadata" poster="/videos/elodie-2-deux-territoires-boucle-ca.jpg" width="1920" height="1080" style="width:100%;height:auto;border-radius:24px" aria-label="Mapa de les zones: Quarante i Hauts Cantons, Roses i Costa Brava">
-  <source src="/videos/elodie-2-deux-territoires-boucle-ca.mp4" type="video/mp4">
-</video>
+<div id="ferr" role="alert" style="display:none;text-align:center;padding:28px 20px;background:rgba(234,88,74,0.08);border-radius:12px;margin-bottom:20px">
+<div style="width:52px;height:52px;background:rgba(234,88,74,0.12);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:26px"><img alt="" aria-hidden="true" class="iad-icon iad-charter-icon" height="32" loading="lazy" src="/assets/iad-icons/alert.svg" width="32"/></div>
+<h3 style="font-size:16px;font-weight:800;color:var(--noir);margin-bottom:8px">No s'ha pogut enviar el missatge</h3>
+<p style="font-size:14px;color:var(--gris);line-height:1.6">S'ha produït un error. Torni-ho a provar o posi’s en contacte amb Élodie directament a <a href="tel:+33642344612" style="color:#0079A3;font-weight:600">06 42 34 46 12</a>.</p>
 </div>
-  <div class="sgrid">
-    
-    <div class="scard">
-      
-      <div class="scard-bg"></div>
-      
-      <div class="scard-body">
-        
-        <span class="scard-flag">FRANÇA</span>
-        
-        <h3>Quarante i Hauts Cantons</h3>
-        
-        <p>Tots els pobles en un radi de 15 km al voltant de Quarante, més el sector de Saint-Pons-de-Thomières i 15 km al voltant: Capestang, Cruzy, Creissan, Puisserguier, Montouliers, Saint-Chinian, Argeliers, Ouveillan...</p>
-        
-        <div class="scard-tags">
-          
-          <span class="scard-tag">Quarante</span>
-          
-          <span class="scard-tag">Capestang</span>
-          
-          <span class="scard-tag">Saint-Chinian</span>
-          
-          <span class="scard-tag">Aude</span>
-        
-        </div>
-        
-        <a href="#contact" class="scard-btn">El meu projecte de compra →</a>
-      
-      </div>
-    
-    </div>
-    
-    <div class="scard">
-      
-      <div class="scard-bg espagne"></div>
-      
-      <div class="scard-body">
-        
-        <span class="scard-flag">ESPANYA</span>
-        
-        <h3>Roses i Costa Brava</h3>
-        
-        <p>La Costa Brava, a la Catalunya espanyola, ofereix un mercat immobiliari dinàmic molt popular entre els compradors francesos, i Élodie també s'encarrega del mandat de venda dels propietaris que hi volen vendre. Cases, apartaments, viles amb vistes al mar...</p>
-        
-        <div class="scard-tags">
-          
-          <span class="scard-tag">Roses</span>
-          
-          <span class="scard-tag">Costa Brava</span>
-          
-          <span class="scard-tag">Catalunya</span>
-          
-          <span class="scard-tag">Girona</span>
-          
-          <span class="scard-tag">Espanya</span>
-        
-        </div>
-        
-        <a href="#contact" class="scard-btn rouge">Contacti amb mi →</a>
-      
-      </div>
-    
-    </div>
-  
-  </div>
-
-</section>
-
-
-
-<!-- ELODIE -->
-<section class="ec-listings"><h2 class="stitle">Quins immobles hi ha disponibles?</h2><p>Consulti els anuncis de la xarxa iad. Si ja té un pressupost o un barri al cap, indiqui les seves preferències a l’Élodie.</p><div class="ec-actions"><a href="https://www.iadfrance.fr/annonces/quarante-34310/vente">Anuncis iad a Quarante</a><a href="https://www.iadespana.es/ca/anuncis/roses-17480/venda/pis">Pisos iad a Roses</a><a href="#contact" data-search="">Indicar els meus criteris a l’Élodie</a></div></section><section class="elodie" id="elodie">
-  
-  <div class="elodie-img">
-    
-    <picture><source type="image/avif" srcset="/assets/optimized-elodie-portrait-400.avif 400w, /assets/optimized-elodie-portrait-540.avif 540w, /assets/optimized-elodie-portrait-800.avif 800w" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 900px) 450px, 540px"><img src="/img-a1d68288b51c.jpg" srcset="/assets/elodie-portrait-540.webp 540w, /assets/elodie-portrait-800.webp 800w" sizes="(max-width: 640px) calc(100vw - 48px), (max-width: 900px) 450px, 540px" decoding="async" alt="Retrat d’Élodie Cimiotta, assessora i responsable d’equip d’iad" class="elodie-photo" width="520" height="520" loading="lazy"></picture>
-    
-    <div class="elodie-tag">
-      
-      <strong>Assessora i mànager</strong>
-      
-      <span>Membre iad España<br>Col·laborador a França: Guillaume Roque, iad France</span>
-    
-    </div>
-  
-  </div>
-  
-  <div>
-    
-    <div class="eyebrow">La seva assessora immobiliària local</div>
-    
-    <h2 class="stitle">Élodie Cimiotta, <br><em>al seu costat.</em></h2>
-    
-    <p style="font-size:16px;color:var(--gris);line-height:1.75;margin-bottom:14px">Vol comprar a Quarante, Saint-Chinian o a l’interior de l’Hérault? Élodie, assessora immobiliària independent de la xarxa iad, acompanya els compradors en un radi de 15 km al voltant de Quarante i de Saint-Pons-de-Thomières: Capestang, Cruzy, Creissan, Puisserguier, Montouliers, Montels, Maureilhan, Montady, Saint-Chinian i Riols a l'Hérault, així com Argeliers i Ouveillan a l'Aude.</p>
-    
-    <p style="font-size:16px;color:var(--gris);line-height:1.75;margin-bottom:28px">A França, Élodie l’acompanya exclusivament com a comprador: cerca de l'immoble, visites i seguiment del seu projecte de compra.
-
-<img class="iad-icon iad-charter-icon" src="/assets/iad-icons/check.svg" width="24" height="24" alt="" aria-hidden="true"> Suport als compradors a França
-<img class="iad-icon iad-charter-icon" src="/assets/iad-icons/check.svg" width="24" height="24" alt="" aria-hidden="true"> Compra i venda a Espanya
-<img class="iad-icon iad-charter-icon" src="/assets/iad-icons/check.svg" width="24" height="24" alt="" aria-hidden="true"> Assessorament personalitzat de la A a la Z</p>
-    
-    <div class="chips">
-      
-      <span class="chip">Compra a França · Compra i venda a Espanya</span>
-      
-      <span class="chip">França i Espanya</span>
-      
-      
-      
-      <span class="chip">Des del 2018</span>
-      
-      <span class="chip">Mànager iad</span>
-    
-    </div>
-    
-    <div style="margin-top:28px;display:flex;flex-direction:column;gap:10px">
-      
-      <div class="cinfo">França · <a href="tel:+33642344612">+33 6 42 34 46 12</a>  · Espanya · <a href="tel:+34613599378">+34 613 599 378</a></div>
-      
-      <div class="cinfo"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/mail.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy">  <a href="mailto:elodie.cimiotta@iadespana.es">elodie.cimiotta@iadespana.es</a></div>
-      
-      <div class="cinfo"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/location.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"> Quarante (34310), Hérault · França</div>
-    
-    </div>
-  
-  </div>
-
-
-<div class="ec-video">
-<video controls playsinline preload="none" poster="/videos/elodie-1-presentation-ca.jpg" width="1920" height="1080" style="width:100%;height:auto;border-radius:24px" aria-label="Presentació d'Élodie Cimiotta, assessora immobiliària a França i Espanya">
-  <source src="/videos/elodie-1-presentation-ca.mp4" type="video/mp4">
-</video>
-<a class="ec-video-contact" href="/ca/#contact">Parlem del seu projecte</a>
+<form id="fme"><fieldset class="ec-criteria" hidden=""><legend data-buy="La seva cerca" data-sell="La seva valoració a la Costa Brava">La seva cerca</legend><label>Tipus d’immoble<input id="ec-kind" maxlength="60"/></label><label>Barri o zona<input id="ec-area" maxlength="90"/></label><label data-buy="">Pressupost màxim (€)<input id="ec-max" min="1" step="any" type="number"/></label><label data-sell="" hidden="">Superfície (m²)<input id="ec-size" min="1" step="any" type="number"/></label></fieldset>
+<div class="fg"><label for="f-nom">Nom i cognoms *</label><input autocomplete="name" id="f-nom" maxlength="120" name="nom" placeholder="Joan Dupont" required="" type="text"/></div>
+<div class="fg2">
+<div class="fg"><label for="f-email">Correu electrònic *</label><input autocomplete="email" id="f-email" maxlength="254" name="email" placeholder="jean@email.com" required="" type="email"/></div>
+<div class="fg"><label for="f-tel">Telèfon</label><input autocomplete="tel" id="f-tel" maxlength="40" name="telephone" placeholder="+33 6 00 00 00 00" type="tel"/></div>
 </div>
-</section>
-
-
-
-<!-- FAQ LOCALE -->
-<section class="geo" aria-label="Presentació ràpida">
-  
-  <div class="sh">
-    
-    <div class="eyebrow">L'essencial d'un cop d'ull</div>
-    
-    <h2 class="stitle">Qui és <em>Élodie Cimiotta?</em></h2>
-  
-  </div>
-  
-  <div class="geo-grid">
-    
-    <div class="geo-card">
-      
-      <h3>Assessora immobiliària entre Hérault i la Costa Brava</h3>
-      
-      <p>Élodie Cimiotta és assessora immobiliària independent, assessora i gestora de la xarxa iad des del 2018, ara membre d'iad España. Acompanya exclusivament compradors a França, i compradors i venedors de la Costa Brava a Espanya.</p>
-    
-    </div>
-    
-    <div class="geo-card">
-      
-      <h3>On intervé ella?</h3>
-      
-      <p>A França, opera a tots els pobles en un radi de 15 km al voltant de Quarante (34310), així com al sector de Saint-Pons-de-Thomières i als 15 km dels voltants. A Espanya, el seu sector és la Costa Brava, a la província de Girona: Roses, Empuriabrava, Cadaqués, l'Escala, Begur i els seus voltants.</p>
-    
-    </div>
-    
-    <div class="geo-card">
-      
-      <h3>Quins serveis ofereix?</h3>
-      
-      <p>A França, Élodie Cimiotta acompanya exclusivament els compradors en el seu projecte de compra. Guillaume Roque, assessor immobiliari independent d’iad France, s’encarrega dels venedors, les valoracions i els encàrrecs de venda a França. A Espanya, Élodie acompanya compradors i venedors a la Costa Brava.</p>
-    
-    </div>
-    
-    <div class="geo-card">
-      
-      <h3>Com sol·licitar una valoració?</h3>
-      
-      <p>Per a una propietat a Espanya, posi’s en contacte amb Élodie. Per a una valoració o venda a França, posi’s en contacte directament amb Guillaume Roque al 06 62 10 83 96.</p>
-    
-    </div>
-    
-    <div class="geo-card">
-      
-      <h3>Com dona suport als francesos a Espanya?</h3>
-      
-      <p>Élodie és una assessora de parla francesa present a la zona, que coneix el mercat local i els tràmits administratius franco-espanyols vinculats a una compra o venda a la Costa Brava.</p>
-    
-    </div>
-    
-    <div class="geo-card">
-      
-      <h3>I per a un projecte a França, a Quarante o Saint-Chinian?</h3>
-      
-      <p>A França, Élodie Cimiotta acompanya exclusivament els compradors en el seu projecte de compra. Guillaume Roque, assessor immobiliari independent d’iad France, s’encarrega dels venedors, les valoracions i els encàrrecs de venda a França. A Espanya, Élodie acompanya compradors i venedors a la Costa Brava.</p>
-    
-    </div>
-  
-  </div>
-
-</section>
-
-<section class="faqlocal" id="faq" style="padding:80px 8vw;background:var(--gris-clair)">
-  
-  <style>
-  .faqlocal-inner{max-width:760px;margin:0 auto}
-  .faqlocal .sh{text-align:center;margin-bottom:40px}
-  .faqlocal .sh .ssub{margin:0 auto}
-  .faq-item{border-bottom:1px solid rgba(0,0,0,.08);padding:20px 0}
-  .faq-item:last-child{border-bottom:none}
-  .faq-item b{display:block;font-size:16px;color:var(--noir);font-weight:700;margin-bottom:8px}
-  .faq-item p{margin:0;font-size:14px;color:var(--gris-fonce);line-height:1.7}
-  </style>
-  <div class="faqlocal-inner">
-    
-    <div class="sh">
-      
-      <div class="eyebrow">Preguntes freqüents</div>
-      
-      <h2 class="stitle">Preguntes sobre la compravenda</h2>
-      
-      
-    
-    </div>
-    
-    <div class="faq">
-      
-      <div class="faq-item"><b>L’Élodie ven immobles a França?</b><p>No. A França només assessora els compradors. Guillaume Roque (iad France) atén els venedors i fa les valoracions. A Espanya, l’Élodie acompanya compradors i venedors a la Costa Brava. <a href="tel:+33662108396">Guillaume Roque · +33 6 62 10 83 96</a></p></div>
-      <div class="faq-item"><b>Agència immobiliària o agent immobiliari iad a Quarante (34310) i Saint-Chinian (34360)?</b><p>Élodie Cimiotta és una assessora immobiliària independent de la xarxa iad (agent comercial), i no una agència immobiliària tradicional amb aparador. A França, acompanya exclusivament els compradors. Guillaume Roque (iad France) dona suport als venedors.</p></div>
-      
-      <div class="faq-item"><b>Quina és l'àrea d'intervenció d'Élodie a Quarante i Saint-Chinian?</b><p>Élodie treballa a tots els pobles d'un radi de 15 km al voltant de Quarante (34310), així com al sector de Saint-Pons-de-Thomières i als 15 km dels voltants. Això cobreix especialment Saint-Chinian, Capestang, Cruzy, Creissan, Puisserguier, Cazedarnes i Riols per la banda de l'Hérault, així com Argeliers i Ouveillan per la banda de l'Aude.</p></div>
-      
-      <div class="faq-item"><b>Com contactar amb un agent immobiliari a Quarante o Saint-Chinian?</b><p>Pot contactar directament amb Élodie a <a href="tel:+33642344612" style="color:#0079A3;font-weight:600">06 42 34 46 12</a> o a través del <a href="#contact" style="color:#0079A3;font-weight:600">formulari de contacte</a> del lloc: per al seu projecte de compra a França o el seu projecte immobiliari a Espanya.</p></div><div class="faq-item"><b>Quines despeses cal afegir al preu d’un habitatge a Roses?</b><p>Prevegi impostos, notaria, registre i, si escau, despeses de finançament. Compari pressupostos amb la <a href="/ca/agent-immobiliari-roses#budget">calculadora de compra</a>.</p></div><div class="faq-item"><b>Quan cal demanar el NIE per comprar a Espanya?</b><p>El NIE identifica les persones estrangeres davant l’administració espanyola. Quan concreti el projecte, consulti els documents i els terminis amb el <a href="https://exteriores.gob.es/Consulados/paris/fr/ServiciosConsulares/Paginas/Consular/NIE.aspx">consolat d’Espanya a París</a>.</p></div><div class="faq-item"><b>Com es prepara una hipoteca a Espanya des de França?</b><p>Reuneixi justificants d’ingressos, estalvis i despeses. Confirmi amb el banc l’aportació necessària abans de fer una oferta. <a href="/ca/article-dossier-pret-immobilier-espagne-france-elodie">Prepari la documentació</a>.</p></div><div class="faq-item"><b>Què cal revisar en comprar una segona residència a Roses?</b><p>Demani les actes de la comunitat, les quotes i les obres previstes. Comprovi els accessos i l’aparcament fora de temporada. <a href="/ca/article-rosas-secondaire-elodie">Guia de segona residència</a>.</p></div><div class="faq-item"><b>Com es demana una valoració a Roses?</b><p>Indiqui el barri, la superfície, la planta, si hi ha ascensor i els espais exteriors. <a href="/ca/estimation-immobiliere-roses-costa-brava-elodie#estimation-form">Demani una valoració a l’Élodie</a>.</p></div>
-    
-    </div>
-  
-  </div>
-
-</section>
-
-
-
-<!-- SERVICES -->
-<section class="services">
-  
-  <div class="svh">
-    
-    <div class="eyebrow">El que faig per vostè</div>
-    
-    <h2 class="stitle">Serveis <br>a <em>mida.</em></h2>
-    
-    <p class="ssub">A França, Élodie només dona suport als compradors. A Espanya, dona suport a compres i vendes.</p>
-  
-  </div>
-  
-  <div class="svgrid">
-    
-    <div class="svcard"><div class="svicon"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/document.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"></div><h3>Estimació a Espanya</h3><p>Una valoració del seu immoble a Espanya, a la Costa Brava, gratuïta i sense compromís.</p><a href="/ca/estimation-immobiliere-roses-costa-brava-elodie" class="sva">Estima la meva propietat a Espanya</a></div>
-    
-    <div class="svcard"><div class="svicon"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/home.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"></div><h3>Venda a Espanya</h3><p>Promoció, distribució en portals francès i espanyol. A la Costa Brava, Élodie s'encarrega directament del mandat de vendes, fins a la signatura.</p><a href="#contact" class="sva">Contacti amb mi</a></div>
-    
-    <div class="svcard"><div class="svicon"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/key.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"></div><h3>Recerca i compra</h3><p>Busco la propietat ideal segons el seu criteri a França i Espanya.</p><a href="#contact" class="sva">Contacti amb mi</a></div>
-    
-    <div class="svcard"><div class="svicon"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/growth.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"></div><h3>Inversió de lloguer</h3><p>Anàlisi de rendibilitat, selecció de les millors propietats, assessorament per a la inversió intel·ligent.</p><a href="#contact" class="sva">Contacti amb mi</a></div>
-    
-    <div class="svcard"><div class="svicon"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/globe.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"></div><h3>compradors franco-espanyols</h3><p>Persona de contacte bilingüe present in situ a Roses per a les seves compres a Espanya des de França.</p><a href="#contact" class="sva">Contacti amb mi</a></div>
-    
-    <div class="svcard"><div class="svicon"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/team.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"></div><h3>Unir-me a iad</h3><p>Vol convertir-se en assessor iad? Élodie l’acompanya en el seu llançament.</p><a href="#contact" class="sva">Més informació</a></div>
-  
-  </div>
-
-</section>
-
-
-
-<!-- AVIS -->
-<section class="avis" id="avis">
-  
-  <div class="avh">
-    
-    <div class="avh-left">
-      
-      <div class="eyebrow">En parlen millor que jo</div>
-      
-      <h2 class="stitle">Experiències <em>de clients</em></h2><p class="ssub">Descobreixi com van viure els clients d’Élodie la compra o la venda del seu habitatge.</p>
-    
-    </div>
-    
-    <div class="avbadge">
-      
-      <svg class="avbadge-logo" viewbox="0 0 48 48" aria-hidden="true" focusable="false"><path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303c-1.649 4.657-6.08 8-11.303 8c-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C12.955 4 4 12.955 4 24s8.955 20 20 20s20-8.955 20-20c0-1.341-.138-2.65-.389-3.917z"></path><path fill="#FF3D00" d="m6.306 14.691l6.571 4.819C14.655 15.108 18.961 12 24 12c3.059 0 5.842 1.154 7.961 3.039l5.657-5.657C34.046 6.053 29.268 4 24 4C16.318 4 9.656 8.337 6.306 14.691z"></path><path fill="#4CAF50" d="M24 44c5.166 0 9.86-1.977 13.409-5.192l-6.19-5.238A11.91 11.91 0 0 1 24 36c-5.202 0-9.619-3.317-11.283-7.946l-6.522 5.025C9.505 39.556 16.227 44 24 44z"></path><path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303a12.04 12.04 0 0 1-4.087 5.571l6.19 5.238C36.971 39.205 44 34 44 24c0-1.341-.138-2.65-.389-3.917z"></path></svg>
-      
-      <a href="https://www.google.com/maps?cid=6386072553264324792" target="_blank" rel="noopener" style="display:block;max-width:245px;color:inherit;text-decoration:none"><span class="avbadge-count" style="display:block;line-height:1.5">Dades publicades en aquest web el 12 de desembre de 2026</span><span class="avbadge-score" style="text-decoration:underline">5/5 en 19 ressenyes de Google</span></a>
-    
-    </div>
-  
-  </div>
-  
-  <div class="avcarousel">
-    
-    <div class="avview"><div class="avtrack" id="avTrack">
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-grn">D</div><div><div class="avname">Dine Mongue</div><div class="avsub">4 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Octubre 2025</div><p class="avtext" data-translated="fr">Gràcies Élodie per la seva honestedat, la seva experiència i la seva capacitat de resposta! Sempre va estar disponible i atenta, va aconseguir reunir els nostres gustos totalment diferents en una casa </p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-orn">E</div><div><div class="avname">Esperendza Robert</div><div class="avsub">3 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Octubre 2025</div><p class="avtext" data-translated="fr">Élodie té totes les qualitats requerides! Somrient, sensible i rigorosa, és gràcies a la seva professionalitat que ens va recolzar en la compra de la nostra primera casa. GRÀCIES! </p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-teal">E</div><div><div class="avname">Eva Félix</div><div class="avsub">3 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">novembre de 2025</div><p class="avtext" data-translated="fr">Gràcies a Élodie per ajudar-nos a comprar el nostre primer niu! Molt amable i honest, molt professional, especialment apreciat per una primera adquisició.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-grn">S</div><div><div class="avname">Samantha</div><div class="avsub">4 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Octubre 2025</div><p class="avtext" data-translated="fr">Agraeixo a Élodie la seva professionalitat i eficàcia. Venda de la meva propietat en poc temps, molt bon assessorament i gran disponibilitat. Recomano sense dubtar-ho! </p><small class="ec-review-context">Aquesta ressenya és de l’octubre de 2025. Actualment, per vendre a França, contacti amb Guillaume Roque.</small></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-pur">L</div><div><div class="avname">Luc Gaignard</div><div class="avsub">5 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Octubre 2025</div><p class="avtext" data-translated="fr">Disponible, sensible i complaent, és una immobiliària competent que coneix bé el seu sector. A més, és agradable en la relació. Recomanem amb la meva dona.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-red">A</div><div><div class="avname">Aline Bousquet</div><div class="avsub">4 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Maig 2025</div><p class="avtext" data-translated="fr">Élodie és una agent molt competent i motivada. Disponible, professional, sempre amb un somriure. Podem confiar en ell. Va ser una molt bona experiència, la recomano.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-pur">P</div><div><div class="avname">Philippe Courthieu</div><div class="avsub">6 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">gener de 2026</div><p class="avtext" data-translated="fr">Élodie és molt empàtica, molt seriosa i competent. No canviï res!!</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-dk">E</div><div><div class="avname">Emmanuel Druon</div><div class="avsub guide">Local Guide · 14 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">març de 2025</div><p class="avtext" data-translated="fr">Élodie és una professional que escolta les necessitats, els desitjos i les limitacions dels seus clients. No dubtarem a tornar a trucar a ella. Li el recomano.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-blu">D</div><div><div class="avname">Dubail Lisa</div><div class="avsub">11 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Abril 2025</div><p class="avtext" data-translated="fr">Vaig tenir la sort de rebre el suport d'Élodie en el meu projecte immobiliari. Sempre atents, professionals i atents. Moltes gràcies pel seu treball extraordinari! </p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-dk">M</div><div><div class="avname">Miles Barrington</div><div class="avsub">8 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Maig 2025</div><p class="avtext" data-translated="fr">Molt dinàmica, té talent per fer coincidir els clients amb la casa adequada. Excel·lent comunicador, respon ràpidament en qualsevol moment!</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-orn">M</div><div><div class="avname">Myriam Dubois-Abbet</div><div class="avsub guide">Local Guide · 35 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Juny 2024</div><p class="avtext" data-translated="fr">Molt bona experiència. Élodie va tenir molt a veure amb la nostra compra. Molt professional, competent i super amable. Li el recomanem molt </p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-gry">S</div><div><div class="avname">Sylvie Wadbled</div><div class="avsub">2 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">desembre 2023</div><p class="avtext" data-translated="fr">Recomano aquest assessor immobiliari. És competent, professional, atenta i molt amable.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-gry">G</div><div><div class="avname">Gilles Mouret</div><div class="avsub">2 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">gener de 2025</div><p class="avtext" data-translated="fr">Excel·lent contacte, molt professional i atent. Recomano molt.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-orn">C</div><div><div class="avname">Christophe Gauthraye</div><div class="avsub">8 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">març de 2024</div><p class="avtext" data-translated="fr">Algú molt seriós, respon les preguntes molt ràpidament. Li el recomano.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-orn">C</div><div><div class="avname">Christine Burini</div><div class="avsub">2 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Abril 2026 <span class="new">NOU</span></div><p class="avtext" data-translated="fr">Disponible i professional, Élodie és una immobiliària atenta i amable. Bon plantejament, agradable.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-brn">M</div><div><div class="avname">Miguel Perez-Lafaurie</div><div class="avsub">1 ressenya</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Abril 2025</div><p class="avtext" data-translated="fr">Élodie va ser de gran ajuda. Ens va ajudar a trobar una propietat perfecta i va facilitar les discussions amb el notari. Molt sensible: resposta en 15 minuts.</p><div class="avtrans">Traduït de l'anglès</div></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-brn">P</div><div><div class="avname">Paul Broadley</div><div class="avsub">4 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">juny de 2025</div><p class="avtext" data-translated="fr">Vam comprar una casa a Hérault a través d'Élodie. Gran professionalitat, molt sensible, s'ha ocupat de tot. Molt recomanable per a qualsevol compra a la comarca.</p><div class="avtrans">Traduït de l'anglès</div></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-orn">M</div><div><div class="avname">Marielle Rannou-Dannet</div><div class="avsub guide">Local Guide · 87 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">febrer 2020</div><p class="avtext" data-translated="fr">Élodie és molt amable. Escoltant i disponible. Era una acompanyant de primer nivell.</p></article>
-      
-      <article class="avcard"><div class="avhead"><div class="avav av-brn">J</div><div><div class="avname">J-Christophe Dubois</div><div class="avsub">2 comentaris</div></div></div><div class="avstars">★★★★★</div><div class="avdate">Juny 2024</div><p class="avtext" data-translated="fr">Gran servei  No podria haver estat millor, com una carta al correu </p></article>
-    
-    </div></div>
-    
-    <p class="translation-note">Ressenyes traduïdes del francès.</p><div class="avctrl">
-      
-      <div class="avdots" id="avDots"></div>
-      
-      <div class="avarrows">
-        
-        <button class="avbtn" id="avPrev" type="button" aria-label="Revisió anterior"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="15 18 9 12 15 6"></polyline></svg></button>
-        
-        <button class="avbtn" id="avNext" type="button" aria-label="Propera ressenya"><svg viewbox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><polyline points="9 18 15 12 9 6"></polyline></svg></button>
-      
-      </div>
-    
-    </div>
-    
-    <div class="avcta"><a href="https://www.google.com/maps?cid=6386072553264324792" target="_blank" rel="noopener">Consultar les ressenyes i la puntuació actual a Google →</a></div>
-  
-  </div>
-
-</section>
-
-
-
-<!-- BLOG -->
-<section class="blog" id="articles"><div class="bh">
-    
-    <div class="eyebrow">Consells i guies</div><div class="bgrid" id="blogGrid"><a href="/ca/article-acheter-ancien-elodie" class="bcard"><div class="btop"></div><div class="bbody"><div class="bcat">Assessorament · Compra</div><h3>Comprar als vells: punts a comprovar</h3><p>Sostre, humitat, DPE, diagnòstics: la llista de verificació abans de signar.</p><div class="blire">Llegeixi l'article</div></div></a>
-<a href="/ca/article-nota-simple-achat-roses-costa-brava-elodie" class="bcard"><div class="btop co"></div><div class="bbody"><div class="bcat co">Guia del comprador · Costa Brava</div><h3>Què cal comprovar en una nota simple abans de comprar a Roses?</h3><p>Titular, descripció, càrregues i data: les comprovacions abans de lliurar arres.</p><div class="blire">Llegir l’article</div></div></a>
-<a href="/ca/article-rosas-secondaire-elodie" class="bcard"><div class="btop"></div><div class="bbody"><div class="bcat">Guia · Residència secundària</div><h3>Com comprar i mantenir una segona residència a Roses</h3><p>Pressupost, NIE, fiscalitat i tràmits per a compradors francesos.</p><div class="blire">Llegeixi l'article</div></div></a>
-<a href="/ca/article-certificat-energetique-vendre-roses-elodie" class="bcard"><div class="btop co"></div><div class="bbody"><div class="bcat co">Guia del venedor · Catalunya</div><h3>Certificat energètic a Roses: és obligatori per vendre un habitatge?</h3><p>Vigència, registre, anunci i contracte: què cal comprovar abans de comercialitzar un habitatge a Roses.</p><div class="blire">Llegir l’article</div></div></a>
-<a href="/ca/article-quarante-elodie" class="bcard"><div class="btop"></div><div class="bbody"><div class="bcat">Mercat local · Hérault</div><h3>Immobles a Quarante (34310) l'any 2026</h3><p>Preus, tendències i oportunitats a Quarante i els seus voltants.</p><div class="blire">Llegeixi l'article</div></div></a>
-<a href="/ca/article-maison-fissuree-achat-herault-aude-elodie" class="bcard"><div class="btop"></div><div class="bbody"><div class="bcat">Guia del comprador · França</div><h3>Casa amb esquerdes a Hérault o Aude: cal renunciar a la compra?</h3><p>Sòl argilós, estat de riscos, historial i informe tècnic: què cal comprovar abans de decidir.</p><div class="blire">Llegir l’article</div></div></a></div><p style="text-align:center;margin:32px 0 0"><a class="btn-w" href="/ca/consells/">Tots els nostres consells immobiliaris →</a></p></section>
-
-
-
-<!-- ESTIMATION -->
-<section class="estim">
-  
-  <div class="eyebrow" style="color:rgba(255,255,255,.88)">Venedors</div>
-  
-  <h2 class="stitle">Vol vendre? <br><em style="font-style:normal;color:#fff">Estimació gratuïta.</em></h2>
-  
-  <p class="ssub">Élodie estima propietats situades a la Costa Brava. Per a una propietat a França, posi’s en contacte directament amb Guillaume Roque.</p>
-  
-  <a href="/ca/estimation-immobiliere-roses-costa-brava-elodie" class="btn-estim"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/home.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"> Estima la meva propietat gratuïtament</a>
-  
-  <div style="margin-top:22px;display:flex;gap:24px;justify-content:center;flex-wrap:wrap">
-    
-    <a href="/ca/estimation-immobiliere-quarante-saint-chinian-elodie" style="color:rgba(255,255,255,.92);font-size:14px;font-weight:600;text-decoration:underline">França · Estimació a Quarante i Saint-Chinian</a>
-    
-    <a href="/ca/estimation-immobiliere-roses-costa-brava-elodie" style="color:rgba(255,255,255,.92);font-size:14px;font-weight:600;text-decoration:underline">Espanya · Valoració a Roses i Costa Brava</a>
-  
-  </div>
-
-</section>
-
-
-
-<!-- FORMULAIRE -->
-<p class="ec-recruit"><a href="https://team-lucky.com/">Descobreixi la professió immobiliària amb l’Élodie i Team Lucky</a></p>
-
-
-
-<section id="contact">
-  
-  <div class="fl">
-    
-    <div class="eyebrow">Contacte</div>
-    
-    <h2>El seu projecte, <br>la meva <em>prioritat.</em></h2>
-    
-    <p>Contacti amb Élodie per comprar a França, o comprar i vendre a Espanya. Per vendre o valorar un immoble a França: Guillaume Roque, 06 62 10 83 96.</p>
-    
-    <div class="ftrust">
-      
-      <div class="fti">Resposta en 24 hores</div>
-      
-      <div class="fti">Compra a França · Compra i venda a Espanya</div>
-      
-      <div class="fti">Disponible França i Espanya</div>
-      
-      <div class="fti">Suport personalitzat</div>
-    
-    </div>
-    
-    <div style="margin-top:28px;display:flex;flex-direction:column;gap:10px">
-      
-      <div class="cinfo">França · <a href="tel:+33642344612">+33 6 42 34 46 12</a>  · Espanya · <a href="tel:+34613599378">+34 613 599 378</a></div>
-      
-      <div class="cinfo"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/mail.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy">  <a href="mailto:elodie.cimiotta@iadespana.es">elodie.cimiotta@iadespana.es</a></div>
-      
-      <div class="cinfo"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/location.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"> Quarante (34310), Hérault · França</div>
-    
-    </div>
-  
-  </div>
-  
-  <div class="fr">
-    
-    <div role="status" aria-live="polite" id="fse" style="display:none;text-align:center;padding:48px 20px">
-      
-      <div style="width:72px;height:72px;background:rgba(0,180,236,0.1);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:36px"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/check.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"></div>
-      
-      <h3 style="font-size:20px;font-weight:800;color:var(--noir);margin-bottom:10px">Missatge enviat!</h3>
-      
-      <p style="font-size:14px;color:var(--gris);line-height:1.6">Gràcies per la seva consulta.</p>
-    
-    </div>
-    
-    <div role="alert" id="ferr" style="display:none;text-align:center;padding:28px 20px;background:rgba(234,88,74,0.08);border-radius:12px;margin-bottom:20px">
-      
-      <div style="width:52px;height:52px;background:rgba(234,88,74,0.12);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 14px;font-size:26px"><img class="iad-icon iad-charter-icon" src="/assets/iad-icons/alert.svg" width="32" height="32" alt="" aria-hidden="true" loading="lazy"></div>
-      
-      <h3 style="font-size:16px;font-weight:800;color:var(--noir);margin-bottom:8px">No s'ha pogut enviar el missatge</h3>
-      
-      <p style="font-size:14px;color:var(--gris);line-height:1.6">S'ha produït un error. Torni-ho a provar o posi’s en contacte amb Élodie directament a <a href="tel:+33642344612" style="color:#0079A3;font-weight:600">06 42 34 46 12</a>.</p>
-    
-    </div>
-    
-    <form id="fme"><fieldset class="ec-criteria" hidden><legend data-buy="La seva cerca" data-sell="La seva valoració a la Costa Brava">La seva cerca</legend><label>Tipus d’immoble<input id="ec-kind" maxlength="60"></label><label>Barri o zona<input id="ec-area" maxlength="90"></label><label data-buy>Pressupost màxim (€)<input id="ec-max" type="number" min="1" step="any"></label><label data-sell hidden>Superfície (m²)<input id="ec-size" type="number" min="1" step="any"></label></fieldset>
-      
-      <div class="fg"><label for="f-nom">Nom i cognoms *</label><input id="f-nom" autocomplete="name" type="text" name="nom" required maxlength="120" placeholder="Joan Dupont"></div>
-      
-      <div class="fg2">
-        
-        <div class="fg"><label for="f-email">Correu electrònic *</label><input id="f-email" autocomplete="email" type="email" name="email" required maxlength="254" placeholder="jean@email.com"></div>
-        
-        <div class="fg"><label for="f-tel">Telèfon</label><input id="f-tel" autocomplete="tel" type="tel" name="telephone" maxlength="40" placeholder="+33 6 00 00 00 00"></div>
-      
-      </div>
-      
-      <div class="fg2">
-        
-        <div class="fg"><label for="f-ville">Localitat</label><input id="f-ville" autocomplete="address-level2" type="text" name="ville" maxlength="120" placeholder="Quarante"></div>
-        
-        <div class="fg"><label for="f-pays">País del projecte</label><select id="f-pays" name="pays"><option value="">Triï el país</option><option value="France">França</option><option value="Espagne">Espanya</option><option value="Autre">Altres</option></select></div>
-      
-      </div>
-      
-      <div class="fg"><label for="f-projet">El seu projecte</label><select id="f-projet" name="projet"><option value="">Seleccioni...</option><option value="Vendre mon bien">Vendre el meu immoble</option><option value="Acheter un bien">Comprar un immoble</option><option value="Estimer mon bien">Valorar el meu immoble</option><option value="Investissement locatif">Inversió de lloguer</option><option value="Rejoindre iad">Unir-me a iad</option><option value="Autre">Altres</option></select></div>
-<div id="seller-info" role="status" hidden style="padding:1rem;background:#eef9fc;color:#123b51;margin-bottom:1rem">A França, Guillaume Roque, assessor immobiliari independent d’iad France, s’encarrega de les vendes i les valoracions. Élodie Cimiotta assessora exclusivament els compradors.<br><a href="https://www.immobiliernarbonne.com">Contacti amb Guillaume Roque, iad France</a> · <a href="tel:+33662108396">+33 6 62 10 83 96</a> · <a href="mailto:guillaume.roque@iadfrance.fr">guillaume.roque@iadfrance.fr</a></div>
-      
-      <div class="fg"><label for="f-message">Missatge</label><textarea id="f-message" name="message" maxlength="5000" placeholder="Descriu el seu projecte..."></textarea></div>
-      
-      <div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true"><label for="f-site-web">No empleni aquest camp</label><input type="text" id="f-site-web" name="site_web" tabindex="-1" autocomplete="off"></div>
-      
-      <button type="submit" class="fsub">Enviar el meu missatge →</button>
-      
-      <p style="font-size:12px;color:var(--gris);line-height:1.5;margin-top:12px">En enviar aquest formulari, accepti que les seves dades s’utilitzin per tramitar la seva sol·licitud. Consulti la nostra <a href="/ca/mentions-legales#rgpd" style="color:#0079A3;text-decoration:underline">política de privadesa (GDPR)</a>.</p>
-    
-    </form>
-  
-  </div>
-
-</section>
-
-
-
-</main>
-
-
-
-<!-- FOOTER -->
-<aside class="role-note-full"><p>A França, Élodie Cimiotta acompanya exclusivament els compradors en el seu projecte de compra. Guillaume Roque, assessor immobiliari independent d’iad France, s’encarrega dels venedors, les valoracions i els encàrrecs de venda a França. A Espanya, Élodie acompanya compradors i venedors a la Costa Brava.</p></aside>
+<div class="fg2">
+<div class="fg"><label for="f-ville">Localitat</label><input autocomplete="address-level2" id="f-ville" maxlength="120" name="ville" placeholder="Quarante" type="text"/></div>
+<div class="fg"><label for="f-pays">País del projecte</label><select id="f-pays" name="pays"><option value="">Triï el país</option><option value="France">França</option><option value="Espagne">Espanya</option><option value="Autre">Altres</option></select></div>
+</div>
+<div class="fg"><label for="f-projet">El seu projecte</label><select id="f-projet" name="projet"><option value="">Seleccioni...</option><option value="Vendre mon bien">Vendre el meu immoble</option><option value="Acheter un bien">Comprar un immoble</option><option value="Estimer mon bien">Valorar el meu immoble</option><option value="Investissement locatif">Inversió de lloguer</option><option value="Rejoindre iad">Unir-me a iad</option><option value="Autre">Altres</option></select></div>
+<div hidden="" id="seller-info" role="status" style="padding:1rem;background:#eef9fc;color:#123b51;margin-bottom:1rem">A França, Guillaume Roque, assessor immobiliari independent d’iad France, s’encarrega de les vendes i les valoracions. Élodie Cimiotta assessora exclusivament els compradors.<br/><a href="https://www.immobiliernarbonne.com">Contacti amb Guillaume Roque, iad France</a> · <a href="tel:+33662108396">+33 6 62 10 83 96</a> · <a href="mailto:guillaume.roque@iadfrance.fr">guillaume.roque@iadfrance.fr</a></div>
+<div class="fg"><label for="f-message">Missatge</label><textarea id="f-message" maxlength="5000" name="message" placeholder="Descriu el seu projecte..."></textarea></div>
+<div aria-hidden="true" style="position:absolute;left:-9999px;top:-9999px"><label for="f-site-web">No empleni aquest camp</label><input autocomplete="off" id="f-site-web" name="site_web" tabindex="-1" type="text"/></div>
+<button class="fsub" type="submit">Enviar el meu missatge →</button>
+<p style="font-size:12px;color:var(--gris);line-height:1.5;margin-top:12px">En enviar aquest formulari, accepti que les seves dades s’utilitzin per tramitar la seva sol·licitud. Consulti la nostra <a href="/ca/mentions-legales#rgpd" style="color:#0079A3;text-decoration:underline">política de privadesa (GDPR)</a>.</p>
+</form>
+</div></div></section></main>
 <footer>
-  
-  <div class="ft">
-    
-    <div class="fb">
-      
-      <div class="footer-brand-logos"><img class="footer-iad-logo" src="/assets/optimized-iad-192.webp" srcset="/assets/optimized-iad-96.webp 96w, /assets/optimized-iad-128.webp 128w, /assets/optimized-iad-192.webp 192w" sizes="104px" alt="iad Immobilier" width="192" height="136" decoding="async" loading="lazy"><img class="footer-personal-logo" src="/assets/logo-elodie-cimiotta-320.webp" srcset="/assets/logo-elodie-cimiotta-320.webp 320w, /assets/logo-elodie-cimiotta-640.webp 640w" sizes="180px" alt="Élodie CIMIOTTA — Immobiliària a França i Espanya" width="320" height="320" decoding="async" loading="lazy"></div>
-      
-      <p>Élodie Cimiotta · assessora immobiliària iad · Quarante, Capestang, Saint-Chinian, Hérault i Aude · Roses, Costa Brava, Espanya</p>
-    
-    </div>
-    
-    <div class="fc"><h3>Consells immobiliaris</h3><a href="/ca/consells/">Tots els nostres consells immobiliaris</a><a href="/ca/consells/#acheter-france">Comprar a França</a><a href="/ca/consells/#acheter-espagne">Comprar a Espanya</a><a href="/ca/consells/#vendre-france">Vendre a França</a><a href="/ca/consells/#vendre-espagne">Vendre a Espanya</a><a href="/ca/consells/#marches-locaux">Mercats locals</a></div>
-    
-    <div class="fc">
-      
-      <h3>Guies pràctiques</h3>
-      
-      <a href="/ca/article-vendre-herault-elodie">Venda a Hérault</a>
-      
-      <a href="/ca/article-dpe-herault-elodie">DPE el 2026</a>
-      
-      <a href="/ca/article-premier-achat-elodie">Primera compra</a>
-      
-      <a href="/ca/article-acheter-espagne-elodie">Compra a Espanya</a>
-      
-      <a href="/ca/article-bi-residence-elodie">Doble residència França/Espanya</a>
-      
-      <a href="/ca/article-investissement-espagne-elodie">Invertir a Espanya</a>
-      
-      <a href="#contact">Contacte</a>
-    
-    </div>
-    
-    <div class="fc">
-      
-      <h3>Segueixi-nos</h3>
-      
-      <a href="https://www.facebook.com/Elodie.cimiotta.transactionimmo/" target="_blank" rel="noopener">Facebook</a>
-      
-      <a href="https://www.google.com/maps?cid=6386072553264324792" target="_blank" rel="noopener">Ressenyes de Google</a>
-    
-    </div>
-  
-  </div>
-  
-  <div class="fbot">
-    
-    <p class="fleg">Élodie Cimiotta, assessora immobiliària independent membre de la xarxa iad España (iad España Inmobiliaria a Domicilio, S.L. — CIF B-67131573), NIF Z3487262F. Lloc iad independent i no oficial. © 2026</p>
-    
-    <span class="fcopy"><a href="/ca/sobre-elodie-cimiotta">Sobre l’Élodie</a> · <a href="/ca/mentions-legales" style="text-decoration:underline">Avisos legals</a> · elodie-cimiotta-iad.com</span>
-  
-  </div>
-
-</footer>
-
-
-
-<script defer src="/assets/index-inline-ca.js?v=perf-20260914"></script>
-</body>
-
-</html>
+<div class="ft">
+<div class="fb">
+<div class="footer-brand-logos"><img alt="iad Immobilier" class="footer-iad-logo" decoding="async" height="136" loading="lazy" sizes="104px" src="/assets/optimized-iad-192.webp" srcset="/assets/optimized-iad-96.webp 96w, /assets/optimized-iad-128.webp 128w, /assets/optimized-iad-192.webp 192w" width="192"/><img alt="Élodie CIMIOTTA — Immobiliària a França i Espanya" class="footer-personal-logo" decoding="async" height="320" loading="lazy" sizes="180px" src="/assets/logo-elodie-cimiotta-320.webp" srcset="/assets/logo-elodie-cimiotta-320.webp 320w, /assets/logo-elodie-cimiotta-640.webp 640w" width="320"/></div>
+<p>Élodie Cimiotta · assessora immobiliària iad · Quarante, Capestang, Saint-Chinian, Hérault i Aude · Roses, Costa Brava, Espanya</p>
+</div>
+<div class="fc"><h3>Consells immobiliaris</h3><a href="/ca/consells/">Tots els nostres consells immobiliaris</a><a href="/ca/consells/#acheter-france">Comprar a França</a><a href="/ca/consells/#acheter-espagne">Comprar a Espanya</a><a href="/ca/consells/#vendre-france">Vendre a França</a><a href="/ca/consells/#vendre-espagne">Vendre a Espanya</a><a href="/ca/consells/#marches-locaux">Mercats locals</a></div>
+<div class="fc">
+<h3>Guies pràctiques</h3>
+<a href="/ca/article-vendre-herault-elodie">Venda a Hérault</a>
+<a href="/ca/article-dpe-herault-elodie">DPE el 2026</a>
+<a href="/ca/article-premier-achat-elodie">Primera compra</a>
+<a href="/ca/article-acheter-espagne-elodie">Compra a Espanya</a>
+<a href="/ca/article-bi-residence-elodie">Doble residència França/Espanya</a>
+<a href="/ca/article-investissement-espagne-elodie">Invertir a Espanya</a>
+<a href="#contact">Contacte</a>
+</div>
+<div class="fc">
+<h3>Segueixi-nos</h3>
+<a href="https://www.facebook.com/Elodie.cimiotta.transactionimmo/" rel="noopener" target="_blank">Facebook</a>
+<a href="https://www.google.com/maps?cid=6386072553264324792" rel="noopener" target="_blank">Ressenyes de Google</a>
+</div>
+</div>
+<div class="fbot"><p class="ec-recruit"><a href="https://team-lucky.com/">Descobreixi la professió immobiliària amb l’Élodie i Team Lucky</a></p>
+<p class="fleg">Élodie Cimiotta, assessora immobiliària independent membre de la xarxa iad España (iad España Inmobiliaria a Domicilio, S.L. — CIF B-67131573), NIF Z3487262F. Lloc iad independent i no oficial. © 2026</p>
+<span class="fcopy"><a href="/ca/sobre-elodie-cimiotta">Sobre l’Élodie</a> · <a href="/ca/mentions-legales" style="text-decoration:underline">Avisos legals</a> · elodie-cimiotta-iad.com</span>
+</div>
+</footer><div class="ec-dock"><div class="ec-drop"><button type="button" aria-expanded="false">Trucar</button><div class="ec-options"><a href="tel:+33642344612">França · +33 6 42 34 46 12</a><a href="tel:+34613599378">Espanya · +34 613 599 378</a></div></div><a href="/ca/#contact" class="ec-hot">El meu projecte</a></div></body></html>
