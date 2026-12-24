@@ -1,5 +1,5 @@
 /*
- * Elodie Cimiotta — script central du site (consentement RGPD/CNIL, GA4, formulaires).
+ * Elodie Cimiotta — script central du site (consentement RGPD/CNIL, GA4, Metricool, formulaires).
  * Remplace les blocs dupliqués sur les 30 pages (audit SEO+GEO round 13).
  *
  * Règles de consentement strictes :
@@ -39,13 +39,14 @@
         localStorage.removeItem(CONSENT_KEY);
         return null;
       }
+      if (obj.value === 'accepted' && obj.metricool !== true) return null;
       return obj;
     } catch (e) { return null; }
   }
 
   function writeConsent(value) {
     var now = Date.now();
-    var obj = { value: value, timestamp: now, expiresAt: now + SIX_MONTHS_MS };
+    var obj = { value: value, metricool: value === 'accepted', timestamp: now, expiresAt: now + SIX_MONTHS_MS };
     try { localStorage.setItem(CONSENT_KEY, JSON.stringify(obj)); } catch (e) {}
     return obj;
   }
@@ -80,9 +81,27 @@
     gtag('config', GA_ID, { 'anonymize_ip': true });
   }
 
+  var metricoolStarted = false;
+  function loadMetricool() {
+    if (metricoolStarted) return;
+    metricoolStarted = true;
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://tracker.metricool.com/resources/be.js';
+    script.onload = function () {
+      var consent = readConsent();
+      if (consent && consent.value === 'accepted' &&
+          window.beTracker && typeof window.beTracker.t === 'function') {
+        window.beTracker.t({ hash: '69dd8195e56b2a1ce0ea0f03e2433de1' });
+      }
+    };
+    document.head.appendChild(script);
+  }
+
   function applyConsent(choice) {
     if (choice === 'accepted') {
       loadGA();
+      loadMetricool();
     } else {
       gtag('consent', 'update', { 'analytics_storage': 'denied' });
       deleteGaCookies();
@@ -132,7 +151,7 @@
       b.setAttribute('role', 'dialog');
       b.setAttribute('aria-label', 'Consentement aux cookies');
       b.innerHTML =
-        '<p>Autoriser Google Analytics à mesurer les visites ? <a href="/mentions-legales#rgpd">Confidentialité</a></p>' +
+        '<p>Autoriser Google Analytics et Metricool à mesurer les visites ? <a href="/mentions-legales#rgpd">Confidentialité</a></p>' +
         '<div><button type="button" id="ccRefuse">Refuser</button>' +
         '<button type="button" id="ccAccept">Accepter</button></div>';
       document.body.appendChild(b);
