@@ -54,7 +54,8 @@ body #ccManage{position:static!important;display:block!important;width:fit-conte
 body footer:last-of-type{padding-bottom:calc(96px + env(safe-area-inset-bottom))!important}
 html{scroll-padding-bottom:84px}
 body #ccBanner{flex-direction:column;gap:6px;max-height:54dvh;overflow:auto}
-body:has(#ccBanner) .ec-dock{visibility:hidden}
+body #ccBanner{bottom:calc(70px + env(safe-area-inset-bottom,0px));max-height:46dvh}
+body:has(#ccBanner) .ec-dock{z-index:100000}
 }
 @media(max-width:370px){.ec-row{gap:5px;padding:0 10px}.ec-brand{gap:5px}.ec-top button{padding:10px}.ec-brand img+img{height:46px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
@@ -63,3 +64,18 @@ body:has(.ec-buy){margin:0}
 .ec-inner figure{margin:28px 0}
 .ec-inner figure img{width:100%;height:auto;display:block;border-radius:20px}
 .ec-inner figcaption{font-size:13px;margin-top:8px}
+
+.seo-copy,.seo-data,.seo-links,.seo-reviews{margin:2rem auto;line-height:1.65;overflow-wrap:anywhere}
+.seo-links,.seo-data,.seo-reviews{padding:clamp(16px,3vw,30px);border-radius:20px;background:#f0f8fb;color:#183748}
+.seo-links ul{padding-left:1.25rem}
+.seo-links li{margin:.65em 0}
+.seo-links h2,.seo-data h2,.seo-reviews h2{margin-top:0}
+.seo-copy a,.seo-data a,.seo-links a,.seo-phone a{color:#005d80;text-decoration:underline;text-underline-offset:.18em}
+.seo-tip{font-size:.94rem;line-height:1.55;margin:1em 0}
+.seo-data table{border-collapse:collapse;width:100%;margin-bottom:1em;font-size:clamp(12px,1.8vw,15px)}
+.seo-data th,.seo-data td{padding:.65em .35em;border-bottom:1px solid #bddbe5;text-align:left}
+.seo-reviews blockquote{margin:1em 0;padding-left:1em;border-left:3px solid #007daf}
+.seo-reviews cite{font-size:.9em}
+body a.seo-cta{box-sizing:border-box;max-width:100%;white-space:normal;line-height:1.45;background:#00658b!important;color:white!important}
+body .cta-box a.seo-cta{background:white!important;color:#005d80!important}
+body noscript p{overflow-wrap:anywhere}

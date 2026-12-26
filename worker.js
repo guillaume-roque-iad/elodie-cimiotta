@@ -258,7 +258,14 @@ export default {
     if (url.pathname === '/api/contact') {
       return handleContact(request, env, ctx);
     }
-    const response = await env.ASSETS.fetch(request);
+    let response = await env.ASSETS.fetch(request);
+    if ((response.ok || response.status === 304) &&
+        /^(?:\/assets|\/videos)\/.+\.(?:avif|webp|svg|jpg|png|mp4)$/.test(url.pathname) &&
+        /^[a-f0-9]{12}$/.test(url.searchParams.get('v') || '')) {
+      const headers = new Headers(response.headers);
+      headers.set('Cache-Control', 'public, max-age=31536000, immutable');
+      response = new Response(response.body, { status: response.status, headers });
+    }
     if (response.ok && url.pathname.startsWith('/videos/') && url.pathname.endsWith('.mp4')) {
       return serveVideo(request, response);
     }

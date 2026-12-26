@@ -55,6 +55,23 @@
   all('[data-intent]').forEach(a => a.onclick = () => fill(a.dataset.intent));
   fill(new URLSearchParams(location.search).get('projet'));
 
+  // Fetch the small poster before the player reaches the viewport.
+  const posters = all('video[data-poster]');
+  const reveal = video => {
+    video.poster = video.dataset.poster;
+    delete video.dataset.poster;
+  };
+  if ('IntersectionObserver' in window) {
+    const near = new IntersectionObserver(entries => {
+      for (const entry of entries) {
+        if (!entry.isIntersecting) continue;
+        near.unobserve(entry.target);
+        reveal(entry.target);
+      }
+    }, {rootMargin:'480px 0px'});
+    posters.forEach(video => near.observe(video));
+  } else posters.forEach(reveal);
+
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   all('.film').forEach(box => {
     const video = box.querySelector('video');
