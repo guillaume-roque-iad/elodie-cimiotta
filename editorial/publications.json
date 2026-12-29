@@ -471,6 +471,48 @@
         ],
         "limitations": "Exemple fictif et méthode sans promesse, aucun volume de requêtes établi. Avis Claude non réalisé : quota Make épuisé. Six langues prévues ; catalan vers son index existant."
       }
+    },
+    {
+      "isoWeek": "2026-W53",
+      "date": "2026-12-29",
+      "slot": "TU",
+      "slug": "premier-entretien-acquereur-conseiller-immobilier",
+      "audience": "conseillers indépendants en début d’activité souhaitant conduire un premier entretien acquéreur",
+      "title": "Comment mener un premier entretien acquéreur quand on débute dans l’immobilier ?",
+      "languages": [
+        "fr",
+        "es",
+        "pt",
+        "it",
+        "de",
+        "en"
+      ],
+      "paths": [
+        "/conseils/premier-entretien-acquereur-conseiller-immobilier/",
+        "/es/consejos/primera-entrevista-comprador-asesor-inmobiliario/",
+        "/pt/conselhos/primeira-entrevista-comprador-consultor-imobiliario/",
+        "/it/consigli/primo-colloquio-acquirente-consulente-immobiliare/",
+        "/de/ratgeber/erstes-kaeufergespraech-immobilienberater/",
+        "/en/guides/first-buyer-discovery-meeting-property-adviser/"
+      ],
+      "research": {
+        "checked": "2026-12-29",
+        "signals": [
+          {
+            "url": "https://www.join-iad.fr/metier-conseiller-immobilier-iad/",
+            "note": "Missions du conseiller, écoute et organisation des visites."
+          },
+          {
+            "url": "https://www.join-iad.fr/formation/",
+            "note": "Accompagnement et acquisition des compétences sur le terrain."
+          }
+        ],
+        "officialReferences": [
+          "https://www.join-iad.fr/metier-conseiller-immobilier-iad/",
+          "https://www.join-iad.fr/formation/"
+        ],
+        "limitations": "Exemple fictif, aucune promesse de financement, de revenu ou de transaction, aucun volume de recherche mesuré. Les sources concernent le parcours France. Avis Claude non sollicité : plafond mensuel atteint selon le rapport du 28/12. Six langues prévues ; le catalan conserve son lien vers son index."
+      }
     }
   ]
 }
